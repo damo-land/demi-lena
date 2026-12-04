@@ -1,0 +1,16 @@
+{
+  "room": "studio",
+  "plates": [
+    {"file": "studio_02_desk-side", "role": "the master view and the camera position: seen from near the door, desk along the left wall, window ahead."},
+    {"file": "studio_01_doorway", "role": "the studio master plate from the doorway, for the layout, the bare white walls, the shelf and the colours."}
+  ],
+  "camera": "propped",
+  "scene": "The phone is propped on a ledge near the door, roughly the viewpoint of image 4 but a little closer, showing her from the side and slightly behind (three-quarter side view) at the desk, with the desk wall and the window in frame. She sits in the black mesh chair, her RIGHT hand on the pad controller's knobs and her LEFT hand resting flat on the desk beside the laptop, looking at the laptop screen (a dark music arrangement view, nothing readable). The laptop sits on its stand and is small next to her: the top of its lid is below her chin. Headphones around her neck.",
+  "clothing": "a loose, oversized black T-shirt",
+  "hair": "ponytail",
+  "expression": "neutral, focused, mouth closed",
+  "light": "night",
+  "anchors": ["the light-oak desk with black legs", "the two small black speakers on grey foam pads", "the laptop on its stand", "the 4x4 pad controller", "the black anglepoise lamp", "the sash window", "the black mesh chair"],
+  "face_visible": "partial",
+  "out": "assets/generated/gen_image/studio_night_side.png"
+}

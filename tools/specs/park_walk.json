@@ -1,0 +1,13 @@
+{
+  "location": "outside",
+  "setting": "Peckham Rye park on a weekday afternoon: a wide, flat open common of worn winter grass with a tarmac path crossing it, a line of big bare plane and oak trees behind, a few distant people walking dogs, an ordinary grey London sky",
+  "camera": "front-selfie",
+  "scene": "A quick walking selfie on the path: she has stopped for a second mid-walk, the open grass and the line of bare trees behind her, the path running off to one side. The phone is at her eye level; she is slightly off-centre and the horizon is a little tilted. A few strands of hair blown across her face by the wind, cheeks a little pink from the cold. Her left hand is in her coat pocket.",
+  "clothing": "an oversized black wool coat over a black hoodie with the hood down, and a chunky black knit scarf",
+  "hair": "plaits",
+  "expression": "neutral, a little cold, eyes on the phone screen, mouth closed",
+  "light": "flat, soft overcast afternoon daylight, no direct sun",
+  "anchors": ["the open grass", "the tarmac path", "the line of bare trees"],
+  "face_visible": true,
+  "out": "assets/generated/gen_image/park_walk.png"
+}

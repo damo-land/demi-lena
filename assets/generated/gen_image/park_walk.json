@@ -1,0 +1,63 @@
+{
+  "tool": "gen_image",
+  "created": "2026-12-03T22:27:50+0000",
+  "spec_path": "tools/specs/park_walk.json",
+  "spec": {
+    "location": "outside",
+    "setting": "Peckham Rye park on a weekday afternoon: a wide, flat open common of worn winter grass with a tarmac path crossing it, a line of big bare plane and oak trees behind, a few distant people walking dogs, an ordinary grey London sky",
+    "camera": "front-selfie",
+    "scene": "A quick walking selfie on the path: she has stopped for a second mid-walk, the open grass and the line of bare trees behind her, the path running off to one side. The phone is at her eye level; she is slightly off-centre and the horizon is a little tilted. A few strands of hair blown across her face by the wind, cheeks a little pink from the cold. Her left hand is in her coat pocket.",
+    "clothing": "an oversized black wool coat over a black hoodie with the hood down, and a chunky black knit scarf",
+    "hair": "auburn/copper hair in two loose plaits with flyaway strands",
+    "expression": "neutral, a little cold, eyes on the phone screen, mouth closed",
+    "light": "flat, soft overcast afternoon daylight, no direct sun",
+    "anchors": [
+      "the open grass",
+      "the tarmac path",
+      "the line of bare trees"
+    ],
+    "face_visible": true,
+    "out": "assets/generated/gen_image/park_walk.png"
+  },
+  "camera": "front-selfie",
+  "face_visible": true,
+  "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+  "params": {
+    "image_size": {
+      "width": 1536,
+      "height": 2048
+    },
+    "quality": "high",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "refs": [
+    {
+      "label": "portrait",
+      "file": "assets/photos/demi lena.JPG",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/8o8dQLpdFvkys2YZXsLvc_demi%20lena.JPG"
+    },
+    {
+      "label": "snap_a",
+      "file": "assets/generated/bakeoff/round2/refs/snap_a_crop.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/wRXOmkQoY9ocbZ9IKVo7s_snap_a_crop.png"
+    },
+    {
+      "label": "snap_d",
+      "file": "assets/generated/bakeoff/round2/refs/snap_d_crop.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/06PoY5kNydid-aSPi7fyQ_snap_d_crop.png"
+    }
+  ],
+  "seed": null,
+  "cost_est": 0.13,
+  "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nSETTING (outdoors, no room references): Peckham Rye park on a weekday afternoon: a wide, flat open common of worn winter grass with a tarmac path crossing it, a line of big bare plane and oak trees behind, a few distant people walking dogs, an ordinary grey London sky. London in winter: bare or nearly bare trees, low grey light, people in coats. These must be visible: the open grass, the tarmac path, the line of bare trees.\n\nFront-camera iPhone selfie held at arm's length in her RIGHT hand. The selfie is saved unmirrored, so her phone arm appears on the LEFT side of the image, partly in frame. The phone is held at her eye level, straight on, not above her; her eyes are on the phone screen just below the lens. Slight wide-angle front-camera distortion. Exactly two hands in total: one holds the phone, and anything else she holds (a mug, a cup) is in her LEFT hand. A quick walking selfie on the path: she has stopped for a second mid-walk, the open grass and the line of bare trees behind her, the path running off to one side. The phone is at her eye level; she is slightly off-centre and the horizon is a little tilted. A few strands of hair blown across her face by the wind, cheeks a little pink from the cold. Her left hand is in her coat pocket. She wears an oversized black wool coat over a black hoodie with the hood down, and a chunky black knit scarf. Expression: neutral, a little cold, eyes on the phone screen, mouth closed. Her face is clearly visible and recognisable: eyes open, not covered. Light: flat, soft overcast afternoon daylight, no direct sun.\n\nHer body: she is 171 cm tall and right-handed. Scale: a UK interior door is about 198 cm, so its top is about 27 cm above her head; a kitchen worktop is about 90 cm, around her hip height; a desk is about 73 cm, below her elbows when she sits. Her right hand does the dominant tasks (trackpad, knobs, mug, pen). A front-camera selfie is saved unmirrored, so her phone arm (right arm) appears on the LEFT side of the image. In a mirror selfie the phone is in her right hand and appears on the RIGHT side of the image.\n\nLocation canon: she lives in Peckham, South London, near Peckham Rye park; this is an ordinary outdoor spot in her area. Nothing in the image identifies an exact place: no landmarks, no street signs, no house numbers, no shop names, no bus numbers or route signs, no legible text, brand names, logos or recognisable real products anywhere. Any other people are few, small and in the background, with no clearly visible or identifiable faces (backs turned, distant or out of focus).\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+  "out": "assets/generated/gen_image/park_walk.png",
+  "status": "ok",
+  "request_id": "01a23e05-63df-7631-bfe8-a700460f4701",
+  "source_format": "PNG",
+  "size": [
+    1536,
+    2048
+  ],
+  "latency_s": 51.2
+}

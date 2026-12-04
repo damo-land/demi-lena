@@ -1,0 +1,26 @@
+{
+  "room": "studio",
+  "plates": [
+    {
+      "file": "studio_04_desk-pov",
+      "role": "the desk itself: match the desk, speakers, pad controller, lamp, the bare white wall with its small taped postcard, and the window exactly; camera stands a little further back than this view."
+    },
+    {
+      "file": "studio_01_doorway",
+      "role": "the studio master plate, for the layout, the colours and the sash window."
+    }
+  ],
+  "camera": "none",
+  "scene": "No person in frame. Early evening, just after dusk, rain streaking down the sash window above the desk, the street outside blue-grey with a few lit windows across the road. The anglepoise lamp is ON, casting a small warm pool on the desk. The laptop sits on its stand but its lid is CLOSED. The 4x4 pad controller lies untouched beside it, its cable coiled. A half-drunk mug of tea on the desk. NO phone anywhere in the frame: she is holding the phone that takes this photo. Over-ear headphones hang on the corner of the chair. Quiet, slightly melancholic, ordinary. Shot handheld on the rear camera from standing height just inside the room, slightly tilted, imperfect framing, phone night-mode noise in the shadows.",
+  "light": "dusk, lamp on, rain",
+  "anchors": [
+    "the light-oak desk with black legs",
+    "the closed laptop on its stand",
+    "the 4x4 pad controller",
+    "the black anglepoise lamp switched on",
+    "the two small black speakers on grey foam pads",
+    "the sash window with rain on it"
+  ],
+  "face_visible": false,
+  "out": "posts/drafts/2026-12-03-day-one/01_studio_closed.png"
+}

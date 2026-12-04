@@ -1,0 +1,28 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:12:54+0000",
+  "job": "pad-controller",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "4:3"
+  },
+  "inputs": [
+    "assets/belongings/refs/pad-controller__crop_studio04.jpg"
+  ],
+  "prompt": "Image 1 is a crop of a small black USB pad controller on a desk. Make a clean reference photo of this same controller, seen from a three-quarter top-down angle (about 50 degrees), front edge towards the camera. IMPORTANT CORRECTION: the reference photo wrongly shows 5 columns of pads (20 pads). The real controller has only 4 columns: remove one whole column so that every row has exactly 4 pads and there are exactly 4 rows, 16 pads in total, forming a square grid; the 16 pads are slightly larger and fill the same square area. The design (canon): a thin matte black rectangular slab, slightly deeper than wide, about 3 cm thick. The pad grid is EXACTLY 4 x 4 = 16 square pads, four rows of four, evenly spaced and perfectly aligned, soft off-white/very light grey translucent rubber pads (unlit), filling the front two-thirds of the top. Above the pads, EXACTLY 9 small black ribbed knobs with a tiny white indicator line: a straight front row of 6 knobs spanning the width just above the pads, and a second row of 3 knobs behind the right-hand half of that row. No other controls: no buttons, no screen, no faders, no piano keys. One black USB cable leaves the back right edge. Count carefully: 16 pads in a 4x4 grid, 9 knobs (6 + 3). Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.094,
+  "status": "ok",
+  "request_id": "01a23e2e-a7d0-7382-8935-8397bfcb92b4",
+  "source_format": "PNG",
+  "size": [
+    2400,
+    1792
+  ],
+  "latency_s": 40.3,
+  "verdict": "REJECT: still 20 pads"
+}

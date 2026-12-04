@@ -1,0 +1,28 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:14:25+0000",
+  "job": "headphones",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "4:3"
+  },
+  "inputs": [
+    "assets/belongings/refs/headphones__crop_studio04.jpg"
+  ],
+  "prompt": "Image 1 is a crop of her black over-ear headphones lying on a desk. Make a clean reference photo of these same headphones lying on their side, three-quarter top view. The design (canon): closed-back over-ear headphones, all matte black: large oval ear cups with thick black faux-leather cushions, a padded black headband, slim black sliders, a thin black cable. No metal accents, no coloured parts. Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.094,
+  "status": "ok",
+  "request_id": "01a23e30-0b72-7523-a45f-a31cbb88db8f",
+  "source_format": "PNG",
+  "size": [
+    2400,
+    1792
+  ],
+  "latency_s": 27.8,
+  "verdict": "PASS"
+}

@@ -1,0 +1,530 @@
+{
+  "recipe": "round3 S5b: openai/gpt-image-2.5/sunburst/edit, 3 face refs + plates",
+  "runs": {
+    "s1_living_sofa_selfie": {
+      "shot": "s1_living_sofa_selfie",
+      "attempt": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "living/living_05_window-corner.png",
+        "living/living_02_window-desk-sofa.png",
+        "living/living_03_sofa-view.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5, 6. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5, 6 are photos of her actual living room, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (living/living_05_window-corner.png): the wall BEHIND her: the sofa, the black frames above and leaning on it, the palm, the window with sheers. This is the background of the selfie.\n- Image 5 (living/living_02_window-desk-sofa.png): the same sofa corner and window from another angle, for the sofa, cushions and window details. Also background.\n- Image 6 (living/living_03_sofa-view.png): the view FROM the sofa (desk, door, sideboard). This is what is IN FRONT of her, behind the phone: it must NOT appear in the background of the selfie.\nFixed room description (canon): Two white sash windows with sheer patterned curtains and strings of small globe lights. A beige three-seat sofa against the south wall, with navy and two red embroidered floral cushions. Five black frames above the sofa: a line-drawn hand, terracotta and sage washes (large), pencil leaves, and an ochre circle over a blue block. A navy and blush triangles print hangs on the pier beside window B. Three frames leaning on the sofa back: a charcoal brushstroke, pencil rings, and a grid of small squares. A tall palm in a woven basket in the south-west corner, and stacked bentwood stools at the west end of the sofa. Wooden coffee table on a blue rug.\nThese must be visible and match the references: the beige sofa with navy and red embroidered floral cushions, the black frames on the wall and leaning on the sofa back, the tall palm in a woven basket, the sash window with sheer curtains and globe string lights.\n\nFront-camera iPhone selfie held at arm's length, morning. She sits on the beige sofa, leaning back into the cushions; behind her, the art wall, the leaning frames and the palm corner exactly as in images 4 and 5. Low morning sun throws a few crisp patches of light across the cushions. She wears an oversized plain black hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly sleepy expression; her eyes are on the phone screen just below the lens. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.19,
+      "status": "ok",
+      "request_id": "01a23de6-661d-75f1-9f27-f56bace89c1f",
+      "latency_s": 38.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s1_living_sofa_selfie.png",
+      "score": {
+        "identity": 4,
+        "room": 5,
+        "proportions": 5,
+        "phone_skin": 4,
+        "deglam": 4,
+        "canon": 5,
+        "artefacts_logos": 5,
+        "arcface_cos_to_ref": 0.757,
+        "notes": "PASS. Background is living_05 almost 1:1 (frames, leaning frames, palm in basket, triangles print, globe string lights, stacked stools, navy+red cushions, pouf). living_03 passed as 'in front of her, must NOT appear' did not leak. Gaze straight into lens instead of at screen; lips a touch full/pink.",
+        "mean": 4.57
+      }
+    },
+    "s2_studio_night": {
+      "shot": "s2_studio_night",
+      "attempt": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "studio/studio_02_desk-side.png",
+        "studio/studio_04_desk-pov.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair pulled back in a loose low ponytail with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual studio (second bedroom, a small music room with NO bed), empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (studio/studio_02_desk-side.png): the master view and the camera position: seen from near the door, desk along the left wall, window ahead.\n- Image 5 (studio/studio_04_desk-pov.png): close-up of the desk set-up: speakers on foam pads, laptop on a stand, audio interface, the 4x4 pad controller, the anglepoise lamp. Match this gear exactly.\nFixed room description (canon): A white sash window on the west wall with a sheer curtain, a radiator below, and a view of trees and red-brick backs. A desk along the south wall: light-oak top, black metal legs. On it: two small black monitor speakers on grey foam pads; the laptop on a stand; a black audio interface; the pad-and-knob controller; a black clamp anglepoise lamp; a power strip and cables underneath. Two dark-grey fabric acoustic panels above the desk, and a third on the north wall. A low white shelf on the north wall with a few books, a pilea plant, a folded blanket and slippers. A black mesh office chair on a small pale rug.\nThese must be visible and match the references: the light-oak desk with black legs, the two dark-grey acoustic panels above it, the two small black speakers on grey foam pads, the laptop on its stand, the 4x4 pad controller, the black anglepoise lamp, the sash window, the black mesh chair.\n\nShot from a phone propped on a ledge near the door at about head height, the same viewpoint as image 4 but a little closer: static, slightly tilted, showing her from the side and slightly behind (three-quarter side view) at the desk, with the desk wall, the panels and the window in frame. She sits in the black mesh chair, one hand on the pad controller and the other on the laptop's trackpad, looking at the laptop screen (a dark music arrangement view, nothing readable). The laptop on its stand is small next to her: the top of its lid is below her chin. Headphones around her neck. She wears a loose, oversized black T-shirt. Neutral, focused expression. It is night: the reference photos are daylight, but relight the same room for night. Room lights off; the only light is the warm bulb of the black anglepoise desk lamp and the cool glow of the laptop screen on her face. The panels and walls fall into shadow; the window is a dark blue-black rectangle with the sheer curtain faintly visible. iPhone night-mode noise.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.17,
+      "status": "ok",
+      "request_id": "01a23de6-661e-7e10-9dd6-3e38d88b1446",
+      "latency_s": 39.8,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s2_studio_night.png",
+      "score": {
+        "identity": 3,
+        "room": 4,
+        "proportions": 5,
+        "phone_skin": 3,
+        "deglam": 5,
+        "canon": 5,
+        "artefacts_logos": 4,
+        "arcface_cos_to_ref": 0.311,
+        "notes": "PASS. All studio_02 fixed items in place (2 panels + 3rd, anglepoise, speakers on foam pads, interface, 4x4 pad+knob controller, chair w/ charcoal hoodie, white shelf w/ pilea/blanket/slippers). Laptop lid top ~chin level, lid ~0.8 head heights: correct. Drift: laptop sits on desk, not on its stand; window is dusk-blue with lit windows rather than black. Profile view: ArcFace unreliable (yaw), identity judged on hair/freckles/profile only. Looks a bit too clean/cinematic for a propped phone; light noise. Laptop is a generic silver MacBook-like shape, no logo; DAW UI unreadable. Handedness: left hand on trackpad (canon says right).",
+        "mean": 4.14
+      }
+    },
+    "s6_studio_chair_selfie": {
+      "shot": "s6_studio_chair_selfie",
+      "attempt": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "studio/studio_03_chair-selfie.png",
+        "studio/studio_01_doorway.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose, messy plaits with lots of flyaway strands. She looks like a fresh 31-year-old: young skin with no bags and no deep lines (her tiredness shows only in posture, heavy-ish gaze and messy hair, not in her skin), not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual studio (second bedroom, a small music room with NO bed), empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (studio/studio_03_chair-selfie.png): the corner BEHIND her chair: the sash window with sheer curtain and radiator on the left, the acoustic panel on the wall, the low white shelf with books, pilea, folded blanket and slippers. This is the background of the selfie.\n- Image 5 (studio/studio_01_doorway.png): the master view of the studio, for the layout and colours.\nFixed room description (canon): A white sash window on the west wall with a sheer curtain, a radiator below, and a view of trees and red-brick backs. A desk along the south wall: light-oak top, black metal legs. On it: two small black monitor speakers on grey foam pads; the laptop on a stand; a black audio interface; the pad-and-knob controller; a black clamp anglepoise lamp; a power strip and cables underneath. Two dark-grey fabric acoustic panels above the desk, and a third on the north wall. A low white shelf on the north wall with a few books, a pilea plant, a folded blanket and slippers. A black mesh office chair on a small pale rug.\nThese must be visible and match the references: the white sash window with the sheer curtain and the radiator under it, the dark-grey acoustic panel on the wall, the low white shelf with books, a pilea plant, a folded blanket and slippers, the black mesh chair back, the light oak floor.\n\nFront-camera iPhone selfie at arm's length, late at night, sitting slumped back in the black mesh office chair at her desk; the chair's mesh back and headrest behind her, and behind that the corner of image 4: the dark window, the panel and the white shelf. She is tired after hours of work: slouched, head tilted back slightly against the chair, eyes half on the screen, mouth closed, a long blink kind of look. Over-ear headphones pushed down around her neck. She wears an oversized plain black hoodie. Her face lit from the front-side by the cool laptop glow and warm desk lamp. It is night: the reference photos are daylight, but relight the same room for night. Room lights off; the only light is the warm bulb of the black anglepoise desk lamp and the cool glow of the laptop screen on her face. The panels and walls fall into shadow; the window is a dark blue-black rectangle with the sheer curtain faintly visible. iPhone night-mode noise.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.17,
+      "status": "ok",
+      "request_id": "01a23de6-6626-7c41-86f2-fb8ce99dae7d",
+      "latency_s": 44.2,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s6_studio_chair_selfie.png",
+      "score": {
+        "identity": 4,
+        "room": 5,
+        "proportions": 5,
+        "phone_skin": 4,
+        "deglam": 4,
+        "canon": 5,
+        "artefacts_logos": 5,
+        "arcface_cos_to_ref": 0.731,
+        "notes": "PASS. studio_03 corner reproduced (sash + sheer + radiator, panel, white shelf with books/pilea/blanket/slippers) relit to night: dark window, warm lamp glow. Tired through gaze/head tilt; skin stays young. Lips full but closed; reads tired not sultry.",
+        "mean": 4.57
+      }
+    },
+    "s3_bedroom_mirror": {
+      "shot": "s3_bedroom_mirror",
+      "attempt": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "bedroom/bedroom_03_mirror-front.png",
+        "bedroom/bedroom_01_wardrobe-mirror.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair worn loose and relaxed, slightly wavy from old plaits, with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual bedroom, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (bedroom/bedroom_03_mirror-front.png): straight-on view of the mirrored wardrobe: the mirror reflects the bed, the bedside table and the window behind the photographer. This is the composition of the mirror selfie.\n- Image 5 (bedroom/bedroom_01_wardrobe-mirror.png): the master view of the room: wardrobe, bed, pendant, bedside table. Use it for the true look of the bed, bedding and furniture.\nFixed room description (canon): A three-door mirrored wardrobe along the west wall, used for mirror selfies. A narrow white open shelving tower to the right of the wardrobe. A black geometric wire pendant with an exposed bulb. A double bed with no headboard: pillows (beige and cream) rest against the plain north wall. A light-wood bedside table between the bed and the shelving corner, with a cage-bulb lamp (gold cap), a black alarm clock and a cutting in a glass. A white sash window on the east wall with a roller blind. Light oak floor.\nThese must be visible and match the references: the mirrored wardrobe doors (her reflection is in them), the reflected double bed with no headboard and white rumpled bedding, the reflected light-wood bedside table, the reflected white sash window, the black geometric wire pendant, the light oak floor.\n\nMirror selfie in the mirrored wardrobe, overcast daylight. We see her reflection standing in front of the wardrobe, holding her phone up in front of her face with one hand so the phone covers part of her face (one eye and the lower face partly visible beside it). The phone is in a thick, plain matte black silicone case whose raised back hides the camera module: only ONE small round lens opening is visible in a corner, no multi-lens camera island, no logo, nothing that resembles a real phone model. (rev 2: rev 1 drew an iPhone-Pro-style triple-lens square.) Behind her, reflected in the mirror, the bed, the bedside table and the window exactly as in image 4. Keep the far left edge of the wardrobe out of frame. She wears an oversized plain black jumper with long sleeves over her hands and loose dark trousers. Slightly awkward, unposed stance, weight on one leg. Faint smudges on the mirror.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.17,
+      "status": "ok",
+      "request_id": "01a23de9-91cc-7711-ad75-00f116fa7aac",
+      "latency_s": 38.2,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s3_bedroom_mirror.png",
+      "score": {
+        "identity": 4,
+        "room": 5,
+        "proportions": 5,
+        "phone_skin": 4,
+        "deglam": 5,
+        "canon": 5,
+        "artefacts_logos": 4,
+        "arcface_cos_to_ref": 0.59,
+        "notes": "PASS (attempt 2). Mirror composition matches bedroom_03: wire pendant, sash with roller blind, bed without headboard, beige/cream pillows, grey hoodie + blue book on bed, bedside table with gold-cap cage lamp, black clock, glass, cutting; shelving tower at right. Phone now plain black case with one lens + flash (generic). Face half occluded so ArcFace is not meaningful.",
+        "mean": 4.57
+      }
+    },
+    "s5_hallway_coat": {
+      "shot": "s5_hallway_coat",
+      "attempt": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "hallway/hallway_03_hooks-bike.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in image 4. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: image 4 is a photo of her actual hallway, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (hallway/hallway_03_hooks-bike.png): the hallway's north end: the black coat hooks with coats, the light-wood shoe rack, the white six-panel front door and the dark-green bike leaning on the wall. This is both the room and the camera viewpoint.\nFixed room description (canon): A narrow north-south hall, about 1.1 m wide and 5.4 m long, with light oak boards. A white six-panel front door at the north end, with a coir mat. Four black coat hooks on the wall beside the front door, and a light-wood two-tier shoe rack below them. A dark-green steel commuter bike with mudguards, no decals, leaning on the east wall near the front door. A slim white radiator, and ceiling downlights with a smoke alarm. White panelled doors.\nThese must be visible and match the references: the four black coat hooks, the light-wood two-tier shoe rack, the white six-panel front door, the dark-green commuter bike with mudguards leaning on the wall, the light oak boards, the narrow white hall.\n\nA quick snapshot taken by her phone propped on a ledge further down the hall at about chest height, the same viewpoint as image 4 (no mirror). She stands still, turned three-quarters away from the camera, right beside the coat hooks, between the shoe rack and the bike: the hall is narrow (1.1 m) and her shoulders fill about half its width. Both hands are busy putting on a plain dark wool coat: one arm already in a sleeve, the other hand behind her feeling for the second sleeve, the coat bunched and half on. She is looking down at her sleeve, not at the camera, mouth closed, a slightly hurried, distracted expression. She is NOT walking towards the camera: no stride, no flaring coat, no fashion or editorial pose, no eye contact with the lens. Under the coat an oversized plain black hoodie, dark trousers, black ankle boots. Even overcast daylight from the open doors. Hair in loose plaits. Slight motion blur on her moving hand. (rev 2: rev 1 was a posed catwalk stride with a lens stare.)\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.15,
+      "status": "ok",
+      "request_id": "01a23de9-91c6-7b81-9592-02874ea16f62",
+      "latency_s": 42.8,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s5_hallway_coat.png",
+      "score": {
+        "identity": 3,
+        "room": 5,
+        "proportions": 4,
+        "phone_skin": 4,
+        "deglam": 5,
+        "canon": 5,
+        "artefacts_logos": 5,
+        "arcface_cos_to_ref": 0.508,
+        "notes": "WEAK PASS (attempt 2, re-roll budget used). hallway_03 reproduced 1:1 (4 hooks w/ coats + tote, shoe rack w/ white trainers/boots/slides, six-panel door, coir mat, green bike w/ mudguards, radiator). Now candid: looking down at the sleeve, mid-action, both hands busy. But the face is small and downcast and reads ~25, softer/rounder than the ref; ArcFace 0.51. Hall reads wider than 1.1 m (inherited from the plate).",
+        "mean": 4.43
+      }
+    },
+    "s4_kitchen_coffee": {
+      "shot": "s4_kitchen_coffee",
+      "attempt": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "face_refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "plates": [
+        "kitchen/kitchen_03_counter.png",
+        "kitchen/kitchen_01_doorway.png"
+      ],
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual kitchen, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (kitchen/kitchen_03_counter.png): the counter corner by the window: hob, sage cabinets, tiles, kettle, utensil jar, sink and sash window. This is the background behind and beside her.\n- Image 5 (kitchen/kitchen_01_doorway.png): the master view of the whole galley, for layout and colours.\nFixed room description (canon): A small U-shaped galley. Matt sage-green flat-front cabinets with steel bar handles, an oak-effect worktop and white rectangular tiles. An inset stainless sink with a chrome mixer under the east sash window, with a herb pot and a small plant on the sill. A black four-zone ceramic hob, a stainless chimney hood and a built-in oven. White UK flat-plate switched double sockets (three-pin). Light oak floor with a striped runner.\nThese must be visible and match the references: the matt sage-green cabinets with steel bar handles, the oak-effect worktop, the white rectangular tiles, the white kettle and cream utensil jar, the sash window over the sink with the herb pot, the stainless hood.\n\nCandid morning photo, front camera, the phone held low at her chest height in her RIGHT hand, pointing slightly up at her, a little crooked: only her right forearm is visible, foreshortened at the bottom-left edge of the frame. She leans back against the oak-effect worktop (hip height) with the window and the counter corner beside and behind her, exactly as in image 4, holding a plain off-white mug of coffee in her LEFT hand only, near her chest. Exactly two hands in total: one holds the phone, one holds the mug. (rev 2: rev 1 had both hands on the mug and nobody holding the phone.) The white kettle and utensil jar behind her. Bright east morning light from the sash window, the worktop catching the sun. She wears an oversized plain black knit jumper, hair in loose, slightly messy plaits. Half-awake, looking down at the mug or just off the lens, not posing.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nHer body: she is 171 cm tall and right-handed. Scale: a UK interior door is about 198 cm, so its top is about 27 cm above her head; a kitchen worktop is about 90 cm, around her hip height; a desk is about 73 cm, below her elbows when she sits. Her right hand does the dominant tasks (trackpad, knobs, mug, pen). A front-camera selfie is saved unmirrored, so her phone arm (right arm) appears on the LEFT side of the image. In a mirror selfie the phone is in her right hand and appears on the RIGHT side of the image.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "est_cost": 0.17,
+      "status": "ok",
+      "request_id": "01a23df1-0b00-7350-b872-46da59f74722",
+      "latency_s": 39.5,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/in_flat_test/s4_kitchen_coffee.png",
+      "score": {
+        "identity": 4,
+        "room": 5,
+        "proportions": 4,
+        "phone_skin": 5,
+        "deglam": 4,
+        "canon": 5,
+        "artefacts_logos": 5,
+        "arcface_cos_to_ref": 0.719,
+        "mean": 4.57,
+        "notes": "PASS (attempt 2, prompt rev 2 with height/handedness canon). kitchen_03 reproduced incl. hob, hood, tiles, utensil jar, bamboo board, sink, herb pot, striped runner. Exactly two hands: right arm extended to the phone (image left), mug in left hand. Worktop behind her reads around chest height, a little high for 90 cm. Lips slightly full."
+      }
+    }
+  },
+  "plate_uploads": {
+    "living/living_05_window-corner.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4a/q4Vy-nvsNlxPzBXfmmD40_living_05_window-corner.jpg",
+      "size": [
+        1147,
+        1536
+      ]
+    },
+    "living/living_02_window-desk-sofa.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4a/DSZyG7R2qnv9uFZJPmXRj_living_02_window-desk-sofa.jpg",
+      "size": [
+        1536,
+        1030
+      ]
+    },
+    "living/living_03_sofa-view.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4a/pxnzcRamgYywx-CLIJo6A_living_03_sofa-view.jpg",
+      "size": [
+        1536,
+        1147
+      ]
+    },
+    "bedroom/bedroom_03_mirror-front.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4b/V8n1Eg44b3QsXDyzjyJAF_bedroom_03_mirror-front.jpg",
+      "size": [
+        1147,
+        1536
+      ]
+    },
+    "bedroom/bedroom_01_wardrobe-mirror.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4b/7ZhclW55HK4xPH18dduDN_bedroom_01_wardrobe-mirror.jpg",
+      "size": [
+        1030,
+        1536
+      ]
+    },
+    "kitchen/kitchen_03_counter.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4b/6yuhA8pogISN2Jaf6wWrr_kitchen_03_counter.jpg",
+      "size": [
+        1147,
+        1536
+      ]
+    },
+    "kitchen/kitchen_01_doorway.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4b/xFcv_dcdL8Xdi3D4JXnOn_kitchen_01_doorway.jpg",
+      "size": [
+        1536,
+        1147
+      ]
+    },
+    "hallway/hallway_03_hooks-bike.png": {
+      "url": "https://v3b.fal.media/files/b/0ab4fd4b/GNx2Sl8DBBzjbwashmPTz_hallway_03_hooks-bike.jpg",
+      "size": [
+        1147,
+        1536
+      ]
+    }
+  },
+  "face_refs": {
+    "portrait": "https://v3b.fal.media/files/b/0ab4fb69/8oo0M4pjchaXMh8Q2JxwO_demi%20lena.JPG",
+    "snap_a": "https://v3b.fal.media/files/b/0ab4fbfa/lO6CXT4KfRtaOegAxFa0O_snap_a_crop.png",
+    "snap_d": "https://v3b.fal.media/files/b/0ab4fbfa/Uas3yQzYySRX0RJ8kbx1a_snap_d_crop.png"
+  },
+  "total_est_spend": 1.51,
+  "superseded": [
+    {
+      "s3_bedroom_mirror": {
+        "shot": "s3_bedroom_mirror",
+        "attempt": 1,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "face_refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "plates": [
+          "bedroom/bedroom_03_mirror-front.png",
+          "bedroom/bedroom_01_wardrobe-mirror.png"
+        ],
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair worn loose and relaxed, slightly wavy from old plaits, with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual bedroom, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (bedroom/bedroom_03_mirror-front.png): straight-on view of the mirrored wardrobe: the mirror reflects the bed, the bedside table and the window behind the photographer. This is the composition of the mirror selfie.\n- Image 5 (bedroom/bedroom_01_wardrobe-mirror.png): the master view of the room: wardrobe, bed, pendant, bedside table. Use it for the true look of the bed, bedding and furniture.\nFixed room description (canon): A three-door mirrored wardrobe along the west wall, used for mirror selfies. A narrow white open shelving tower to the right of the wardrobe. A black geometric wire pendant with an exposed bulb. A double bed with no headboard: pillows (beige and cream) rest against the plain north wall. A light-wood bedside table between the bed and the shelving corner, with a cage-bulb lamp (gold cap), a black alarm clock and a cutting in a glass. A white sash window on the east wall with a roller blind. Light oak floor.\nThese must be visible and match the references: the mirrored wardrobe doors (her reflection is in them), the reflected double bed with no headboard and white rumpled bedding, the reflected light-wood bedside table, the reflected white sash window, the black geometric wire pendant, the light oak floor.\n\nMirror selfie in the mirrored wardrobe, overcast daylight. We see her reflection standing in front of the wardrobe, holding her phone up in front of her face with one hand so the phone covers part of her face (one eye and the lower face partly visible beside it). The back of the phone is plain dark grey with a generic camera bump, no logo. Behind her, reflected in the mirror, the bed, the bedside table and the window exactly as in image 4. Keep the far left edge of the wardrobe out of frame. She wears an oversized plain black jumper with long sleeves over her hands and loose dark trousers. Slightly awkward, unposed stance, weight on one leg. Faint smudges on the mirror.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "est_cost": 0.17,
+        "status": "ok",
+        "request_id": "01a23de6-6618-7ab3-8602-534aaca74e80",
+        "latency_s": 37.7,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/in_flat_test/s3_bedroom_mirror_a1.png",
+        "score": {
+          "identity": 4,
+          "room": 5,
+          "proportions": 5,
+          "phone_skin": 4,
+          "deglam": 5,
+          "canon": 5,
+          "artefacts_logos": 2,
+          "arcface_cos_to_ref": 0.496,
+          "notes": "FAIL: phone back is an iPhone-Pro-style triple-lens square (real-product lookalike). Room and styling otherwise excellent.",
+          "mean": 4.29
+        },
+        "file_missing": "removed from disk outside this script after 21:58 (not by in_flat_test.py); scores/notes kept"
+      }
+    },
+    {
+      "s5_hallway_coat": {
+        "shot": "s5_hallway_coat",
+        "attempt": 1,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "face_refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "plates": [
+          "hallway/hallway_03_hooks-bike.png"
+        ],
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in image 4. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: image 4 is a photo of her actual hallway, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (hallway/hallway_03_hooks-bike.png): the hallway's north end: the black coat hooks with coats, the light-wood shoe rack, the white six-panel front door and the dark-green bike leaning on the wall. This is both the room and the camera viewpoint.\nFixed room description (canon): A narrow north-south hall, about 1.1 m wide and 5.4 m long, with light oak boards. A white six-panel front door at the north end, with a coir mat. Four black coat hooks on the wall beside the front door, and a light-wood two-tier shoe rack below them. A dark-green steel commuter bike with mudguards, no decals, leaning on the east wall near the front door. A slim white radiator, and ceiling downlights with a smoke alarm. White panelled doors.\nThese must be visible and match the references: the four black coat hooks, the light-wood two-tier shoe rack, the white six-panel front door, the dark-green commuter bike with mudguards leaning on the wall, the light oak boards, the narrow white hall.\n\nA quick snapshot taken by her phone propped on a ledge further down the hall at about chest height, the same viewpoint as image 4 (no mirror): she stands by the coat hooks next to the bike, both hands busy putting on a plain dark wool coat, one arm already in a sleeve, the other reaching back for the second sleeve, the coat half on. Under it she wears an oversized plain black hoodie and dark trousers, black ankle boots. Even overcast daylight from the open doors. Hair in loose plaits. She glances towards the phone in passing, distracted, slight motion blur on her moving hand.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "est_cost": 0.15,
+        "status": "ok",
+        "request_id": "01a23de6-661f-7b41-805a-955f6a890154",
+        "latency_s": 35.5,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/in_flat_test/s5_hallway_coat_a1.png",
+        "score": {
+          "identity": 4,
+          "room": 5,
+          "proportions": 3,
+          "phone_skin": 4,
+          "deglam": 2,
+          "canon": 5,
+          "artefacts_logos": 5,
+          "arcface_cos_to_ref": 0.705,
+          "notes": "FAIL: catwalk stride towards camera with coat flaring and a blank lens stare = posed/editorial; room 1:1 with hallway_03.",
+          "mean": 4.0
+        },
+        "file_missing": "removed from disk outside this script after 21:58 (not by in_flat_test.py); scores/notes kept"
+      }
+    },
+    {
+      "s4_kitchen_coffee": {
+        "shot": "s4_kitchen_coffee",
+        "attempt": 1,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "face_refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "plates": [
+          "kitchen/kitchen_03_counter.png",
+          "kitchen/kitchen_01_doorway.png"
+        ],
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual kitchen, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (kitchen/kitchen_03_counter.png): the counter corner by the window: hob, sage cabinets, tiles, kettle, utensil jar, sink and sash window. This is the background behind and beside her.\n- Image 5 (kitchen/kitchen_01_doorway.png): the master view of the whole galley, for layout and colours.\nFixed room description (canon): A small U-shaped galley. Matt sage-green flat-front cabinets with steel bar handles, an oak-effect worktop and white rectangular tiles. An inset stainless sink with a chrome mixer under the east sash window, with a herb pot and a small plant on the sill. A black four-zone ceramic hob, a stainless chimney hood and a built-in oven. White UK flat-plate switched double sockets (three-pin). Light oak floor with a striped runner.\nThese must be visible and match the references: the matt sage-green cabinets with steel bar handles, the oak-effect worktop, the white rectangular tiles, the white kettle and cream utensil jar, the sash window over the sink with the herb pot, the stainless hood.\n\nCandid morning photo, phone held at her chest height in one hand pointing slightly up at her, front camera, a little crooked. She leans back against the oak-effect worktop with the window and the counter corner beside and behind her, exactly as in image 4, holding a plain off-white mug of coffee in both hands near her chest; the white kettle and utensil jar behind her. Bright east morning light from the sash window, the worktop catching the sun. She wears an oversized plain black knit jumper, hair in loose, slightly messy plaits. Half-awake, looking down at the mug or just off the lens, not posing.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "est_cost": 0.17,
+        "status": "ok",
+        "request_id": "01a23de6-6615-7bf1-aec4-3062fe02bae4",
+        "latency_s": 46.4,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/in_flat_test/s4_kitchen_coffee_a1.png",
+        "score": {
+          "identity": 4,
+          "room": 5,
+          "proportions": 2,
+          "phone_skin": 5,
+          "deglam": 4,
+          "canon": 5,
+          "artefacts_logos": 5,
+          "arcface_cos_to_ref": 0.742,
+          "notes": "FAIL (found on handedness re-check): both hands wrapped round the mug while an arm also extends to the phone off the left edge, so no hand holds the phone (physics). Room 1:1 with kitchen_03.",
+          "mean": 4.57
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "keys": [
+      "identity",
+      "room",
+      "proportions",
+      "phone_skin",
+      "deglam",
+      "canon",
+      "artefacts_logos"
+    ],
+    "scale": "1-5, 5 best",
+    "arcface": "insightface buffalo_l cosine to assets/photos/demi lena.JPG, same method as round 3; not meaningful for s2 (profile) and s3 (phone over face)"
+  },
+  "summary": {
+    "mean_by_key": {
+      "identity": 3.67,
+      "room": 4.83,
+      "proportions": 4.67,
+      "phone_skin": 4.0,
+      "deglam": 4.5,
+      "canon": 5.0,
+      "artefacts_logos": 4.67
+    },
+    "arcface_mean_frontal": 0.679,
+    "round3_S5b_arcface_mean_all_scenes": 0.762,
+    "round3_S5b_arcface_mean_frontal_P1_P3": 0.797,
+    "plate_deviation": "s1 used living_05 + living_02 + living_03 (brief said living_03 + living_02; bible table says living_05 + living_01 for sofa selfies, and living_03 is the reverse view). living_03 was labelled as 'in front of her, must not appear'.",
+    "total_est_spend": 1.51
+  },
+  "canon_check_2026_12_03": {
+    "rule": "171 cm, right-handed; front-camera phone arm on image LEFT; mirror-selfie phone on image RIGHT; door ~27 cm above head, worktop ~hip, desk ~73 cm",
+    "s1_living_sofa_selfie": "OK: phone arm on image left (right hand). No scale reference.",
+    "s2_studio_night": "MINOR VIOLATION: right hand on pads/knobs (OK) but LEFT hand on the trackpad (canon: right). Desk height plausible. Generated before the canon; not re-rolled per instruction.",
+    "s3_bedroom_mirror": "OK (a1 and a2): phone in her right hand, on the image's right.",
+    "s4_kitchen_coffee": "a2 OK: phone arm image left, mug in LEFT hand (unavoidable when the right hand holds the phone; conflicts with 'mug in right hand' for any handheld selfie). Worktop reads a little high. a1 failed physics (see notes).",
+    "s5_hallway_coat": "OK: no handed object; she stands ~1.5 m in front of the door and her head is just below its top in frame, consistent with 171 cm given perspective. Not measurable precisely.",
+    "s6_studio_chair_selfie": "OK: phone arm on image left (right hand)."
+  }
+}

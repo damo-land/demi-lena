@@ -1,0 +1,786 @@
+{
+ "living_01_dining-sofa-window#fix1": {
+  "plate": "living_01_dining-sofa-window",
+  "room": "living",
+  "aspect": "3:2",
+  "refs": [
+   "assets/locations/flat/plates/living/_attempts/living_01_dining-sofa-window_a1.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these two small corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, artworks and every other object.",
+   "1. The closed silver laptop on the coffee table: remove the logo from its lid, so the lid is completely plain brushed aluminium with no mark at all.",
+   "2. Move the black over-ear headphones from the coffee table onto the sofa: they now lie on the beige sofa seat cushion near the right-hand armrest, just in front of the red floral cushion. The spot on the coffee table where they were is now empty table top.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bedroom_01_wardrobe-mirror#fix1": {
+  "plate": "bedroom_01_wardrobe-mirror",
+  "room": "bedroom",
+  "aspect": "2:3",
+  "refs": [
+   "assets/locations/flat/plates/bedroom/_attempts/bedroom_01_wardrobe-mirror_a1.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these small corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, mirror reflection, window and every other object.",
+   "1. The paperback book lying on the duvet: give it a completely plain cloth cover in one muted dusty-blue colour, with no title, no text and no graphics at all.",
+   "2. The grey hoodie on the bed: remove the small blue tag or patch so the hoodie is completely plain grey.",
+   "3. Move the glass of water from the duvet onto the light wood bedside table, next to the black alarm clock. The phone stays on the duvet, plugged into its white cable.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_02_window-desk-sofa#fix1": {
+  "plate": "living_02_window-desk-sofa",
+  "room": "living",
+  "aspect": "3:2",
+  "refs": [
+   "assets/locations/flat/plates/living/_attempts/living_02_window-desk-sofa_a2.png",
+   "@living_01_dining-sofa-window"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these small corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, whiteboard, hoodie and every other object. Image 2 shows the same room from another angle and is the reference for the artworks.",
+   "1. The three picture frames along the top-left edge of image 1 are the same physical frames as the small frames on the wall in image 2. Keep each frame's size and position, and change only the picture inside: the frame at the far left (currently a hand drawing) shows the minimal pencil contour of two leaves from image 2; the frame partly hidden behind the palm fronds (currently pink flowers) shows the small abstract with an off-centre ochre circle over a pale blue block from image 2; the frame cut off at the top edge, right of the palm, shows the navy and blush triangles print from image 2.",
+   "2. The closed silver laptop on the coffee table: remove the greenish mark from the lid, so the lid is completely plain brushed aluminium with no logo or glint shape.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway": {
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "Images 1 and 2 show the living room and image 3 the bedroom of this same flat. Use them only as the style and material reference: the same white walls, white timber sash windows, light oak floor, natural daylight, warm colour, plants, the same mix of light wood, black metal and white furniture, and the same real-photo camera look. Do not copy their furniture or room shape.",
+   "Create a new photo of the flat's second bedroom, which she uses as a small home music studio. It is a small room, about 2.5 m by 2.5 m.",
+   "Camera: an iPhone held at about 1.5 m, standing in the open doorway, landscape, looking into the room towards the window wall.",
+   "Layout, exactly:\n- Far wall (straight ahead): one white-painted timber sash window, slightly right of centre, with a white sill and a plain white radiator below it, a sheer white curtain pushed to one side. Outside: leafy trees and the backs of older red-brick buildings, soft and out of focus.\n- Left wall: a simple desk running along the wall from the window corner towards the door: light oak top, black metal legs, about 140 cm long. On it: an open laptop (plain lid; the screen shows a dark music-production arrangement view with coloured horizontal blocks and waveforms, no readable text), a compact 25-key MIDI keyboard controller in front of the laptop, a small square 4x4 pad controller with rubber pads to its right, a small black two-input audio interface, two small black monitor speakers on foam pads either side of the laptop, a black angled desk lamp clamped to the back edge, a mug, and black cables trailing down behind the desk to a power strip on the floor. A black mesh office chair pushed out slightly, a plain charcoal-grey hoodie hanging over its back. Two square dark-grey fabric acoustic panels on the left wall above the desk.\n- Right wall: a low white shelf unit with a few books (no readable spines), a small plant and a folded blanket; one more square dark-grey acoustic panel on the wall above it.\n- Floor: light natural oak with a small plain rug under the chair.",
+   "Lived-in but tidy: a few tangled cables, a mug. Daytime, soft natural light from the window.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_01_doorway": {
+  "room": "kitchen",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "Images 1 and 2 show the living room and image 3 the bedroom of this same flat. Use them only as the style and material reference: the same white walls, white timber sash windows, light oak floor, natural daylight, warm colour, plants, the same mix of light wood, black metal and white furniture, and the same real-photo camera look. Do not copy their furniture or room shape.",
+   "Create a new photo of the flat's kitchen: a small, modern galley kitchen about 3 m long and 2.4 m wide, renovated a few years ago with affordable fittings.",
+   "Camera: an iPhone held at about 1.5 m, standing in the doorway, landscape, looking along the kitchen to the window at the far end.",
+   "Layout, exactly:\n- Far wall: one white timber sash window above a stainless-steel inset sink with a plain chrome mixer tap; a small herb pot and a little plant on the sill. Outside: trees and older red-brick buildings, soft.\n- Left run (frame left): matt muted sage-green flat-front base and wall cabinets with slim brushed-steel bar handles, a light oak worktop, white rectangular wall tiles in a simple stacked pattern as splashback; a built-in black four-zone ceramic hob with a slim stainless chimney extractor hood above it and a built-in single oven beneath; a plain white electric kettle; a wooden chopping board leaning on the tiles; a utensil jar.\n- Right run (frame right): matching sage cabinets and oak worktop, an integrated washing machine behind a cabinet door, a fruit bowl with lemons and bananas, two mugs and a glass cafetiere; nearest the door a tall white fridge-freezer with one small abstract postcard held by a magnet.\n- UK details: white flat-plate UK double plug sockets (square, three-pin, with rocker switches) above both worktops, a white light switch by the door, a tea towel hanging on the oven handle.\n- Floor: light natural oak with a small striped runner.",
+   "Clean, tidy, lived-in. Morning daylight from the window.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bathroom_01_doorway": {
+  "room": "bathroom",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "Images 1 and 2 show the living room and image 3 the bedroom of this same flat. Use them only as the style and material reference: the same white walls, white timber sash windows, light oak floor, natural daylight, warm colour, plants, the same mix of light wood, black metal and white furniture, and the same real-photo camera look. Do not copy their furniture or room shape.",
+   "Create a new photo of the flat's bathroom: small (about 2.4 m by 1.9 m), renovated, simple, white.",
+   "Camera: an iPhone held at about 1.5 m, standing in the doorway, landscape, looking into the room.",
+   "Layout, exactly:\n- Far wall: a white bath along the wall with a chrome shower over it and a single clear glass bath screen; white rectangular metro tiles in a brick pattern up to the ceiling around the bath; a small white timber sash window with frosted glass above the bath (no view); a few plain toiletry bottles in amber glass and white plastic with no labels on the bath ledge; a grey towel over the edge of the bath.\n- Left wall (frame left): a white wall-hung basin with a chrome tap, and above it a white wall cabinet with a single mirrored door. The mirror is seen at an angle and reflects only white tiles and the opposite wall, no person, no camera. A toothbrush cup and a small plant on the basin.\n- Right wall (frame right): a plain white toilet and a chrome heated ladder towel rail with a folded light-grey towel.\n- White tiles to half height on the other walls, white paint above; pale grey matt floor tiles; a grey cotton bath mat.",
+   "Clean and bright, soft daylight from the frosted window, real and slightly lived-in, not a showroom.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "hallway_01_to-front-door": {
+  "room": "hallway",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "Images 1 and 2 show the living room and image 3 the bedroom of this same flat. Use them only as the style and material reference: the same white walls, white timber sash windows, light oak floor, natural daylight, warm colour, plants, the same mix of light wood, black metal and white furniture, and the same real-photo camera look. Do not copy their furniture or room shape.",
+   "Create a new photo of the flat's entrance hallway: a narrow straight hall about 1.1 m wide and about 6 m long.",
+   "Camera: an iPhone held at about 1.5 m, standing at the living-room end of the hall, landscape, looking down the hall towards the front door at the far end.",
+   "Layout, exactly:\n- Far end: the flat's front door, white and panelled, with a brushed-steel lever handle and a plain coir door mat.\n- Left-hand wall (frame left), near the front door: a row of black metal coat hooks holding a dark wool coat, a black rain jacket and a plain canvas tote bag; beneath them a low two-tier wooden shoe rack with plain white trainers, black ankle boots and a pair of slides (no logos). Nearer the camera on the left: two white panelled internal doors, closed or ajar.\n- Right-hand wall (frame right), near the front door: a bicycle leaning against the wall, a simple dark-green steel commuter bike with mudguards and a black saddle, no logos or decals. Nearer the camera on the right: two white panelled internal doors, one slightly ajar with daylight spilling out.\n- A slim white radiator, a small round mirror, a simple white ceiling light.\n- Light natural oak floorboards running along the hall, white walls.",
+   "Bright enough from the open doors, slightly dimmer than the rooms. Tidy and lived-in.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway#fix1": {
+  "plate": "studio_01_doorway",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_01_doorway_a2.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "Remove every brand name, logo and bit of printed text from the music gear and the laptop: the MIDI keyboard, the pad controller, the audio interface, both monitor speakers and the laptop bezel and lid must be completely plain, unbranded matt black or grey. Make the keyboard's red trim plain black. Keep the laptop screen as it is but with no readable text.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_01_doorway#fix1": {
+  "plate": "kitchen_01_doorway",
+  "room": "kitchen",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/kitchen/_attempts/kitchen_01_doorway_a2.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "1. The cream ceramic utensil jar beside the hob: make it completely plain, with no printed words or pattern.",
+   "2. The abstract postcard on the fridge: remove the small caption at the bottom so it has only the abstract colour print and a plain white border.",
+   "3. Make sure the kettle, washing machine, oven and extractor have no brand logos.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bathroom_01_doorway#fix1": {
+  "plate": "bathroom_01_doorway",
+  "room": "bathroom",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/bathroom/_attempts/bathroom_01_doorway_a1.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "Make every toiletry bottle and jar completely plain: the amber glass pump bottles and the white bottles keep their shape and colour but have no labels, no text and no logos at all. The basin and tap have no brand marks.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_03_sofa-view": {
+  "room": "living",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa"
+  ],
+  "prompt": [
+   "ANGLE:1 and 2",
+   "Camera: seated on the beige sofa, phone at about 1.1 m, landscape, looking across the room at the long wall opposite the sofa (the wall the references do not show).",
+   "Foreground: the wooden coffee table with the closed laptop, two mugs, grey power bank and white cable, on the blue rug. Frame left: the window end, with the edge of the whiteboard and the desk with the black mesh chair and grey hoodie. Frame right: the end of the rustic dining table, a black chair and the silver task lamp by the other window.",
+   "The opposite wall itself is plain white with a white panelled door to the hallway standing ajar near the middle, a low light-oak sideboard beside it with a few books lying flat, a small plant and a small lamp, and one framed abstract print above it.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_05_window-corner": {
+  "room": "living",
+  "aspect": "3:4",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa"
+  ],
+  "prompt": [
+   "ANGLE:1 and 2",
+   "Camera: standing near the dining table, phone at about 1.5 m, portrait, looking towards the corner with the tall palm, the right-hand end of the sofa with the floral cushion and headphones, the stacked wooden stools and the window with sheer curtains (as on the right of image 1). A tighter, phone-height version of that part of the room, the kind of background a casual standing selfie would show.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bedroom_02_window-wall": {
+  "room": "bedroom",
+  "aspect": "3:4",
+  "refs": [
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Image 1 shows the bedroom from the bed corner, with the mirrored wardrobe straight ahead. The window wall behind that camera is visible only in the mirror reflection.",
+   "Camera: standing by the mirrored wardrobe, phone at about 1.5 m, portrait, turned around to face the window wall directly. Show the wall that the mirror shows, but seen directly, so it is NOT mirrored: in the reflection the window is left of centre and the bed's pillow end is on the right; seen directly, the white sash window is right of centre and the pillow end of the bed (pillows against the plain white wall, no headboard) is on the LEFT.",
+   "Show: the white timber sash window with the leafy trees and red-brick building outside, the double bed with the rumpled white duvet, the grey hoodie, the phone on its white cable and the plain dusty-blue book, the beige and cream pillows, light oak floor, warm soft morning light coming in through the window. The bedside table with the cage-bulb lamp, black alarm clock, plant and glass of water is beside the pillows.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bedroom_03_mirror-front": {
+  "room": "bedroom",
+  "aspect": "3:4",
+  "refs": [
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing about 1.5 m in front of the mirrored wardrobe, phone at about 1.5 m, portrait, facing the three mirror doors straight on, with the white shelving tower at the right edge. This is the background for a future mirror selfie.",
+   "The mirror reflects the room behind the camera, just as it does in image 1: the white sash window with trees and red brick outside, the bed with the rumpled white duvet, grey hoodie and pillows, and the bedside table. The reflection shows NO person, no phone and no camera: just the room. The geometric black wire pendant may be visible at the top.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bedroom_04_pillow-selfie": {
+  "room": "bedroom",
+  "aspect": "3:4",
+  "refs": [
+   "@bedroom_01_wardrobe-mirror"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: a phone held about 60 cm above the pillows at a slight downward angle, as if lying in bed and holding the phone at arm's length. Portrait. This is the background for a future in-bed selfie.",
+   "Show: the beige and cream pillows against the plain white wall (no headboard), the rumpled white duvet, part of the grey hoodie, and at the edge of the frame the light-wood bedside table with the cage-bulb lamp, the black alarm clock, the small plant in a glass and the glass of water. Soft warm morning light.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_02_desk-side": {
+  "room": "studio",
+  "aspect": "3:4",
+  "refs": [
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing just inside the door at the near end of the desk, phone at about 1.3 m, portrait, looking along the length of the desk towards the window. This is the side view of the desk, the most-repeated future shot (someone seated at the desk would be seen in profile).",
+   "Frame left: the desk running away from the camera along the left wall, with the near monitor speaker on its foam pad, the audio interface, the open laptop, the small pad-and-knob controller in front of it (no piano keys), a pair of black over-ear headphones, the far speaker, the black clamp lamp, the mug and the cables, and the two acoustic panels on the wall above. Centre and right: the black mesh chair with the charcoal hoodie, pushed out from the desk, and the white sash window at the far end with the radiator below and the sheer curtain. Light oak floor, small rug. All gear plain and unbranded.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_03_chair-selfie": {
+  "room": "studio",
+  "aspect": "3:4",
+  "refs": [
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: sitting in the desk chair, turned away from the desk, phone at about 1.1 m, portrait, looking at the wall behind the chair, which is the right-hand wall in image 1. This is the background of a seated front-camera selfie.",
+   "Show: the low white shelf unit with a few books (no readable spines), the small plant and the folded blanket, the square dark-grey acoustic panel on the wall above it, plain white wall, the edge of the white sash window and curtain at the left of the frame, light oak floor. Keep it plain; nothing else on this wall.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_04_desk-pov": {
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: sitting at the desk, phone at about 1.1 m, landscape, looking straight at the desk and the wall above it. This is the background for future shots of hands on the controllers.",
+   "Show, from left to right: the near monitor speaker on its foam pad, the audio interface, the open laptop with the dark music-production arrangement view (coloured blocks, no readable text), the far speaker, the black clamp lamp; in front of the laptop, the small square pad-and-knob controller (a grid of pads plus knobs, no piano keys) and a pair of black over-ear headphones, the mug, a few cables; the two dark-grey acoustic panels on the white wall above; the edge of the sash window on the right. All gear plain and unbranded.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_02_reverse-to-door": {
+  "room": "kitchen",
+  "aspect": "3:4",
+  "refs": [
+   "@kitchen_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing at the sink by the window, phone at about 1.5 m, portrait, looking back along the kitchen towards the doorway. This is the reverse view, which the reference does not show.",
+   "Seen from this end, the hob run (black hob, extractor, oven with tea towel, kettle, chopping board, utensil jar) is now on the RIGHT, and the run with the washing machine, fruit bowl, mugs and cafetiere is on the LEFT, with the tall white fridge-freezer (abstract postcard) at the far left beside the doorway. The far wall (invented, keep it simple): plain white wall with the open doorway to the hall in it, a white panelled door standing open, a white light switch, and a glimpse of the light oak hall floor. Same matt sage cabinets, oak-effect worktops, white tiles and UK sockets. Light oak floor with the striped runner.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_03_counter": {
+  "room": "kitchen",
+  "aspect": "3:4",
+  "refs": [
+   "@kitchen_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing at the hob run, phone at about 1.5 m, portrait, looking at the counter corner by the window: the white kettle, the plain utensil jar, the bamboo chopping board, part of the black hob, the UK double socket on the tiles, the sink and the herb pot on the sill of the sash window. A tighter phone-height detail of that corner, as a background for a kettle or mug shot.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bathroom_02_mirror-cabinet": {
+  "room": "bathroom",
+  "aspect": "3:4",
+  "refs": [
+   "@bathroom_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing at the basin, phone at about 1.5 m, portrait, facing the white mirror-fronted cabinet straight on. This is the background for a future bathroom mirror selfie.",
+   "Show: the cabinet with its single mirror door, the white basin with the chrome tap, the plain toothbrush cup and the small trailing plant below, white tiles. The mirror reflects the opposite wall behind the camera: white tiles, the chrome heated towel rail with the grey towel and part of the white toilet. The reflection shows NO person, no phone and no camera.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bathroom_03_reverse-to-door": {
+  "room": "bathroom",
+  "aspect": "3:4",
+  "refs": [
+   "@bathroom_01_doorway"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing at the far end by the bath, phone at about 1.5 m, portrait, looking back towards the doorway. This is the reverse view.",
+   "Seen from here, the basin with the mirror cabinet is on the RIGHT, and the white toilet and the chrome heated towel rail with the grey towel are on the LEFT. The door wall (invented, keep it simple): the white panelled door standing ajar onto the hall, a single chrome hook with a grey towel, white tiles to half height and white paint above. Pale grey floor tiles, grey bath mat.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "hallway_02_to-living-room": {
+  "room": "hallway",
+  "aspect": "3:4",
+  "refs": [
+   "@hallway_01_to-front-door",
+   "@living_01_dining-sofa-window"
+  ],
+  "prompt": [
+   "ANGLE:1 and 2",
+   "Image 1 is the hallway; image 2 is the living room it leads to.",
+   "Camera: standing just inside the front door, phone at about 1.5 m, portrait, looking back down the hall towards the living room at the far end. This is the reverse of image 1.",
+   "Seen from here, the dark-green bicycle leans against the LEFT-hand wall near the camera; the coat hooks and shoe rack are behind the camera and out of frame. White panelled internal doors on both side walls. At the far end, the living-room door stands open, and through it you see a sunlit slice of the living room from image 2: the beige sofa against the far wall with framed prints above it. Light oak floorboards, white walls, ceiling light, slim radiator.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "hallway_03_hooks-bike": {
+  "room": "hallway",
+  "aspect": "3:4",
+  "refs": [
+   "@hallway_01_to-front-door"
+  ],
+  "prompt": [
+   "ANGLE:1",
+   "Camera: standing in the middle of the hall, phone at about 1.5 m, portrait, looking towards the front door corner, closer than image 1: the black coat hooks with the dark wool coat, black rain jacket and canvas tote, the wooden shoe rack with plain white trainers, black ankle boots and slides, the coir mat, the white front door, and the dark-green bike leaning on the right-hand wall. Plain, no logos anywhere on the bike or the shoes.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway#fix2-nokeys": {
+  "plate": "studio_01_doorway",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_01_doorway_a3.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every other object.",
+   "1. Remove the MIDI piano keyboard from the desk completely. Where it was, the light oak desk top is bare, except that the small square pad controller (a grid of pads plus a row of knobs, no piano keys) now sits in front of the laptop, slightly angled, with a pair of plain black over-ear headphones lying beside it.",
+   "2. There must be no piano keys or keyboard instrument anywhere in the image.",
+   "No other changes.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_02_reverse-to-door#fix1": {
+  "plate": "kitchen_02_reverse-to-door",
+  "room": "kitchen",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/kitchen/_attempts/kitchen_02_reverse-to-door_a1.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "Remove the brand logo and all printed text and dial markings from the white washing machine so its front is completely plain. Also make sure the kettle, cafetiere, fridge and sink have no logos or text.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "kitchen_03_counter#fix1": {
+  "plate": "kitchen_03_counter",
+  "room": "kitchen",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/kitchen/_attempts/kitchen_03_counter_a1.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "Remove the faint embossed lettering from the bottom of the stainless-steel sink bowl so it is plain brushed steel. Make sure the kettle, hob, oven and extractor have no logos or text.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_03_sofa-view#gpt": {
+  "room": "living",
+  "aspect": "4:3",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa"
+  ],
+  "prompt": [
+   "ANGLE:1 and 2",
+   "Camera: seated on the beige sofa, phone at about 1.1 m, landscape, looking across the room at the long wall opposite the sofa (the wall the references do not show).",
+   "Foreground: the wooden coffee table with the closed laptop, two mugs, grey power bank and white cable, on the blue rug. Frame left: the window end, with the edge of the whiteboard and the desk with the black mesh chair and grey hoodie. Frame right: the end of the rustic dining table, a black chair and the silver task lamp by the other window.",
+   "The opposite wall itself is plain white with a white panelled door to the hallway standing ajar near the middle, a low light-oak sideboard beside it with a few books lying flat, a small plant and a small lamp, and one framed abstract print above it.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ],
+  "plate": "living_03_sofa-view",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "image_size": {
+   "width": 2048,
+   "height": 1536
+  }
+ },
+ "studio_04_desk-pov#fix1": {
+  "plate": "studio_04_desk-pov",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_04_desk-pov_a2.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, layout and every object.",
+   "Remove all printed text, model names and logos: the text under the laptop screen, the labels on the audio interface, the button labels on the pad controller and any marks on the speakers and headphones. They become plain, unbranded matt black. On the laptop screen, keep the coloured arrangement blocks but make any tiny interface text unreadable soft blur.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_03_sofa-view#fix1": {
+  "plate": "living_03_sofa-view",
+  "room": "living",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/living/_attempts/living_03_sofa-view_a4.png",
+   "@living_02_window-desk-sofa"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her living room. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours, the door, the sideboard, the print, the coffee table and every other object. Image 2 is the same living room from another angle.",
+   "1. The desk area on the left is her day-job desk, not a music setup: remove the two grey acoustic panels from the wall, the two monitor speakers, the pad controller, the audio interface, the laptop and their cables from the desk. The wooden desk keeps only the silver task lamp, a plain dark notebook and a pen. Plain white wall above the desk.",
+   "2. The whiteboard on the left wall shows the same loose handwritten marker notes as the whiteboard in image 2: the signal-flow boxes with arrows, the scribbled equations, the sketched waveform and the circled note \"kick ↔ sidechain?\".",
+   "No other changes. No musical instruments.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_04_desk-chair-view": {
+  "room": "living",
+  "aspect": "3:4",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@living_03_sofa-view"
+  ],
+  "prompt": [
+   "ANGLE:1, 2 and 3",
+   "Image 3 shows the wall opposite the sofa (door to the hallway, oak sideboard, abstract print) and the desk with the black mesh chair at the window end.",
+   "Camera: sitting in the black mesh desk chair at the window end of the room, turned away from the desk, phone at about 1.1 m, portrait, looking down the length of the room towards the dining end. This is the background of a seated selfie at her desk.",
+   "Frame right: the beige sofa along the right-hand wall with the navy and floral cushions, the black headphones, the leaning frames and the prints above (the same artworks as in image 1). Centre: the wooden coffee table with laptop, mugs and power bank on the blue rug, and beyond it the rustic dining table with black chairs, the silver task lamp and the far window with sheer curtains. Frame left: the edge of the wall from image 3 with the oak sideboard and the door ajar.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_04_desk-chair-view#gpt": {
+  "room": "living",
+  "aspect": "3:4",
+  "refs": [
+   "@living_01_dining-sofa-window",
+   "@living_02_window-desk-sofa",
+   "@living_03_sofa-view"
+  ],
+  "prompt": [
+   "ANGLE:1, 2 and 3",
+   "Image 3 shows the wall opposite the sofa (door to the hallway, oak sideboard, abstract print) and the desk with the black mesh chair at the window end.",
+   "Camera: sitting in the black mesh desk chair at the window end of the room, turned away from the desk, phone at about 1.1 m, portrait, looking down the length of the room towards the dining end. This is the background of a seated selfie at her desk.",
+   "Frame right: the beige sofa along the right-hand wall with the navy and floral cushions, the black headphones, the leaning frames and the prints above (the same artworks as in image 1). Centre: the wooden coffee table with laptop, mugs and power bank on the blue rug, and beyond it the rustic dining table with black chairs, the silver task lamp and the far window with sheer curtains. Frame left: the edge of the wall from image 3 with the oak sideboard and the door ajar.",
+   "CANON",
+   "PHONE",
+   "NO_TEXT",
+   "EMPTY"
+  ],
+  "plate": "living_04_desk-chair-view",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "image_size": {
+   "width": 1536,
+   "height": 2048
+  }
+ },
+ "living_04_desk-chair-view#fix1": {
+  "plate": "living_04_desk-chair-view",
+  "room": "living",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/living/_attempts/living_04_desk-chair-view_a3.png",
+   "@living_01_dining-sofa-window"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her living room. Make only this correction and keep everything else exactly the same: same framing, camera, perspective, light, colours and every object.",
+   "The right-hand wall (the wall the sofa stands against, with the framed prints) has NO window. Remove the tall window and its sheer curtain on the right-hand wall near the far corner, and continue the plain white wall there, with the string of small globe lights hanging down the corner beside the far window, as in image 2. The only window at this end of the room is the one on the far wall behind the dining table.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "bedroom_02_window-wall#fix1": {
+  "plate": "bedroom_02_window-wall",
+  "room": "bedroom",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/bedroom/bedroom_02_window-wall.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours and every other object.",
+   "Remove the small light-wood bedside table and everything on it (the cage-bulb lamp, the alarm clock, the plant and the glass of water) from the corner between the pillows and the window wall. In its place there is just plain white wall, white skirting and light oak floor; the pillows and the bed stay exactly as they are. (Her bedside table is on the other side of the bed, out of frame.)",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "living_04_desk-chair-view#fix2": {
+  "plate": "living_04_desk-chair-view",
+  "room": "living",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/living/living_04_desk-chair-view.png",
+   "@living_01_dining-sofa-window"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo. Make only these corrections and keep everything else exactly the same: same framing, camera, perspective, light, colours and every other object.",
+   "Image 2 is the same living room from another angle and is the reference for the dining table.",
+   "1. Turn the rustic plank dining table 90 degrees so that its long axis points towards the far window: one short end faces the window and the other short end faces the camera, and one long side faces the sofa, as in image 2. There are exactly four black shell chairs, two along each long side. Keep the same table, chairs, placemats, plant pot and notebook, and keep the silver floor lamp beside the window.",
+   "2. The string of small globe lights hanging in the far corner is switched off (plain white globes, not glowing), as in image 2.",
+   "No other changes.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway#spare1": {
+  "plate": "studio_01_doorway",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_01_doorway.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, window, curtain, radiator, desk, chair, rug, shelf, every object on the desk and every furniture position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "1. Remove all three dark-grey fabric acoustic panels: the two large square panels on the left wall above the desk, and the one on the right-hand wall above the low white shelf (partly cut off at the right edge of the frame). Where they were there is now plain white painted wall, the same white and the same light as the wall around it, with no outlines, marks, screw holes or shadows left behind.",
+   "2. On the left wall above the desk, roughly above the laptop and at about the height of the lamp head, add one small unframed postcard (about A6, landscape) stuck to the wall with two short strips of masking tape at its top corners: a simple abstract image of soft blue and pale orange shapes, no text, no figures.",
+   "3. Add a little spare-room reality in the narrow strip of floor between the right-hand end of the radiator and the window end of the low white shelf: a plain white metal clothes airer (drying rack), folded flat and closed, leaning against the window wall, about 1.1 m tall, nothing hanging on it; and on the floor in front of its foot, tucked beside the end of the shelf, two plain brown cardboard boxes stacked, closed with clear tape, the lower one about 45 cm wide and 30 cm tall, the upper one smaller, with no print, labels or text on them.",
+   "4. Keep the desk and everything on it exactly as it is: the laptop on its stand, the two small black speakers on their grey foam pads, the black audio interface, the 4x4 pad controller, the headphones, the mug, the black anglepoise lamp, the cables and the power strip under the desk. Keep the black mesh chair and the hoodie, the rug, the sash window with its sheer curtain, the radiator and the low white shelf with its books, plant, blanket and slippers exactly as they are.",
+   "The result is still a tidy-ish, lived-in spare room, not messy: nothing else is added.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_02_desk-side#spare1": {
+  "plate": "studio_02_desk-side",
+  "room": "studio",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_02_desk-side.png",
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, window, curtain, radiator, desk, chair, rug, shelf, every object on the desk and every furniture position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the already-edited master photo of the same room from the doorway. Use image 2 only to see where the added items sit and what they look like (the postcard, the folded airer and the cardboard boxes); they must match image 2 exactly wherever this view shows the same place. Do not take image 2's framing: the framing, crop and camera of image 1 must not move.",
+   "1. Remove all three dark-grey fabric acoustic panels: the two square panels on the left wall above the desk (the nearer one is cut off by the left edge of the frame), and the narrow strip of a panel on the right-hand wall at the top right edge of the frame, above the shelf. Where they were there is now plain white painted wall, the same white and light as the wall around it, with no outlines, marks, holes or shadows left behind.",
+   "2. On the left wall above the desk, roughly above the laptop and at about the height of the lamp head, the same postcard as in image 2: one small unframed postcard (about A6, landscape) stuck to the wall with two short strips of masking tape at its top corners: a simple abstract image of soft blue and pale orange shapes, no text, no figures.",
+   "3. In the narrow strip of floor between the right-hand end of the radiator and the window end of the low white shelf: a plain white metal clothes airer (drying rack), folded flat and closed, leaning against the window wall, about 1.1 m tall, nothing hanging on it; and on the floor in front of its foot, tucked beside the end of the shelf, two plain brown cardboard boxes stacked, closed with clear tape, the lower one about 45 cm wide and 30 cm tall, the upper one smaller, with no print, labels or text on them. From this angle they are partly hidden behind the chair and the hoodie; that is fine. They are the same airer and boxes as in image 2.",
+   "4. Keep the desk and everything on it exactly as it is, and keep the chair, hoodie, rug, window, curtain, radiator and shelf exactly as they are.",
+   "The result is still a tidy-ish, lived-in spare room, not messy: nothing else is added.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_03_chair-selfie#spare1": {
+  "plate": "studio_03_chair-selfie",
+  "room": "studio",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_03_chair-selfie.png",
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, window, curtain, radiator, desk, chair, rug, shelf, every object on the desk and every furniture position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the already-edited master photo of the same room from the doorway. Use image 2 only to see where the added items sit and what they look like (the postcard, the folded airer and the cardboard boxes); they must match image 2 exactly wherever this view shows the same place. Do not take image 2's framing: the framing, crop and camera of image 1 must not move.",
+   "1. Remove the dark-grey fabric acoustic panel from the wall above the low white shelf. Where it was there is now plain white painted wall, the same white and light as the wall around it, with no outline, marks, holes or shadow left behind. That wall stays bare and plain.",
+   "2. In this view the radiator and window are on the left and the low white shelf is on the right. Add, in the narrow strip of floor between the right-hand end of the radiator and the window end of the low white shelf: a plain white metal clothes airer (drying rack), folded flat and closed, leaning against the window wall, about 1.1 m tall, nothing hanging on it; and on the floor in front of its foot, tucked beside the end of the shelf, two plain brown cardboard boxes stacked, closed with clear tape, the lower one about 45 cm wide and 30 cm tall, the upper one smaller, with no print, labels or text on them. They are the same airer and boxes as in image 2, in the same place. Keep the books, plant, blanket and slippers on the shelf fully visible.",
+   "3. Keep the window, curtain, radiator, shelf, rug and floor exactly as they are.",
+   "The result is still a tidy-ish, lived-in spare room, not messy: nothing else is added.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_04_desk-pov#spare1": {
+  "plate": "studio_04_desk-pov",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_04_desk-pov.png",
+   "@studio_01_doorway"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, window, curtain, radiator, desk, chair, rug, shelf, every object on the desk and every furniture position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the already-edited master photo of the same room from the doorway. Use image 2 only to see where the added items sit and what they look like (the postcard, the folded airer and the cardboard boxes); they must match image 2 exactly wherever this view shows the same place. Do not take image 2's framing: the framing, crop and camera of image 1 must not move.",
+   "1. Remove both large dark-grey fabric acoustic panels from the wall above the desk. Where they were there is now plain white painted wall, the same white and light as the wall around it, with no outlines, marks, holes or shadows left behind.",
+   "2. On the wall above the desk, slightly left of the laptop and well above it, the same postcard as in image 2: one small unframed postcard (about A6, landscape) stuck to the wall with two short strips of masking tape at its top corners: a simple abstract image of soft blue and pale orange shapes, no text, no figures. It is small: about the width of the pad controller.",
+   "3. Keep the desk and everything on it exactly as it is: both small black speakers on their grey foam pads, the audio interface, the laptop on its stand with the same screen, the 4x4 pad controller, the mug, the headphones, the black anglepoise lamp and the cables. Keep the window, curtain and radiator on the right exactly as they are.",
+   "The result is still a tidy-ish, lived-in spare room, not messy: nothing else is added.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_04_desk-pov#canon1": {
+  "plate": "studio_04_desk-pov",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_04_desk-pov_local16-input.png",
+   "assets/belongings/refs/pad-controller__render_v3.png"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, postcard, window, curtain, radiator, desk, chair, shelf, every object on the desk and its position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the product reference photo of her pad controller. Use image 2 ONLY for the design of the controller; take nothing else from it (not its background, its light, its camera angle or its scale).",
+   "1. The black pad controller on the desk, in front of the laptop stand between the mug and the headphones, must be exactly the design in image 2. It already almost is (its fifth pad column was removed by retouching, so the right-hand strip may show faint smudges). Keep its position, size, footprint, angle and perspective on the desk exactly, and keep its light and shadow matching the room. Make it read cleanly as: a thin matte black slab; EXACTLY 16 square soft off-white pads in a 4 x 4 grid (four rows of four, all complete, evenly spaced and aligned square to the slab edges), set towards the front left of the top surface; to the right of the pad grid a plain, clean, even matte black empty strip with nothing on it; EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width just behind the pads, plus a back row of 3 behind the right-hand half; one black USB cable leaving the back right edge. Do NOT add any pads: 4 columns x 4 rows = 16 pads. No buttons, no button rows, no screen, no faders, no keys, no text, no logo.",
+   "2. The front edge of the silver laptop stand under the laptop is plain metal with no marking or text.",
+   "3. Keep the laptop on its stand with the same screen, the off-white ribbed mug, the headphones, both speakers on their foam pads, the audio interface, the lamp, the cables and the postcard exactly as they are.",
+   "Nothing else is added or changed.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway#canon1": {
+  "plate": "studio_01_doorway",
+  "room": "studio",
+  "aspect": "4:3",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_01_doorway__pre-canon-props.png",
+   "assets/belongings/refs/pad-controller__render_v3.png",
+   "@studio_04_desk-pov"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, postcard, window, curtain, radiator, desk, chair, shelf, every object on the desk and its position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the product reference photo of her pad controller. Use image 2 ONLY for the design of the controller; take nothing else from it (not its background, its light, its camera angle or its scale).",
+   "Image 3 is the already-corrected close-up photo of the same desk in the same room; the controller in it is correct. Use image 3 only to see how the correct controller looks in this room's light and how big it is next to the laptop, the mug and the headphones. Do not take image 3's framing: the framing, crop and camera of image 1 must not move.",
+   "1. Replace the black pad controller on the desk (in front of the laptop stand, between the laptop and the headphones, behind the mug) with the controller from images 2 and 3. The current one is the wrong design: remove all of it, including its long pad grid, its rows of small buttons and its extra knobs. Put the correct controller in exactly the same place, with the same footprint size, the same angle (its edges parallel to the desk edges, as now) and the same perspective, sitting flat on the desk with a soft contact shadow matching the room's light. It is: a thin matte black slab; EXACTLY 16 square soft off-white pads in a 4 x 4 grid (four rows of four, all complete, evenly spaced and aligned square to the slab edges), set towards the front left of the top surface; to the right of the pad grid a plain, clean, even matte black empty strip with nothing on it; EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width just behind the pads, plus a back row of 3 behind the right-hand half; one black USB cable leaving the back right edge. Do NOT add any pads: 4 columns x 4 rows = 16 pads. No buttons, no button rows, no screen, no faders, no keys, no text, no logo.",
+   "2. Keep the laptop on its stand with the same screen, the off-white ribbed mug, the headphones, both speakers on their foam pads, the audio interface, the lamp, the cables and the postcard exactly as they are.",
+   "Nothing else is added or changed.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_02_desk-side#canon1": {
+  "plate": "studio_02_desk-side",
+  "room": "studio",
+  "aspect": "3:4",
+  "refs": [
+   "assets/locations/flat/plates/studio/_superseded/studio_02_desk-side__pre-canon-props.png",
+   "assets/belongings/refs/pad-controller__render_v3.png",
+   "@studio_04_desk-pov"
+  ],
+  "prompt": [
+   "Image 1 is a finished photo of her spare second bedroom, which has a desk in it. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same camera position, lens, framing, perspective and crop, the same room geometry, walls, postcard, window, curtain, radiator, desk, chair, shelf, every object on the desk and its position, the same floor, light direction, shadows and colours. Do not tidy, restyle or re-render the room. Change only the following:",
+   "Image 2 is the product reference photo of her pad controller. Use image 2 ONLY for the design of the controller; take nothing else from it (not its background, its light, its camera angle or its scale).",
+   "Image 3 is the already-corrected close-up photo of the same desk in the same room; the controller in it is correct. Use image 3 only to see how the correct controller looks in this room's light and how big it is next to the laptop, the mug and the headphones. Do not take image 3's framing: the framing, crop and camera of image 1 must not move.",
+   "1. Replace the black pad controller on the desk (to the right of the laptop stand, in front of the headphones, behind the mug) with the controller from images 2 and 3. The current one is the wrong design: remove all of it, including its long pad grid, its rows of small buttons and its extra knobs. Put the correct controller in exactly the same place, with the same footprint size, the same angle (its edges parallel to the desk edges, as now) and the same perspective, sitting flat on the desk with a soft contact shadow matching the room's light. It is: a thin matte black slab; EXACTLY 16 square soft off-white pads in a 4 x 4 grid (four rows of four, all complete, evenly spaced and aligned square to the slab edges), set towards the front left of the top surface; to the right of the pad grid a plain, clean, even matte black empty strip with nothing on it; EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width just behind the pads, plus a back row of 3 behind the right-hand half; one black USB cable leaving the back right edge. Do NOT add any pads: 4 columns x 4 rows = 16 pads. No buttons, no button rows, no screen, no faders, no keys, no text, no logo.",
+   "2. Keep the laptop on its stand with the same screen, the off-white ribbed mug, the headphones, both speakers on their foam pads, the audio interface, the lamp, the cables and the postcard exactly as they are.",
+   "Nothing else is added or changed.",
+   "CANON",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_01_doorway#canon2-crop": {
+  "plate": "studio_01_doorway",
+  "room": "studio",
+  "aspect": "4:3",
+  "crop_edit": true,
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_01_doorway_crop-input.png",
+   "assets/belongings/refs/pad-controller__render_v3.png",
+   "assets/locations/flat/plates/studio/_attempts/studio_04_desk-pov_a5c_controller-crop.png"
+  ],
+  "prompt": [
+   "Image 1 is a close crop of a finished photo of the desk in her spare second bedroom. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same framing, perspective and crop, the same desk, laptop and stand, speaker, headphones, mug, cables, wall, light direction, shadows, colours and grain. Do not restyle or re-render the scene. Change only the following:",
+   "Image 2 is the product reference photo of her pad controller. Use image 2 ONLY for the design of the controller; take nothing else from it (not its background, its light, its camera angle or its scale).",
+   "Image 3 is a close-up photo of the correct controller already sitting on this same desk, seen from a different angle. Use it to see how the correct controller looks in this room's light and how big it is next to the laptop and the headphones. Do not take its framing or angle.",
+   "1. Replace the black pad controller on the desk (in the middle of the image, between the laptop and the headphones, behind the mug) with the controller from images 2 and 3. The current one is the wrong design: remove all of it, including its long pad grid, its rows of small buttons, its extra knobs and any markings. Put the correct controller in exactly the same place, with the same footprint size, its edges parallel to the desk edges as now, in the same perspective, sitting flat on the desk with a soft contact shadow matching the room's light. Orient it as she would use it sitting at the desk facing the wall: the pad grid on the side nearest the front edge of the desk, the knobs behind the pads towards the wall, and the empty black strip beside the pad grid on the window side (further from the camera). It is: a thin matte black slab; EXACTLY 16 square soft off-white pads in a 4 x 4 grid (four rows of four, all complete, evenly spaced and aligned square to the slab edges), set towards the front left of the top surface; to the right of the pad grid a plain, clean, even matte black empty strip with nothing on it; EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width just behind the pads, plus a back row of 3 behind the right-hand half; one black USB cable leaving the back right edge. Do NOT add any pads: 4 columns x 4 rows = 16 pads. No buttons, no button rows, no screen, no faders, no keys, no text, no logo. Count carefully: 6 knobs in the front row plus 3 in the back row = 9 knobs; 4 x 4 = 16 pads. No marking, text or logo on any edge or surface.",
+   "2. Keep the laptop on its stand, the mug, the headphones, the speaker and the cables exactly as they are.",
+   "Nothing else is added or changed.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ },
+ "studio_02_desk-side#canon2-crop": {
+  "plate": "studio_02_desk-side",
+  "room": "studio",
+  "aspect": "4:3",
+  "crop_edit": true,
+  "refs": [
+   "assets/locations/flat/plates/studio/_attempts/studio_02_desk-side_crop-input.png",
+   "assets/belongings/refs/pad-controller__render_v3.png",
+   "assets/locations/flat/plates/studio/_attempts/studio_04_desk-pov_a5c_controller-crop.png"
+  ],
+  "prompt": [
+   "Image 1 is a close crop of a finished photo of the desk in her spare second bedroom. Edit image 1 with minimal changes. Keep everything else exactly as it is: the same framing, perspective and crop, the same desk, laptop and stand, speaker, headphones, mug, cables, wall, light direction, shadows, colours and grain. Do not restyle or re-render the scene. Change only the following:",
+   "Image 2 is the product reference photo of her pad controller. Use image 2 ONLY for the design of the controller; take nothing else from it (not its background, its light, its camera angle or its scale).",
+   "Image 3 is a close-up photo of the correct controller already sitting on this same desk, seen from a different angle. Use it to see how the correct controller looks in this room's light and how big it is next to the laptop and the headphones. Do not take its framing or angle.",
+   "1. Replace the black pad controller on the desk (in the middle of the image, in front of the headphones, to the right of the laptop, behind the mug) with the controller from images 2 and 3. The current one is the wrong design: remove all of it, including its long pad grid, its rows of small buttons, its extra knobs and any markings. Put the correct controller in exactly the same place, with the same footprint size, its edges parallel to the desk edges as now, in the same perspective, sitting flat on the desk with a soft contact shadow matching the room's light. Orient it as she would use it sitting at the desk facing the wall: the pad grid on the side nearest the front edge of the desk, the knobs behind the pads towards the wall, and the empty black strip beside the pad grid on the window side (further from the camera). It is: a thin matte black slab; EXACTLY 16 square soft off-white pads in a 4 x 4 grid (four rows of four, all complete, evenly spaced and aligned square to the slab edges), set towards the front left of the top surface; to the right of the pad grid a plain, clean, even matte black empty strip with nothing on it; EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width just behind the pads, plus a back row of 3 behind the right-hand half; one black USB cable leaving the back right edge. Do NOT add any pads: 4 columns x 4 rows = 16 pads. No buttons, no button rows, no screen, no faders, no keys, no text, no logo. Count carefully: 6 knobs in the front row plus 3 in the back row = 9 knobs; 4 x 4 = 16 pads. No marking, text or logo on any edge or surface.",
+   "2. Keep the laptop on its stand, the mug, the headphones, the speaker and the cables exactly as they are.",
+   "Nothing else is added or changed.",
+   "NO_TEXT",
+   "EMPTY"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "tool": "gen_image",
+  "created": "2026-12-03T22:45:16+0000",
+  "spec_path": "posts/drafts/2026-12-03-day-one/specs/01_studio_closed.json",
+  "spec": {
+    "room": "studio",
+    "plates": [
+      {
+        "file": "studio_04_desk-pov",
+        "role": "the desk itself: match the desk, speakers, pad controller, lamp, panels and window exactly; camera stands a little further back than this view."
+      },
+      {
+        "file": "studio_01_doorway",
+        "role": "the studio master plate, for the layout, the colours and the sash window."
+      }
+    ],
+    "camera": "none",
+    "scene": "No person in frame. Early evening, just after dusk, rain streaking down the sash window above the desk, the street outside blue-grey with a few lit windows across the road. The anglepoise lamp is ON, casting a small warm pool on the desk. The laptop sits on its stand but its lid is CLOSED. The 4x4 pad controller lies untouched beside it, its cable coiled. A half-drunk mug of tea on the desk. NO phone anywhere in the frame: she is holding the phone that takes this photo. Over-ear headphones hang on the corner of the chair. Quiet, slightly melancholic, ordinary. Shot handheld on the rear camera from standing height just inside the room, slightly tilted, imperfect framing, phone night-mode noise in the shadows.",
+    "light": "dusk, lamp on, rain",
+    "anchors": [
+      "the light-oak desk with black legs",
+      "the closed laptop on its stand",
+      "the 4x4 pad controller",
+      "the black anglepoise lamp switched on",
+      "the two small black speakers on grey foam pads",
+      "the sash window with rain on it"
+    ],
+    "face_visible": false,
+    "out": "posts/drafts/2026-12-03-day-one/01_studio_closed.png",
+    "hair": "auburn/copper hair in two loose plaits with flyaway strands",
+    "clothing": "an oversized plain black hoodie",
+    "expression": "a neutral, slightly tired, candid expression, mouth relaxed and closed"
+  },
+  "camera": "none",
+  "face_visible": false,
+  "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+  "params": {
+    "image_size": {
+      "width": 1536,
+      "height": 2048
+    },
+    "quality": "high",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "refs": [
+    {
+      "label": "plate:studio/studio_04_desk-pov.png",
+      "file": "assets/locations/flat/plates/studio/studio_04_desk-pov.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe72/qMzzQUIIda91j9ky0r8US_studio_04_desk-pov.jpg"
+    },
+    {
+      "label": "plate:studio/studio_01_doorway.png",
+      "file": "assets/locations/flat/plates/studio/studio_01_doorway.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe72/WeXeG1RmaI7k4XeFSY3KC_studio_01_doorway.jpg"
+    }
+  ],
+  "seed": null,
+  "cost_est": 0.11,
+  "prompt": "ROOM REFERENCES: images 1, 2 are photos of her actual studio (second bedroom, a small music room with NO bed), empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Show exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 1 (studio/studio_04_desk-pov.png): the desk itself: match the desk, speakers, pad controller, lamp, panels and window exactly; camera stands a little further back than this view.\n- Image 2 (studio/studio_01_doorway.png): the studio master plate, for the layout, the colours and the sash window.\nFixed room description (canon): A white sash window on the west wall with a sheer curtain, a radiator below, and a view of trees and red-brick backs. A desk along the south wall: light-oak top, black metal legs. On it: two small black monitor speakers on grey foam pads; the laptop on a stand; a black audio interface; the pad-and-knob controller; a black clamp anglepoise lamp; a power strip and cables underneath. Two dark-grey fabric acoustic panels above the desk, and a third on the north wall. A low white shelf on the north wall with a few books, a pilea plant, a folded blanket and slippers. A black mesh office chair on a small pale rug.\nThese must be visible and match the references: the light-oak desk with black legs, the closed laptop on its stand, the 4x4 pad controller, the black anglepoise lamp switched on, the two small black speakers on grey foam pads, the sash window with rain on it.\n\nNo person in the frame at all: an iPhone photo of the place and objects only, as if she just took it and stepped away. Slightly crooked, casual framing, imperfect focus. No person in frame. Early evening, just after dusk, rain streaking down the sash window above the desk, the street outside blue-grey with a few lit windows across the road. The anglepoise lamp is ON, casting a small warm pool on the desk. The laptop sits on its stand but its lid is CLOSED. The 4x4 pad controller lies untouched beside it, its cable coiled. A half-drunk mug of tea on the desk. NO phone anywhere in the frame: she is holding the phone that takes this photo. Over-ear headphones hang on the corner of the chair. Quiet, slightly melancholic, ordinary. Shot handheld on the rear camera from standing height just inside the room, slightly tilted, imperfect framing, phone night-mode noise in the shadows. Nobody is in the frame: no person, no hands except as stated above, no one in a mirror or doorway. Light: dusk, lamp on, rain.\n\nReal-world scale and physics: every object has its true real-world size.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+  "out": "posts/drafts/2026-12-03-day-one/01_studio_closed_v2.png",
+  "status": "ok",
+  "request_id": "01a23e15-5a7d-7732-925d-6d32fbc27412",
+  "source_format": "PNG",
+  "size": [
+    1536,
+    2048
+  ],
+  "latency_s": 45.9
+}

@@ -1,0 +1,16 @@
+{
+  "room": "bedroom",
+  "plates": [
+    {"file": "bedroom_03_mirror-front", "role": "the mirrored wardrobe she photographs herself in and what the mirror reflects behind her: match it exactly."},
+    {"file": "bedroom_01_wardrobe-mirror", "role": "the bedroom master plate, for the bed, the pendant lamp, the window and the colours."}
+  ],
+  "camera": "mirror-selfie",
+  "scene": "Evening, rain on the bedroom window visible in the reflection, only the bedside lamp and the wire pendant on, warm and dim. She stands in front of the mirrored wardrobe taking a mirror selfie, the phone held in her RIGHT hand in front of her face so the phone covers most of her face (only her chin, a bit of jaw and her hair visible). Relaxed, slightly slouched, unposed, not looking cool, just documenting. The bed behind her is unmade. Phone in a plain thick black matte case, no visible camera island, no logos.",
+  "clothing": "an oversized black hoodie and loose black joggers, grey socks",
+  "hair": "relaxed and loose, slightly messy, falling over her shoulders",
+  "expression": "hidden behind the phone",
+  "light": "evening, warm lamp light, dim",
+  "anchors": ["the mirrored wardrobe doors", "the unmade white bed", "the black geometric wire pendant lamp", "the sash window with rain"],
+  "face_visible": "partial",
+  "out": "posts/drafts/2026-12-03-day-one/02_mirror.png"
+}

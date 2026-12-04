@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-03-day-one",
+  "status": "published",
+  "format": "carousel (2 images)",
+  "format_why": "quiet, rainy, reflective first day with no audio yet → still images; a 2-slide swipe = establishing mood + a partial self-introduction (face hidden) per the face rule",
+  "basis": [
+    "journal/2026/12/2026-12-03.md (source: mixed — creator replies: low day, started the project, rainy moody evening)"
+  ],
+  "topic_scan": [
+    "beginner 'day 1 ableton' space dominated by educators; small creators keep first-day posts to one relatable line + 4-5 tags (underbellybeats: 'Opening Ableton for the first time be like…') https://www.instagram.com/p/Db7GR2EANCE/",
+    "POV is the human faceless pattern: feet on desk, synth on lap, own hands — ~2M views (__thoj__) https://www.instagram.com/p/DXcK9iNjC6t/",
+    "earlier sessions: mood shot + tiny caption works; mirror selfie with phone covering face is a common human photo-dump pattern",
+    "Demi layer: dusk + rain palette, faceless/partial face, dry lowercase line, nothing performed"
+  ],
+  "assets": [
+    {
+      "file": "01_studio_closed.png",
+      "alt": "a spare room with a desk at dusk, rain on the sash window, desk lamp on, laptop closed next to a pad controller, empty chair, a folded clothes airer and two cardboard boxes in the corner",
+      "ai_label": true,
+      "review": "PASS (regenerated 2026-12-03 from the revised spare-room plates, no acoustic panels; laptop closed, lamp on, rain, dusk, no phone in frame; previous panelled version in _superseded/)"
+    },
+    {
+      "file": "02_mirror.png",
+      "alt": "mirror selfie in a dim bedroom, phone covering her face, oversized black hoodie, unmade bed behind, rain on the window",
+      "ai_label": true,
+      "review": "PASS (phone in right hand on image right; face hidden; ArcFace exempt)"
+    }
+  ],
+  "caption": "day one. ableton stayed closed.\nmade this instead.",
+  "hashtags": [
+    "#ableton",
+    "#learningmusic",
+    "#electronicmusic"
+  ],
+  "overlay_text": null,
+  "ai_label": true,
+  "crop": "4:5 feed (images are 3:4 — keep centre)",
+  "posting_window": "any evening 19:00–01:00 London; irregular",
+  "cost_usd_est": 0.5,
+  "publish_attempts": [
+    {
+      "when": "2026-12-03T23:05Z",
+      "via": "instagram.com web composer (Chrome)",
+      "result": "'Something went wrong' after crop→Next, 2x with 4.4MB PNGs, 1x with 1080x1350 JPEGs; nothing published"
+    },
+    {
+      "when": "2026-12-03T23:12Z",
+      "via": "web composer, single JPEG (diagnostic, not shared)",
+      "result": "same error → not carousel-specific. Console: 'ErrorUtils caught an error: Unable to fetch crossposting metadata'. Profile status all green."
+    },
+    {
+      "when": "2026-12-04T15:54Z",
+      "via": "web composer (Chrome), 2 JPEGs, 4:5 crop",
+      "result": "same 'Something went wrong' after crop->Next; console 'Unable to fetch crossposting metadata'; Try Again makes NO network request (client-side failure). Nothing published."
+    },
+    {
+      "when": "2026-12-04T16:18Z",
+      "via": "Meta Business Suite composer (Chrome), Instagram-only login, account switched to Creator",
+      "result": "PUBLISHED. Original C2PA-signed PNGs (1536x2048, IG auto-cropped to 4:5), alt text prefixed 'ai-generated image:'. BS showed 'trouble completing your request' while spinning but post went live."
+    }
+  ],
+  "upload_files": [
+    "upload/01_studio_closed.jpg",
+    "upload/02_mirror.jpg"
+  ],
+  "next_step": null,
+  "published_at": "2026-12-04T16:20Z",
+  "url": "https://www.instagram.com/p/DgiG3paJQtq/",
+  "ai_disclosure": "Account 'AI-generated profile' label shows on the post header. No per-post AI-label toggle in Business Suite or web edit (checked 2026-12-04). C2PA manifests kept in uploaded PNGs; alt text says ai-generated."
+}

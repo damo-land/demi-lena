@@ -1,0 +1,29 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:14:55+0000",
+  "job": "phone",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "4:3"
+  },
+  "inputs": [
+    "assets/belongings/refs/phone__crop_s3-mirror-back.jpg",
+    "assets/belongings/refs/phone__crop_day1-mirror-back.jpg"
+  ],
+  "prompt": "Images 1 and 2 show the back of her phone in mirror selfies. Make ONE clean reference photo showing TWO copies of this same phone lying flat side by side, seen straight from above: on the LEFT the BACK of the phone in its case, on the RIGHT the FRONT with the screen off (plain black glass). The design (canon): an ordinary generic smartphone, about 15 cm tall, in a thick, plain matte black silicone case with softly rounded edges and corners. On the back: ONE small round camera lens opening in the top-left corner and one tiny flash dot beside it, nothing else; no camera island, no multi-lens bump, no square module, no logo. On the front: a plain black screen with thin even bezels and a tiny front-camera dot at the top centre, with the black case rim around it. Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.098,
+  "status": "ok",
+  "request_id": "01a23e30-7e02-7e42-a873-1638f5c4c55d",
+  "source_format": "PNG",
+  "size": [
+    2400,
+    1792
+  ],
+  "latency_s": 33.4,
+  "verdict": "PASS (front judged against text only)"
+}

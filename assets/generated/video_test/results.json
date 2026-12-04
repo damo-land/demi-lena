@@ -1,0 +1,717 @@
+{
+  "cap_usd": 3.0,
+  "source_still": "assets/generated/bakeoff/round2/S2/P2.png",
+  "frames": {
+    "crop": {
+      "file": "assets/generated/video_test/frames/S2P2_crop_9x16.png",
+      "box": [
+        330,
+        0,
+        1482,
+        2048
+      ]
+    },
+    "start": {
+      "file": "assets/generated/video_test/frames/start.png",
+      "prompt": "Edit this photo. Replace the piano-style MIDI keyboard on the desk with a small, generic, unbranded pad controller: a compact black box about the size of a paperback with a 4x4 grid of square rubber pads (a few softly backlit) and a row of small knobs above them. It must have NO piano keys at all. Her right hand's fingertips rest on two of the pads, her left hand rests on the desk beside it. Remove any guitar or other musical instrument from the room. Keep everything else exactly as it is: the same woman (face shape, dense freckles, pale blue eyes, fair skin, auburn hair in two loose plaits with flyaways), her expression, dark oversized t-shirt, the room, window, desk lamp, speakers, plants, laptop, mug, the night lighting and colour, and the unretouched iPhone-photo quality with its noise and Smart-HDR look. Do not beautify, smooth or sharpen anything.",
+      "request_id": "01a23dd0-1b19-7f00-8af2-3ec27d3325a1",
+      "params": {
+        "aspect_ratio": "9:16",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "medium",
+        "seed": 31
+      },
+      "size": [
+        1536,
+        2752
+      ],
+      "url": "https://v3b.fal.media/files/b/0ab4fcc2/hChL1bgRHVdiOcSufevcP_start.png"
+    },
+    "end": {
+      "file": "assets/generated/video_test/frames/end.png",
+      "prompt": "Edit this photo to show the same moment about four seconds later, taken from the same handheld phone. Change only these things: her right hand has moved from the pads up to the row of knobs and is turning one small knob between thumb and forefinger, and her head is tilted slightly down as she glances at her hand. The handheld framing has drifted a little: the whole scene sits very slightly lower and to the left, with a barely noticeable tilt. The pad controller still has no piano keys. Keep everything else exactly as it is: the same woman (face shape, dense freckles, pale blue eyes, fair skin, auburn hair in two loose plaits with flyaways), her expression, dark oversized t-shirt, the room, window, desk lamp, speakers, plants, laptop, mug, the night lighting and colour, and the unretouched iPhone-photo quality with its noise and Smart-HDR look. Do not beautify, smooth or sharpen anything.",
+      "request_id": "01a23dd0-a59f-79c1-bf63-42e3ba151cf3",
+      "params": {
+        "aspect_ratio": "9:16",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "medium",
+        "seed": 31
+      },
+      "size": [
+        1536,
+        2752
+      ],
+      "url": "https://v3b.fal.media/files/b/0ab4fcc3/iKlb2keFKXEue8ZQ882fe_end.png"
+    }
+  },
+  "runs": {
+    "h3": {
+      "endpoint": "minimax/h3/image-to-video",
+      "args": {
+        "prompt": "Vertical handheld iPhone video, recorded by a friend sitting nearby in a dim London flat at night. Constant small handheld micro-shake and slight drift, the framing never fully still. The phone's autofocus briefly hunts and re-locks on her hands; auto-exposure shifts a little as the laptop screen glow changes. Smart-HDR phone look, noisy shadows, mild compression and rolling-shutter wobble. In real time, she taps a couple of pads on the small pad controller, then reaches up and turns a knob, glancing down at her hand; loose strands of hair move slightly. Ordinary unedited camera-roll footage. Avoid: cinematic camera moves, dolly, gimbal smoothness, slow motion, piano keys, guitar.",
+        "duration": 5,
+        "resolution": "768P",
+        "prompt_expansion_mode": "disabled"
+      },
+      "frames": "start+end",
+      "est_usd": 0.342,
+      "audio_toggle": "none exposed",
+      "status": "ok",
+      "request_id": "01a23dd1-9649-7173-a3ea-4562c697246d",
+      "secs": 200,
+      "file": "assets/generated/video_test/h3/clip.mp4",
+      "extra": {
+        "expanded_prompt": null
+      },
+      "review_auto": {
+        "width": 768,
+        "height": 1344,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_streams": [
+          {
+            "codec": "aac",
+            "rate": 32000
+          }
+        ],
+        "container_meta": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf63.20.101"
+        },
+        "n_frames": 124,
+        "duration_s": 5.17,
+        "audio_peak": 0.1654,
+        "global_motion_px_per_frame": {
+          "mean": 0.03,
+          "max": 0.45,
+          "jitter": 0.02,
+          "direction_flips": 1,
+          "net_dx": -0.0,
+          "net_dy": 0.5
+        },
+        "luma_mean_range": [
+          59.2,
+          66.2
+        ],
+        "end_match": {
+          "mae_last_vs_end": 8.95,
+          "mae_last_vs_start": 9.35,
+          "hand_region_mae_last_vs_end": 18.64,
+          "hand_region_mae_last_vs_start": 28.36,
+          "mae_first_vs_start": 8.31
+        },
+        "c2pa_scan": {
+          "c2pa": 18,
+          "jumb": 13,
+          "jumd": 8,
+          "cbor": 8,
+          "contentauth": 1,
+          "SynthID": 0,
+          "uuid": 2,
+          "c2pa_bmff_uuid": 2,
+          "top_level_boxes": [
+            "ftyp",
+            "uuid",
+            "moov",
+            "free",
+            "mdat"
+          ],
+          "has_c2pa": true
+        },
+        "frames_saved": [
+          "f000.jpg",
+          "f015.jpg",
+          "f031.jpg",
+          "f046.jpg",
+          "f062.jpg",
+          "f077.jpg",
+          "f093.jpg",
+          "f108.jpg",
+          "f123.jpg"
+        ],
+        "displacement_vs_frame0": {
+          "max_disp_px": 7.6,
+          "disp_range_x": [
+            -3.4,
+            0.1
+          ],
+          "disp_range_y": [
+            -0.0,
+            6.9
+          ]
+        }
+      },
+      "review_manual": {
+        "identity": 4.5,
+        "phone_feel": 2.5,
+        "motion_physics": 4,
+        "artefacts": 3.5,
+        "end_frame_match": 3.5,
+        "total_of_25": 18,
+        "notes": "Locked-off camera. Soft, defocused frames around 0.6-1.3 s read a bit like AF hunting; luma drifts 59-66 (small AE shift). Colour/tone shifts away from the input even at frame 0 (MAE 8.3). End pose is close but not exact (hand MAE 18.6). Quiet ambient audio track. 200 s render. Output is 768x1344 (4:7, not 9:16), so it needs a crop for Reels. The 'tone shift' MAE is partly a resize artefact of that aspect mismatch."
+      }
+    },
+    "gemini-omni-1.2": {
+      "endpoint": "google/gemini-omni-flash/v1.2/image-to-video",
+      "args": {
+        "prompt": "Vertical handheld iPhone video, recorded by a friend sitting nearby in a dim London flat at night. Constant small handheld micro-shake and slight drift, the framing never fully still. The phone's autofocus briefly hunts and re-locks on her hands; auto-exposure shifts a little as the laptop screen glow changes. Smart-HDR phone look, noisy shadows, mild compression and rolling-shutter wobble. In real time, she taps a couple of pads on the small pad controller, then reaches up and turns a knob, glancing down at her hand; loose strands of hair move slightly. Ordinary unedited camera-roll footage. Avoid: cinematic camera moves, dolly, gimbal smoothness, slow motion, piano keys, guitar.",
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "9:16"
+      },
+      "frames": "start+end",
+      "est_usd": 0.4195,
+      "audio_toggle": "none (native audio always on)",
+      "status": "ok",
+      "request_id": "01a23dd4-abc7-7cc3-88d5-f6224e2527bd",
+      "secs": 44,
+      "file": "assets/generated/video_test/gemini-omni-1.2/clip.mp4",
+      "extra": {},
+      "review_auto": {
+        "width": 720,
+        "height": 1280,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_streams": [
+          {
+            "codec": "aac",
+            "rate": 48000
+          }
+        ],
+        "container_meta": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "isommp42"
+        },
+        "n_frames": 120,
+        "duration_s": 5.0,
+        "audio_peak": 0.3565,
+        "global_motion_px_per_frame": {
+          "mean": 0.96,
+          "max": 3.03,
+          "jitter": 0.13,
+          "direction_flips": 3,
+          "net_dx": 0.7,
+          "net_dy": 3.2
+        },
+        "luma_mean_range": [
+          66.6,
+          69.5
+        ],
+        "end_match": {
+          "mae_last_vs_end": 5.16,
+          "mae_last_vs_start": 5.97,
+          "hand_region_mae_last_vs_end": 11.96,
+          "hand_region_mae_last_vs_start": 25.88,
+          "mae_first_vs_start": 5.34
+        },
+        "c2pa_scan": {
+          "c2pa": 36,
+          "jumb": 16,
+          "jumd": 9,
+          "cbor": 10,
+          "contentauth": 0,
+          "SynthID": 1,
+          "uuid": 2,
+          "c2pa_bmff_uuid": 2,
+          "top_level_boxes": [
+            "ftyp",
+            "uuid",
+            "moov",
+            "free",
+            "free",
+            "mdat"
+          ],
+          "has_c2pa": true
+        },
+        "frames_saved": [
+          "f000.jpg",
+          "f015.jpg",
+          "f030.jpg",
+          "f045.jpg",
+          "f060.jpg",
+          "f075.jpg",
+          "f090.jpg",
+          "f105.jpg",
+          "f119.jpg"
+        ],
+        "displacement_vs_frame0": {
+          "max_disp_px": 72.8,
+          "disp_range_x": [
+            -9.8,
+            2.6
+          ],
+          "disp_range_y": [
+            -0.0,
+            72.2
+          ]
+        }
+      },
+      "review_manual": {
+        "identity": 4.5,
+        "phone_feel": 3,
+        "motion_physics": 4,
+        "artefacts": 4,
+        "end_frame_match": 4,
+        "total_of_25": 19.5,
+        "notes": "Only model with camera movement: a drift/push-in and tilt mid-clip (mean 0.96 px/frame, low jitter 0.13). That reads as a smooth reframe, not shaky hands. Freckles are well kept and pads light up on tap. End frame mostly matched (hand MAE 12). Native audio always on (peak -9 dBFS). Fastest (44 s) and cheaper than Kling. Object inventory: pad controller, mug, lamp and speakers stay consistent. The laptop lid and mug change scale only through the push-in. No new objects."
+      }
+    },
+    "kling-v4": {
+      "endpoint": "kling/v4/image-to-video",
+      "args": {
+        "prompt": "Vertical handheld iPhone video, recorded by a friend sitting nearby in a dim London flat at night. Constant small handheld micro-shake and slight drift, the framing never fully still. The phone's autofocus briefly hunts and re-locks on her hands; auto-exposure shifts a little as the laptop screen glow changes. Smart-HDR phone look, noisy shadows, mild compression and rolling-shutter wobble. In real time, she taps a couple of pads on the small pad controller, then reaches up and turns a knob, glancing down at her hand; loose strands of hair move slightly. Ordinary unedited camera-roll footage. Avoid: cinematic camera moves, dolly, gimbal smoothness, slow motion, piano keys, guitar.",
+        "duration": 5,
+        "resolution": "720p",
+        "hdr": false
+      },
+      "frames": "start+end",
+      "est_usd": 0.785,
+      "audio_toggle": "none exposed",
+      "status": "ok",
+      "request_id": "01a23dd5-5f8b-7153-8927-4cd7620bd280",
+      "secs": 188,
+      "file": "assets/generated/video_test/kling-v4/clip.mp4",
+      "extra": {},
+      "review_auto": {
+        "width": 716,
+        "height": 1280,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_streams": [
+          {
+            "codec": "aac",
+            "rate": 44100
+          }
+        ],
+        "container_meta": {
+          "minor_version": "512",
+          "major_brand": "isom",
+          "compatible_brands": "isomiso2avc1mp41",
+          "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"KLingMuse_d7a74457-cdcf-4be6-ad2a-16eae6f5161c\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"KLingMuse_d7a74457-cdcf-4be6-ad2a-16eae6f5161c\",\"ReservedCode2\":null}",
+          "encoder": "Lavf60.16.100"
+        },
+        "n_frames": 121,
+        "duration_s": 5.04,
+        "audio_peak": 1.0007,
+        "global_motion_px_per_frame": {
+          "mean": 0.02,
+          "max": 0.29,
+          "jitter": 0.01,
+          "direction_flips": 1,
+          "net_dx": -0.0,
+          "net_dy": 0.3
+        },
+        "luma_mean_range": [
+          63.7,
+          65.0
+        ],
+        "end_match": {
+          "mae_last_vs_end": 3.73,
+          "mae_last_vs_start": 4.35,
+          "hand_region_mae_last_vs_end": 4.52,
+          "hand_region_mae_last_vs_start": 21.14,
+          "mae_first_vs_start": 3.41
+        },
+        "c2pa_scan": {
+          "c2pa": 19,
+          "jumb": 11,
+          "jumd": 7,
+          "cbor": 6,
+          "contentauth": 1,
+          "SynthID": 0,
+          "uuid": 2,
+          "c2pa_bmff_uuid": 2,
+          "top_level_boxes": [
+            "ftyp",
+            "uuid",
+            "moov",
+            "free",
+            "mdat"
+          ],
+          "has_c2pa": true
+        },
+        "frames_saved": [
+          "f000.jpg",
+          "f015.jpg",
+          "f030.jpg",
+          "f045.jpg",
+          "f060.jpg",
+          "f075.jpg",
+          "f090.jpg",
+          "f105.jpg",
+          "f120.jpg"
+        ],
+        "displacement_vs_frame0": {
+          "max_disp_px": 2.8,
+          "disp_range_x": [
+            -1.3,
+            0.1
+          ],
+          "disp_range_y": [
+            -0.0,
+            2.5
+          ]
+        }
+      },
+      "review_manual": {
+        "identity": 5,
+        "phone_feel": 2,
+        "motion_physics": 4,
+        "artefacts": 4,
+        "end_frame_match": 5,
+        "total_of_25": 20,
+        "notes": "Locked-off camera (bg motion ~0.02 px/frame): reads as a tripod, not handheld. Strongest identity hold (freckles, eyes, plaits). Natural reach to the knob, fingers OK. One brief contrast/exposure dip around 2.5-3.1 s. Lands on the end frame almost exactly (hand-region MAE 4.5 vs 21 to start). Generated a loud audio track (peak 0 dBFS) with no off switch, so strip it. 188 s render. Object inventory: every object is stable across all frames, with no new objects."
+      }
+    },
+    "seedance-2.5-flash": {
+      "endpoint": "bytedance/seedance-2.5/flash/image-to-video",
+      "args": {
+        "prompt": "Vertical handheld iPhone video, recorded by a friend sitting nearby in a dim London flat at night. Constant small handheld micro-shake and slight drift, the framing never fully still. The phone's autofocus briefly hunts and re-locks on her hands; auto-exposure shifts a little as the laptop screen glow changes. Smart-HDR phone look, noisy shadows, mild compression and rolling-shutter wobble. In real time, she taps a couple of pads on the small pad controller, then reaches up and turns a knob, glancing down at her hand; loose strands of hair move slightly. Ordinary unedited camera-roll footage. Avoid: cinematic camera moves, dolly, gimbal smoothness, slow motion, piano keys, guitar.",
+        "duration": "5",
+        "resolution": "480p",
+        "generate_audio": false,
+        "aspect_ratio": "auto"
+      },
+      "frames": "start+end",
+      "est_usd": 0.6725,
+      "audio_toggle": "generate_audio=false",
+      "status": "ok",
+      "request_id": "01a23dd8-8819-7b10-820d-e83eb7df58db",
+      "secs": 82,
+      "file": "assets/generated/video_test/seedance-2.5-flash/clip.mp4",
+      "extra": {
+        "seed": 742046483,
+        "draft_id": null
+      },
+      "review_auto": {
+        "width": 478,
+        "height": 856,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_streams": [],
+        "container_meta": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41"
+        },
+        "n_frames": 121,
+        "duration_s": 5.04,
+        "audio_peak": null,
+        "global_motion_px_per_frame": {
+          "mean": 0.05,
+          "max": 0.57,
+          "jitter": 0.03,
+          "direction_flips": 1,
+          "net_dx": -0.9,
+          "net_dy": 0.2
+        },
+        "luma_mean_range": [
+          67.4,
+          68.7
+        ],
+        "end_match": {
+          "mae_last_vs_end": 16.01,
+          "mae_last_vs_start": 16.07,
+          "hand_region_mae_last_vs_end": 31.84,
+          "hand_region_mae_last_vs_start": 38.15,
+          "mae_first_vs_start": 15.67
+        },
+        "c2pa_scan": {
+          "c2pa": 0,
+          "jumb": 0,
+          "jumd": 0,
+          "cbor": 0,
+          "contentauth": 0,
+          "SynthID": 0,
+          "uuid": 0,
+          "c2pa_bmff_uuid": 0,
+          "top_level_boxes": [
+            "ftyp",
+            "moov",
+            "free",
+            "mdat"
+          ],
+          "has_c2pa": false
+        },
+        "frames_saved": [
+          "f000.jpg",
+          "f015.jpg",
+          "f030.jpg",
+          "f045.jpg",
+          "f060.jpg",
+          "f075.jpg",
+          "f090.jpg",
+          "f105.jpg",
+          "f120.jpg"
+        ],
+        "displacement_vs_frame0": {
+          "max_disp_px": 9.5,
+          "disp_range_x": [
+            -0.0,
+            9.5
+          ],
+          "disp_range_y": [
+            -0.0,
+            0.8
+          ]
+        }
+      },
+      "review_manual": {
+        "identity": 3,
+        "phone_feel": 2,
+        "motion_physics": 3.5,
+        "artefacts": 2.5,
+        "end_frame_match": 3,
+        "total_of_25": 14,
+        "notes": "Tested at 480p, the only tier that fit the cap, so it is handicapped. Soft and mushy, freckles lost. Locked-off camera. Framing and tone don't align with the input frames (first-frame MAE 15.7; hand MAE 31.8, but at 480p MAE is not comparable; the last frames do show the hand on the knob). generate_audio=false worked, so no audio track. No C2PA box in the file. Most expensive per unit of quality here."
+      }
+    },
+    "gemini-omni-1.2-startonly": {
+      "endpoint": "google/gemini-omni-flash/v1.2/image-to-video",
+      "args": {
+        "prompt": "Vertical handheld iPhone video, recorded by a friend sitting nearby in a dim London flat at night. Constant small handheld micro-shake and slight drift, the framing never fully still. The phone's autofocus briefly hunts and re-locks on her hands; auto-exposure shifts a little as the laptop screen glow changes. Smart-HDR phone look, noisy shadows, mild compression and rolling-shutter wobble. In real time, she taps a couple of pads on the small pad controller, then reaches up and turns a knob, glancing down at her hand; loose strands of hair move slightly. Ordinary unedited camera-roll footage. Avoid: cinematic camera moves, dolly, gimbal smoothness, slow motion, piano keys, guitar.",
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "9:16"
+      },
+      "frames": "start only",
+      "est_usd": 0.4195,
+      "audio_toggle": "none (native audio always on)",
+      "status": "ok",
+      "request_id": "01a23dd9-f501-79b3-8164-55b33aacbca3",
+      "secs": 36,
+      "file": "assets/generated/video_test/gemini-omni-1.2-startonly/clip.mp4",
+      "extra": {},
+      "review_auto": {
+        "width": 720,
+        "height": 1280,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_streams": [
+          {
+            "codec": "aac",
+            "rate": 48000
+          }
+        ],
+        "container_meta": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "isommp42"
+        },
+        "n_frames": 120,
+        "duration_s": 5.0,
+        "audio_peak": 0.3705,
+        "global_motion_px_per_frame": {
+          "mean": 0.89,
+          "max": 2.41,
+          "jitter": 0.28,
+          "direction_flips": 10,
+          "net_dx": -5.3,
+          "net_dy": 72.5
+        },
+        "luma_mean_range": [
+          65.8,
+          70.5
+        ],
+        "end_match": null,
+        "c2pa_scan": {
+          "c2pa": 31,
+          "jumb": 13,
+          "jumd": 8,
+          "cbor": 8,
+          "contentauth": 0,
+          "SynthID": 1,
+          "uuid": 2,
+          "c2pa_bmff_uuid": 2,
+          "top_level_boxes": [
+            "ftyp",
+            "uuid",
+            "moov",
+            "free",
+            "free",
+            "mdat"
+          ],
+          "has_c2pa": true
+        },
+        "frames_saved": [
+          "f000.jpg",
+          "f015.jpg",
+          "f030.jpg",
+          "f045.jpg",
+          "f060.jpg",
+          "f075.jpg",
+          "f090.jpg",
+          "f105.jpg",
+          "f119.jpg"
+        ],
+        "displacement_vs_frame0": {
+          "max_disp_px": 102.7,
+          "disp_range_x": [
+            -26.8,
+            26.7
+          ],
+          "disp_range_y": [
+            -0.0,
+            102.6
+          ]
+        }
+      },
+      "review_manual": {
+        "identity": 3,
+        "phone_feel": 1.5,
+        "motion_physics": 4,
+        "artefacts": 2,
+        "end_frame_match": null,
+        "total_of_25": null,
+        "notes": "Without an end frame the camera slowly orbits round her (net 72 px vertical, laptop leaves frame): a cinematic move. She also breaks into an unprompted smile and the face softens and rounds. This is the case for always pinning an end frame. NEW OBJECT: from about 2.5 s she grips a knob in the middle of the pad grid that isn't in the start frame. Fail under the no-new-objects rule."
+      }
+    }
+  },
+  "ledger": [
+    {
+      "label": "edit-start",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "request_id": "01a23dd0-1b19-7f00-8af2-3ec27d3325a1",
+      "est_usd": 0.07,
+      "ts": "2026-12-03T21:29:38"
+    },
+    {
+      "label": "edit-end",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "request_id": "01a23dd0-a59f-79c1-bf63-42e3ba151cf3",
+      "est_usd": 0.07,
+      "ts": "2026-12-03T21:30:13"
+    },
+    {
+      "label": "h3",
+      "endpoint": "minimax/h3/image-to-video",
+      "request_id": "01a23dd1-9649-7173-a3ea-4562c697246d",
+      "est_usd": 0.342,
+      "ts": "2026-12-03T21:31:15"
+    },
+    {
+      "label": "gemini-omni-1.2",
+      "endpoint": "google/gemini-omni-flash/v1.2/image-to-video",
+      "request_id": "01a23dd4-abc7-7cc3-88d5-f6224e2527bd",
+      "est_usd": 0.4195,
+      "ts": "2026-12-03T21:34:37"
+    },
+    {
+      "label": "kling-v4",
+      "endpoint": "kling/v4/image-to-video",
+      "request_id": "01a23dd5-5f8b-7153-8927-4cd7620bd280",
+      "est_usd": 0.785,
+      "ts": "2026-12-03T21:35:23"
+    },
+    {
+      "label": "seedance-2.5-flash",
+      "endpoint": "bytedance/seedance-2.5/flash/image-to-video",
+      "request_id": "01a23dd8-8819-7b10-820d-e83eb7df58db",
+      "est_usd": 0.6725,
+      "ts": "2026-12-03T21:38:50"
+    },
+    {
+      "label": "gemini-omni-1.2-startonly",
+      "endpoint": "google/gemini-omni-flash/v1.2/image-to-video",
+      "request_id": "01a23dd9-f501-79b3-8164-55b33aacbca3",
+      "est_usd": 0.4195,
+      "ts": "2026-12-03T21:40:23"
+    }
+  ],
+  "post": {
+    "tool": "tools/phoneify.py",
+    "outputs": [
+      "assets/generated/video_test/kling-v4/clip_phoneify.mp4",
+      "assets/generated/video_test/gemini-omni-1.2/clip_phoneify.mp4"
+    ],
+    "what": "synthetic handheld sway+tremor, roll, 6% punch-in, AF-hunt blur at 0.55s, AE drift, grain, 30fps H.264, audio dropped",
+    "note": "re-encode drops the C2PA box (SynthID in the Gemini pixels is designed to survive)",
+    "cost_usd": 0
+  },
+  "spent_est_usd": 2.779,
+  "instrument_check": "no piano keys or guitar in any clip (start frame edited to a 4x4 pad controller, guitar cropped out)",
+  "failures_global": [
+    "PROPORTION FAIL inherited from S2/P2: the laptop lid is ~1.85x her head height (chin to crown) at similar depth. A real lid is ~0.9x. All five clips inherit it, so they are comparison material only. Don't use S2/P2 (or start.png/end.png) as frames again.",
+    "Start and end frames have identical framing (the edit ignored the 'drift' instruction), so the locked-off results from Kling, H3 and Seedance are partly the pair's fault.",
+    "The motion metric (consecutive-frame phase correlation) under-reads small sub-pixel shake. Treat px/frame as relative; displacement_vs_frame0 is the better read.",
+    "Spend is an estimate from list prices; the fal usage API was not permitted for this key.",
+    "n=1 per model: totals within ~2 points are noise.",
+    "phoneify outputs have not been watched by a human; they were checked by stills and displacement only."
+  ],
+  "recommendation": {
+    "primary": {
+      "endpoint": "kling/v4/image-to-video",
+      "why": "Best identity, exact end-frame landing, rock-stable objects, and an end frame works at any length from 3 to 30 s in one call.",
+      "args": {
+        "start_image_url": "<start>",
+        "end_image_url": "<end>",
+        "prompt": "<phone prompt>",
+        "duration": "<int 5-13>",
+        "resolution": "720p",
+        "hdr": false
+      },
+      "post": "strip audio; tools/phoneify.py for handheld shake/AF/AE; crop/scale for 9:16 if needed",
+      "price": {
+        "720p": {
+          "5s": 0.785,
+          "13s": 2.041
+        },
+        "1080p": {
+          "5s": 1.175,
+          "13s": 3.055
+        }
+      }
+    },
+    "fallback": {
+      "endpoint": "google/gemini-omni-flash/v1.2/image-to-video",
+      "why": "Half the price, 4x faster, the only model with some native camera life, identity close to Kling. But end frame is capped at 10 s and lands less exactly.",
+      "args": {
+        "image_url": "<start>",
+        "end_image_url": "<end>",
+        "prompt": "<phone prompt>",
+        "duration": "<int 5-10>",
+        "resolution": "720p",
+        "aspect_ratio": "9:16"
+      },
+      "over_10s": "two FLF segments joined on a middle still (a+b=d, each 3-10 s); extend endpoint has no end-frame lock",
+      "price": {
+        "720p": {
+          "5s": 0.41,
+          "10s": 0.82,
+          "13s_two_segments": 1.06
+        },
+        "1080p": {
+          "5s": 0.61,
+          "13s_two_segments": 1.6
+        }
+      }
+    },
+    "budget_drafts": {
+      "endpoint": "minimax/h3/image-to-video",
+      "args": {
+        "resolution": "768P",
+        "prompt_expansion_mode": "disabled",
+        "duration": "<int 5-15>"
+      },
+      "price": {
+        "5s": 0.3,
+        "13s": 0.78
+      },
+      "note": "4:7 output, crop to 9:16"
+    },
+    "rules": [
+      "always start AND end frame",
+      "prompt forbids new/changed objects (untested wording)",
+      "pre-check stills for proportions (laptop lid <= ~1.1x head height at similar depth)",
+      "offset end frame 2-3% shift/0.5 deg roll locally so the model has camera motion to interpolate (untested)",
+      "random length: draw d in 5..13 and request it directly; never trim the tail (that loses the end-frame landing); trim the head if needed"
+    ]
+  }
+}

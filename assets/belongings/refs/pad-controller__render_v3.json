@@ -1,0 +1,28 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:17:38+0000",
+  "job": "pad-controller-fix",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "4:3"
+  },
+  "inputs": [
+    "assets/belongings/refs/_work/pad-controller__v1_local-16pads.png"
+  ],
+  "prompt": "Image 1 is a product photo of a small black pad controller with EXACTLY 16 pads in a 4 x 4 grid and 9 knobs. It was retouched: to the right of the pad grid there are faint smudges and slightly notched pad edges. Clean it up: make the matte black top surface to the right of the grid perfectly clean and even, make the four right-hand pads complete clean squares like the others, and keep the plain empty black area to the right of the grid. Do NOT add any pads: it stays exactly 4 columns x 4 rows = 16 pads. Keep the 9 knobs exactly as they are (a row of 6 plus a row of 3 behind the right part), the cable, the camera angle, the light and the background. Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.094,
+  "status": "ok",
+  "request_id": "01a23e32-ff88-7a70-9049-4bf5c8b961cb",
+  "source_format": "PNG",
+  "size": [
+    2400,
+    1792
+  ],
+  "latency_s": 32.5,
+  "verdict": "PASS: 16 pads (4x4), 9 knobs (6+3), no text"
+}

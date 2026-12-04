@@ -1,0 +1,980 @@
+{
+  "reference": "assets/photos/demi lena.JPG",
+  "runs": {
+    "seedream-5.5/a": {
+      "model": "seedream-5.5",
+      "endpoint": "bytedance/seedream/v5.5/edit",
+      "prompt_letter": "a",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.0645,
+      "billing": "per image (exact)",
+      "request_id": "01a23d9c-ccfe-7000-9126-1ddd6f4db677",
+      "latency_s": 22.2,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/seedream-5.5/a.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 5,
+        "notes": "close face shape/nose/lips; freckles lighter than ref; glossy, too-clean \"AI glow\" skin, tidy composition"
+      }
+    },
+    "nano-banana-2.1/a": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "a",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high"
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9c-ccf9-7d31-9224-5c08b44e7c13",
+      "latency_s": 24.5,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1/a.png",
+      "seed": null,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 5,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 4,
+        "notes": "best match incl. nose-bridge freckle pattern; real cluttered kitchen; fake PAIRY label"
+      }
+    },
+    "gpt-image-2.6-sunburst/a": {
+      "model": "gpt-image-2.6-sunburst",
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt_letter": "a",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9c-cd01-7453-a959-ce087fe986ca",
+      "latency_s": 46.7,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/gpt-image-2.6-sunburst/a.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 4,
+        "notes": "wider face, heavier lids, denser darker freckles, fuller lips; excellent HDR phone look"
+      }
+    },
+    "mai-image-2.7/a": {
+      "model": "mai-image-2.7",
+      "endpoint": "microsoft/mai-image-2.7/edit",
+      "prompt_letter": "a",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9c-ccfd-71e2-9ba9-587ba72b8542",
+      "latency_s": 31.4,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/mai-image-2.7/a.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 2,
+        "adherence": 4,
+        "artefacts": 2,
+        "notes": "oil-paint/crosshatch oversharpening on skin at 100%; mascara lashes; glossy lips"
+      }
+    },
+    "seedream-5.5/c": {
+      "model": "seedream-5.5",
+      "endpoint": "bytedance/seedream/v5.5/edit",
+      "prompt_letter": "c",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.0645,
+      "billing": "per image (exact)",
+      "request_id": "01a23d9d-ef17-78a3-83c1-edaa40bb2844",
+      "latency_s": 23.8,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/seedream-5.5/c.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "hood fully up; reflection direction plausible but reflection is a crisp second portrait (too clean)"
+      }
+    },
+    "seedream-5.5/d": {
+      "model": "seedream-5.5",
+      "endpoint": "bytedance/seedream/v5.5/edit",
+      "prompt_letter": "d",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.0645,
+      "billing": "per image (exact)",
+      "request_id": "01a23d9d-ef18-71d1-9700-eb11fdbb6bf4",
+      "latency_s": 23.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/seedream-5.5/d.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 5,
+        "notes": "closest bone structure to ref but reads as a pleasant portrait, freckles too faint"
+      }
+    },
+    "nano-banana-2.1/c": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "c",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high"
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9d-ef17-7072-a202-2f91f1352156",
+      "latency_s": 32.3,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1/c.png",
+      "seed": null,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 5,
+        "adherence": 3,
+        "artefacts": 4,
+        "notes": "authentic tube interior; 3/4 not side profile; reflection ambiguous (she looks along carriage)"
+      }
+    },
+    "nano-banana-2.1/d": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "d",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high"
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9d-ef14-7822-a655-d6242f78d43b",
+      "latency_s": 26.4,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1/d.png",
+      "seed": null,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 5,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 5,
+        "notes": "very close to ref, natural skin; reads slightly older (fine lines)"
+      }
+    },
+    "gpt-image-2.6-sunburst/c": {
+      "model": "gpt-image-2.6-sunburst",
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt_letter": "c",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9d-ef19-7260-9f6e-283823dd4fef",
+      "latency_s": 44.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/gpt-image-2.6-sunburst/c.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 3,
+        "notes": "true side profile, roundel; reflection faces same way as her (physically wrong); face drifts"
+      }
+    },
+    "gpt-image-2.6-sunburst/d": {
+      "model": "gpt-image-2.6-sunburst",
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt_letter": "d",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9e-4eb4-7433-b58b-4265f658efbe",
+      "latency_s": 38.8,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/gpt-image-2.6-sunburst/d.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 4,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "over-dense freckles, rounder face; London Eye + red bus cliche"
+      }
+    },
+    "mai-image-2.7/c": {
+      "model": "mai-image-2.7",
+      "endpoint": "microsoft/mai-image-2.7/edit",
+      "prompt_letter": "c",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9e-5068-7c40-a71f-9ddf9263ed89",
+      "latency_s": 33.5,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/mai-image-2.7/c.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 3,
+        "notes": "reflection direction correct (earlier note was wrong); painterly skin, glossy lips"
+      }
+    },
+    "mai-image-2.7/d": {
+      "model": "mai-image-2.7",
+      "endpoint": "microsoft/mai-image-2.7/edit",
+      "prompt_letter": "d",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9e-5b9c-76a1-8f1f-c9b33c492e36",
+      "latency_s": 30.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/mai-image-2.7/d.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 3,
+        "notes": "added earring, makeup look, waxy skin"
+      }
+    },
+    "seedream-5.5/b_v1": {
+      "model": "seedream-5.5",
+      "endpoint": "bytedance/seedream/v5.5/edit",
+      "prompt_letter": "b_v1",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, mixed colour temperature from a dim warm lamp far behind.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.0645,
+      "billing": "per image (exact)",
+      "request_id": "01a23d9d-ef05-71d1-9a11-8f7408e92b63",
+      "latency_s": 23.5,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/seedream-5.5/b_v1.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 3,
+        "adherence": 3,
+        "artefacts": 4,
+        "notes": "clean cinematic not grainy; near-frontal not side; MIDI pad sits on laptop keyboard"
+      },
+      "superseded_note": "v1 prompt b contradicted itself (monitor-only light + \"dim warm lamp far behind\"); rerun as b"
+    },
+    "nano-banana-2.1/b_v1": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "b_v1",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, mixed colour temperature from a dim warm lamp far behind.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high"
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9d-ef10-7b33-baba-66e0893ac442",
+      "latency_s": 29.4,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1/b_v1.png",
+      "seed": null,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 4,
+        "adherence": 2,
+        "artefacts": 4,
+        "notes": "bright desk lamp is main light (ignored monitor-only); face slimmer/younger, hair duller"
+      },
+      "superseded_note": "v1 prompt b contradicted itself (monitor-only light + \"dim warm lamp far behind\"); rerun as b"
+    },
+    "gpt-image-2.6-sunburst/b_v1": {
+      "model": "gpt-image-2.6-sunburst",
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt_letter": "b_v1",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, mixed colour temperature from a dim warm lamp far behind.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9d-ef13-7de3-a46e-f45e0f30ea3e",
+      "latency_s": 45.1,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/gpt-image-2.6-sunburst/b_v1.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 4,
+        "adherence": 4,
+        "artefacts": 2,
+        "notes": "grainy + hand motion blur good; laptop orientation impossible (keyboard faces camera)"
+      },
+      "superseded_note": "v1 prompt b contradicted itself (monitor-only light + \"dim warm lamp far behind\"); rerun as b"
+    },
+    "mai-image-2.7/b_v1": {
+      "model": "mai-image-2.7",
+      "endpoint": "microsoft/mai-image-2.7/edit",
+      "prompt_letter": "b_v1",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, mixed colour temperature from a dim warm lamp far behind.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23d9e-502e-7c23-a60e-999c05e2f396",
+      "latency_s": 31.0,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/mai-image-2.7/b_v1.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 3,
+        "notes": "painterly texture; otherwise good scene"
+      },
+      "superseded_note": "v1 prompt b contradicted itself (monitor-only light + \"dim warm lamp far behind\"); rerun as b"
+    },
+    "seedream-5.5/b": {
+      "model": "seedream-5.5",
+      "endpoint": "bytedance/seedream/v5.5/edit",
+      "prompt_letter": "b",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.0645,
+      "billing": "per image (exact)",
+      "request_id": "01a23da4-7be8-7e22-9600-a67e710744de",
+      "latency_s": 29.6,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/seedream-5.5/b.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 2,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "posed cinematic still, clean exposure, no grain; MIDI pad and hands fine"
+      }
+    },
+    "nano-banana-2.1/b": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "b",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da4-7be7-7831-b07e-931b93c5adba",
+      "latency_s": 24.6,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1/b.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 4,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "v2 prompt: monitor-only light obeyed, grainy, mundane cables; looks past screen not at it; garbled brand text on pad"
+      }
+    },
+    "gpt-image-2.6-sunburst/b": {
+      "model": "gpt-image-2.6-sunburst",
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt_letter": "b",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da4-7bdc-7b71-aecf-f26f0e0e7d6b",
+      "latency_s": 41.6,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/gpt-image-2.6-sunburst/b.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 4,
+        "notes": "v2 prompt: laptop now oriented correctly, grain + hand motion blur; face younger/narrower"
+      }
+    },
+    "mai-image-2.7/b": {
+      "model": "mai-image-2.7",
+      "endpoint": "microsoft/mai-image-2.7/edit",
+      "prompt_letter": "b",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nUnretouched real phone photo: visible skin texture and pores, freckles, slight unevenness, stray hairs, no beauty filter, no smoothing, no makeup look, not a studio portrait, not cinematic, no bokeh-perfect lens. iPhone smart-HDR processing, mild sensor noise, slightly imperfect focus and white balance.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "output_format": "png"
+      },
+      "est_cost": 0.1,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da4-7be0-7ab3-8eb7-020329f42349",
+      "latency_s": 29.4,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/mai-image-2.7/b.png",
+      "seed": null,
+      "status": "ok",
+      "score": {
+        "identity": 3,
+        "realism": 3,
+        "adherence": 4,
+        "artefacts": 3,
+        "notes": "v2 prompt: clean dramatic look, painterly texture"
+      }
+    },
+    "nano-banana-2.1__snap/a": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "a",
+      "style": "snap",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nThis is a throwaway camera-roll snapshot, not a good photo. Plain, boring, slightly off-centre composition with awkward cropping; nobody styled the scene; mundane clutter left as it is. Unflattering, ordinary angle. Real unretouched skin: pores, blotchy redness, uneven tone, under-eye shadows, freckles, stray hairs. No makeup, no beauty filter, no cinematic lighting, no shallow depth of field, no colour grading. Looks like an ordinary iPhone photo someone would not bother to edit.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-8384-7283-adcc-f18c345d9d6a",
+      "latency_s": 23.1,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__snap/a.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 5,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 5,
+        "notes": "flat washed HDR, wider front-cam distortion, messier kitchen; most convincing throwaway selfie"
+      }
+    },
+    "nano-banana-2.1__snap/b": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "b",
+      "style": "snap",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nThis is a throwaway camera-roll snapshot, not a good photo. Plain, boring, slightly off-centre composition with awkward cropping; nobody styled the scene; mundane clutter left as it is. Unflattering, ordinary angle. Real unretouched skin: pores, blotchy redness, uneven tone, under-eye shadows, freckles, stray hairs. No makeup, no beauty filter, no cinematic lighting, no shallow depth of field, no colour grading. Looks like an ordinary iPhone photo someone would not bother to edit.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-837b-7102-ac56-74f30eafaa78",
+      "latency_s": 24.1,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__snap/b.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 4,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "wide-angle, grainy; face slightly more lit than pure screen glow"
+      }
+    },
+    "nano-banana-2.1__snap/c": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "c",
+      "style": "snap",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nThis is a throwaway camera-roll snapshot, not a good photo. Plain, boring, slightly off-centre composition with awkward cropping; nobody styled the scene; mundane clutter left as it is. Unflattering, ordinary angle. Real unretouched skin: pores, blotchy redness, uneven tone, under-eye shadows, freckles, stray hairs. No makeup, no beauty filter, no cinematic lighting, no shallow depth of field, no colour grading. Looks like an ordinary iPhone photo someone would not bother to edit.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-8384-7183-a6ea-764ff31c598d",
+      "latency_s": 27.6,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__snap/c.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 4,
+        "notes": "profile toward window, reflection faces back toward her (correct)"
+      }
+    },
+    "nano-banana-2.1__snap/d": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "d",
+      "style": "snap",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nThis is a throwaway camera-roll snapshot, not a good photo. Plain, boring, slightly off-centre composition with awkward cropping; nobody styled the scene; mundane clutter left as it is. Unflattering, ordinary angle. Real unretouched skin: pores, blotchy redness, uneven tone, under-eye shadows, freckles, stray hairs. No makeup, no beauty filter, no cinematic lighting, no shallow depth of field, no colour grading. Looks like an ordinary iPhone photo someone would not bother to edit.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-837f-7042-9deb-83f6efb826c6",
+      "latency_s": 27.2,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__snap/d.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 5,
+        "realism": 5,
+        "adherence": 4,
+        "artefacts": 5,
+        "notes": "off-centre, unflattering low angle, cluttered desk; identity holds"
+      }
+    },
+    "nano-banana-2.1__flawed/a": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "a",
+      "style": "flawed",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nShot on iPhone front camera, a casual morning selfie held at arm's length in a small London flat kitchen. Soft grey window light from the side, kettle and mugs on the counter behind her, a bit cluttered. She looks slightly tired, half-awake, no makeup, faint under-eye shadows, hair in loose messy plaits with lots of flyaways, wearing an oversized black hoodie. Slight wide-angle front-camera distortion, arm partly in frame, a touch of motion softness.\n\nOrdinary unedited iPhone camera-roll photo with visible phone-camera flaws: aggressive Smart HDR tone mapping with halos around bright edges, lifted grey shadows, over-sharpened detail, chroma noise in the darks, slight handshake blur, a little JPEG compression, harsh uneven mixed light with a colour cast. Plain, unflattering, slightly tilted framing with mundane background clutter. Real unretouched skin: pores, redness, uneven tone, freckles, stray hairs. No makeup, no beauty filter, nothing cinematic, not a professional photo.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-fc38-7093-aa7e-2ebd42779ab2",
+      "latency_s": 25.4,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__flawed/a.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 5,
+        "adherence": 5,
+        "artefacts": 5,
+        "notes": "harsher HDR, over-sharpened micro-detail like a real phone; face slightly broader"
+      }
+    },
+    "nano-banana-2.1__flawed/b": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "b",
+      "style": "flawed",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nNight. Shot on iPhone from the side by someone in the room. She sits at a desk with an open laptop and a small MIDI pad controller, hands on the pads. The only light is the cool blue-white glow of the monitor on her face; the rest of the room falls into near darkness. All room lights and lamps are switched off. Her face is turned three-quarters toward the screen, auburn plaits catching the glow. Grainy low-light iPhone night-mode look: visible noise, crushed shadows, slight motion blur, cold screen-light white balance.\n\nOrdinary unedited iPhone camera-roll photo with visible phone-camera flaws: aggressive Smart HDR tone mapping with halos around bright edges, lifted grey shadows, over-sharpened detail, chroma noise in the darks, slight handshake blur, a little JPEG compression, harsh uneven mixed light with a colour cast. Plain, unflattering, slightly tilted framing with mundane background clutter. Real unretouched skin: pores, redness, uneven tone, freckles, stray hairs. No makeup, no beauty filter, nothing cinematic, not a professional photo.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-fc2c-76e1-bdbf-4a87b96fa419",
+      "latency_s": 26.1,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__flawed/b.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 4,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "strong HDR lifted shadows; ok"
+      }
+    },
+    "nano-banana-2.1__flawed/c": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "c",
+      "style": "flawed",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nCandid photo taken on an iPhone by a friend sitting next to her on a London Underground train at night. She is in side profile looking out, black hoodie with the hood half up over her auburn plaits, and her face is reflected in the dark tube window beside her. Harsh fluorescent carriage lighting, greenish cast, reflections and smudges on the glass, a slightly tilted handheld frame, mild motion blur from the moving train, phone noise.\n\nOrdinary unedited iPhone camera-roll photo with visible phone-camera flaws: aggressive Smart HDR tone mapping with halos around bright edges, lifted grey shadows, over-sharpened detail, chroma noise in the darks, slight handshake blur, a little JPEG compression, harsh uneven mixed light with a colour cast. Plain, unflattering, slightly tilted framing with mundane background clutter. Real unretouched skin: pores, redness, uneven tone, freckles, stray hairs. No makeup, no beauty filter, nothing cinematic, not a professional photo.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-fc1a-7992-bfb0-d8bdfb072b27",
+      "latency_s": 24.2,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__flawed/c.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 5,
+        "adherence": 4,
+        "artefacts": 4,
+        "notes": "other passengers in background, reflection faces toward her (correct)"
+      }
+    },
+    "nano-banana-2.1__flawed/d": {
+      "model": "nano-banana-2.1",
+      "endpoint": "google/nano-banana-2.1/edit",
+      "prompt_letter": "d",
+      "style": "flawed",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman: her exact face shape, the dense natural freckle pattern across her nose and cheeks, pale blue-grey eyes, fair skin, and auburn/copper hair worn in two loose plaits with flyaway strands. She is about 31. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nClose-up of her face shot on iPhone rear camera, by a rainy window on an overcast London day. Flat soft daylight, raindrops and streaks on the glass behind her, muted colours. Natural bare skin, freckles clearly visible, pale blue-grey eyes, a few loose strands across her forehead, plaits over her shoulders, simple dark knit jumper. Calm, neutral expression, looking near the lens. Real skin texture, slight HDR look, true-to-life colour.\n\nOrdinary unedited iPhone camera-roll photo with visible phone-camera flaws: aggressive Smart HDR tone mapping with halos around bright edges, lifted grey shadows, over-sharpened detail, chroma noise in the darks, slight handshake blur, a little JPEG compression, harsh uneven mixed light with a colour cast. Plain, unflattering, slightly tilted framing with mundane background clutter. Real unretouched skin: pores, redness, uneven tone, freckles, stray hairs. No makeup, no beauty filter, nothing cinematic, not a professional photo.",
+      "params": {
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": 1,
+        "output_format": "png",
+        "thinking_level": "high",
+        "seed": 31
+      },
+      "est_cost": 0.07,
+      "billing": "token billed (estimate)",
+      "request_id": "01a23da5-fc2f-71e1-90a1-90911d81ada2",
+      "latency_s": 25.0,
+      "source_format": "PNG",
+      "size": [
+        1792,
+        2400
+      ],
+      "file": "assets/generated/bakeoff/nano-banana-2.1__flawed/d.png",
+      "seed": 31,
+      "response_meta": {
+        "description": ""
+      },
+      "status": "ok",
+      "score": {
+        "identity": 4,
+        "realism": 5,
+        "adherence": 4,
+        "artefacts": 5,
+        "notes": "mundane room, rainy street; real skin; tiny identity drift"
+      }
+    }
+  },
+  "reference_url": "https://v3b.fal.media/files/b/0ab4fb69/8oo0M4pjchaXMh8Q2JxwO_demi%20lena.JPG",
+  "total_est_spend": 2.2325,
+  "scores_legend": "[identity, realism/iPhone feel, prompt adherence, artefacts(5=clean)] 1-5, scored from native-res crops vs reference. Realism re-weighted after user feedback: over-polish / cinematic / too-perfect skin counts as a failure.",
+  "cost_note": "Seedream price is exact per fal docs; NB2.1/GPT/MAI are token-billed so est_cost is an upper-ish estimate. Actual billing not verifiable: API key lacks usage-API permission (403)."
+}

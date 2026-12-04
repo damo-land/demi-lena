@@ -1,0 +1,493 @@
+{
+  "_about": "Machine-readable copy of assets/belongings/README.md (canon 2026-12-03). tools/demi_gen/props.py reads it for the gen_image.py `props` field; tools/belongings_refs.py reads it for the contact sheet. Keep README and this file in sync. `pipeline: true` refs are the ones sent to the image model (in this order); the rest are records. `notes` are bookkeeping and are NOT injected into prompts; `description` and `do_not` are.",
+  "items": [
+    {
+      "id": "laptop",
+      "category": "music",
+      "label": "her laptop",
+      "description": "A slim, generic 14-inch laptop in plain silver-grey brushed aluminium (reads mid-grey in shade), rounded corners, black keys with no legends, a large trackpad and a thin black screen bezel. The lid is completely plain metal: no logo, emblem or sticker. It sits on a low, angled silver aluminium laptop stand. Scale: the open lid is about 21 cm tall, about her hand plus wrist; seated close, the top of the lid is at most at her chin. Screen: a dark music-production arrangement view with coloured clip blocks, nothing readable.",
+      "lives": "Studio desk, centre, on its stand between the speakers. It is the same machine as the closed plain-silver laptop that is movable in the living room (no separate work laptop is canon).",
+      "do_not": [
+        "any logo, emblem or cut-out on the lid",
+        "legible key legends or Mac-specific keys",
+        "readable text on screen",
+        "a lid taller than her chin when seated",
+        "a different colour (black, gold, white)"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/laptop__render_v2.png",
+          "kind": "render",
+          "pipeline": true,
+          "note": "open (left) and closed (right) on the stand; PASS"
+        },
+        {
+          "file": "assets/belongings/refs/laptop__crop_studio04-open.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov"
+        },
+        {
+          "file": "assets/belongings/refs/laptop__crop_day1-closed.jpg",
+          "kind": "crop",
+          "source": "01_studio_closed",
+          "note": "warm dusk light makes it look champagne; a faint lid emblem is visible here, do not reproduce it"
+        }
+      ],
+      "notes": "The day-1 closed crop shows a faint lid emblem; do not reproduce it."
+    },
+    {
+      "id": "pad-controller",
+      "category": "music",
+      "label": "her pad controller",
+      "description": "A small generic USB pad controller: a thin matte black slab about 25 x 27 cm and 3 cm thick, roughly the size of a large hardback book (her two hands side by side cover the pad grid). EXACTLY 16 square pads in a 4 x 4 grid (four rows of four), soft off-white translucent rubber, unlit. Above the pads EXACTLY 9 small black ribbed knobs with a white indicator line: a front row of 6 across the width, plus a back row of 3 behind the right-hand half. A plain empty black strip to the right of the pad grid. No buttons, no screen, no faders, no piano keys. One black USB cable leaves the back right edge.",
+      "lives": "Studio desk, in front of the laptop stand, slightly right of centre, so her right hand is on the knobs.",
+      "do_not": [
+        "any pad count other than 16 in a 4 x 4 grid (never 5 columns or 20 pads)",
+        "any knob count other than 9 (6 + 3)",
+        "piano keys of any kind",
+        "rows of buttons, a screen or faders",
+        "coloured or RGB-lit pads",
+        "a logo or text"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/pad-controller__render_v3.png",
+          "kind": "render",
+          "pipeline": true,
+          "note": "16 pads (4x4), 9 knobs (6+3); PASS"
+        },
+        {
+          "file": "assets/belongings/refs/pad-controller__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "note": "plate shows a misaligned 5x4 grid (20 pads); knobs 6+3 match canon"
+        }
+      ],
+      "notes": "The studio plates show inconsistent controllers (studio_04: misaligned 5x4 = 20 pads, 9 knobs); this reference wins. The empty strip right of the grid comes from the local correction and is canon."
+    },
+    {
+      "id": "speakers",
+      "category": "music",
+      "label": "her two small speakers",
+      "description": "Two small matte black two-way monitor speakers, about 25 cm tall (about her forearm from elbow to wrist), with softly rounded front edges. Each has a black woofer of about 10 cm with a dark grey cone and a small dome tweeter above it, and stands on a grey acoustic foam pad. No logo, no lights, no grilles.",
+      "lives": "Studio desk: one at the left end, one at the right end in front of the lamp clamp.",
+      "do_not": [
+        "bigger studio monitors",
+        "a third speaker or a subwoofer",
+        "coloured cones (yellow, red)",
+        "logos or LEDs"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/speakers__crop_studio04-left.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/speakers__crop_studio04-right.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov"
+        }
+      ]
+    },
+    {
+      "id": "audio-interface",
+      "category": "music",
+      "label": "her audio interface",
+      "description": "A small black desktop audio interface, about 18 cm wide, 4.5 cm tall and 11 cm deep (smaller than a paperback lying flat), matte black with a thin silver aluminium trim round the front panel. Front: one input jack on the left (usually with a black cable plugged in), a headphone jack in the middle, one large brushed-silver volume knob and one small silver knob at the right. No colour, no screen, no meters, no text.",
+      "lives": "Studio desk, between the left speaker and the laptop stand.",
+      "do_not": [
+        "a red or coloured case",
+        "a rack unit or mixer",
+        "meters, screens or printed labels"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/audio-interface__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "headphones",
+      "category": "music",
+      "label": "her headphones",
+      "description": "Black closed-back over-ear headphones, all matte black: large oval ear cups (each about the size of her palm) with thick black faux-leather cushions, a padded black headband, slim black sliders and a thin black cable. No metal accents, no coloured parts, no logo.",
+      "lives": "Studio desk to the right of the controller, hooked over the studio chair, or around her neck; sometimes on the living-room sofa.",
+      "do_not": [
+        "on-ear or earbuds",
+        "silver, white or coloured parts",
+        "a logo on the cups or headband",
+        "gamer headset with a mic"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/headphones__render.png",
+          "kind": "render",
+          "pipeline": true,
+          "note": "PASS"
+        },
+        {
+          "file": "assets/belongings/refs/headphones__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov"
+        },
+        {
+          "file": "assets/belongings/refs/headphones__crop_day1-chair.jpg",
+          "kind": "crop",
+          "source": "01_studio_closed"
+        }
+      ]
+    },
+    {
+      "id": "desk-lamp",
+      "category": "desk",
+      "label": "her desk lamp",
+      "description": "A black, dark charcoal matte metal anglepoise desk lamp: a dome shade with a small ventilated cap and slot vents on top, two arm sections with exposed springs, clamped to the back right edge of the desk beside the right speaker. Warm bulb at night. With the arm raised it is about the height of her forearm plus hand above the desk.",
+      "lives": "Studio desk, back right corner, clamped.",
+      "do_not": [
+        "a white, brass or coloured lamp",
+        "an LED bar or ring light",
+        "a floor lamp"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/desk-lamp__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/desk-lamp__crop_day1-on.jpg",
+          "kind": "crop",
+          "source": "01_studio_closed",
+          "note": "lit, warm bulb"
+        }
+      ]
+    },
+    {
+      "id": "mug",
+      "category": "desk",
+      "label": "her mug",
+      "description": "An off-white, warm light-grey matte stoneware mug with fine vertical ribs all round and a rounded C-shaped handle, about 9 cm tall: it fits in one hand and is a bit shorter than her hand. Plain, no print.",
+      "lives": "Studio desk, front left of the controller; the kitchen counter in the morning. Held in her right hand, or her LEFT hand in a handheld selfie.",
+      "do_not": [
+        "a smooth mug",
+        "print, slogans or logos",
+        "a mug bigger than her hand"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/mug__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/mug__crop_day1-tea.jpg",
+          "kind": "crop",
+          "source": "01_studio_closed"
+        }
+      ],
+      "notes": "s4 shows a smooth cream mug: a one-off, not canon."
+    },
+    {
+      "id": "phone",
+      "category": "desk",
+      "label": "her phone",
+      "description": "An ordinary generic smartphone, about 15 cm tall (the size of her hand), in a thick, plain matte black silicone case with softly rounded edges and corners. Back: ONE small round camera lens with a tiny flash beside it, both inside one small rounded cut-out of the case in the top-left corner (seen from behind); nothing else on the back: no camera island, no multi-lens bump, no logo. In mirror selfies the lens shows in the phone's top corner as in the approved mirror selfies. Front: plain black glass with thin bezels and a small earpiece slit.",
+      "lives": "In her right hand; on the dining table; on its white cable on the bedside table.",
+      "do_not": [
+        "a multi-lens camera island or square module",
+        "any logo",
+        "a coloured or clear case",
+        "a recognisable real phone model",
+        "a phone bigger than her hand"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/phone__render.png",
+          "kind": "render",
+          "pipeline": true,
+          "note": "back (left) and front (right); PASS. The rounded lens cut-out matches s3; close to a common single-lens phone shape, acceptable with no logo or home button"
+        },
+        {
+          "file": "assets/belongings/refs/phone__crop_s3-mirror-back.jpg",
+          "kind": "crop",
+          "source": "s3_bedroom_mirror"
+        },
+        {
+          "file": "assets/belongings/refs/phone__crop_day1-mirror-back.jpg",
+          "kind": "crop",
+          "source": "02_mirror"
+        }
+      ]
+    },
+    {
+      "id": "hoodie-black",
+      "category": "clothes",
+      "label": "her black hoodie",
+      "description": "An oversized plain black cotton-fleece pullover hoodie, soft and slightly faded, with dropped shoulders, sleeves past the wrist and the hem below the hip. A lined hood, two flat black drawcords with black tips, a front kangaroo pocket, ribbed cuffs and hem. No zip, no print, no logo.",
+      "lives": "On her (the canon default outfit); bedroom.",
+      "do_not": [
+        "a zip",
+        "grey",
+        "print, logo or embroidery",
+        "a fitted or cropped cut"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/hoodie-black__crop_day1-mirror.jpg",
+          "kind": "crop",
+          "source": "02_mirror",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/hoodie-black__crop_s5-hallway.jpg",
+          "kind": "crop",
+          "source": "s5_hallway_coat"
+        },
+        {
+          "file": "assets/belongings/refs/hoodie-black__crop_s1-sofa.jpg",
+          "kind": "crop",
+          "source": "s1_living_sofa_selfie"
+        }
+      ],
+      "notes": "The charcoal zip hoodie on the studio chair and the grey hoodie are different garments."
+    },
+    {
+      "id": "tee-black",
+      "category": "clothes",
+      "label": "her black T-shirt",
+      "description": "An oversized plain black cotton crew-neck T-shirt, slightly faded, with dropped shoulders, sleeves to the elbow and the hem at the hip. No print, no logo.",
+      "lives": "On her (warm evenings, studio nights); bedroom.",
+      "do_not": [
+        "print, slogans or band logos",
+        "a fitted or cropped cut",
+        "a V-neck"
+      ],
+      "refs": []
+    },
+    {
+      "id": "knit-black",
+      "category": "clothes",
+      "label": "her black jumper",
+      "description": "An oversized black crew-neck jumper in a medium-chunky soft knit with visible texture, dropped shoulders and long sleeves past the wrists. Ribbed neck, cuffs and hem; the hem sits at the hip. No pattern, no logo.",
+      "lives": "On her (cold mornings, kitchen, outside under the coat); wardrobe.",
+      "do_not": [
+        "a cable-knit or patterned jumper",
+        "a turtleneck or V-neck",
+        "a cropped cut"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/knit-black__crop_s4-kitchen.jpg",
+          "kind": "crop",
+          "source": "s4_kitchen_coffee",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/knit-black__crop_s3-mirror.jpg",
+          "kind": "crop",
+          "source": "s3_bedroom_mirror",
+          "note": "same jumper in soft light; reads finer"
+        }
+      ]
+    },
+    {
+      "id": "coat-black",
+      "category": "clothes",
+      "label": "her long black coat",
+      "description": "A long, plain black wool coat, slightly oversized and single-breasted, with notched lapels and black buttons. On her (171 cm) it falls to mid-calf. No belt, no logo.",
+      "lives": "Hallway, on the coat hooks by the front door; on her outside.",
+      "do_not": [
+        "brown or charcoal-brown: it is black",
+        "a puffer or trench",
+        "a belt or a fur collar"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/coat-black__crop_park.jpg",
+          "kind": "crop",
+          "source": "park_walk",
+          "pipeline": true
+        }
+      ],
+      "notes": "s5 and the hallway plate read charcoal-brown; when they are refs, still make the coat black."
+    },
+    {
+      "id": "joggers-black",
+      "category": "clothes",
+      "label": "her black joggers",
+      "description": "Loose black cotton-fleece joggers with a relaxed straight leg, an elastic waist and elasticated ribbed ankle cuffs that bunch slightly. No stripes, no logo.",
+      "lives": "On her at home (with the hoodie); bedroom.",
+      "do_not": [
+        "side stripes or logos",
+        "skinny or leggings cut",
+        "grey"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/joggers-black__crop_day1-mirror.jpg",
+          "kind": "crop",
+          "source": "02_mirror",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "socks-grey",
+      "category": "clothes",
+      "label": "her grey socks",
+      "description": "Plain mid-grey marl crew socks, slightly slouched. No pattern, no logo.",
+      "lives": "On her feet at home (no shoes indoors).",
+      "do_not": [
+        "patterned, white or coloured socks",
+        "logos"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/socks-grey__crop_day1-mirror.jpg",
+          "kind": "crop",
+          "source": "02_mirror",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "bike",
+      "category": "out",
+      "label": "her bike",
+      "description": "A dark bottle-green steel commuter bike with a diamond frame. It has a swept-back silver handlebar with brown faux-leather grips and a small silver bell, and a brown sprung saddle. Matching dark-green full mudguards with silver stays, silver rims with thin spokes, black tyres and black platform pedals. No decals, no brand names. The saddle is at about her hip height.",
+      "lives": "Hallway, leaning on the east wall near the front door; out on Peckham streets.",
+      "do_not": [
+        "any decal, logo or brand name",
+        "a different colour",
+        "a racing or mountain bike",
+        "drop handlebars"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/bike__crop_hallway03.jpg",
+          "kind": "crop",
+          "source": "hallway_03_hooks-bike",
+          "pipeline": true
+        },
+        {
+          "file": "assets/belongings/refs/bike__crop_s5-hallway.jpg",
+          "kind": "crop",
+          "source": "s5_hallway_coat"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "category": "out",
+      "label": "her tote bag",
+      "description": "A plain natural (undyed cream) heavy cotton-canvas tote with two long shoulder straps; worn on her shoulder it hangs at hip level. No print, no logo, no text.",
+      "lives": "Hallway, on the right-hand coat hook; on her shoulder outside.",
+      "do_not": [
+        "print, slogans or shop logos",
+        "a backpack (the tote is her one bag)",
+        "a leather handbag"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/bag__crop_hallway03-tote.jpg",
+          "kind": "crop",
+          "source": "hallway_03_hooks-bike",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "airer",
+      "category": "spare-room",
+      "label": "the clothes airer",
+      "description": "A white metal folding clothes airer, folded flat and leaning against the window wall in the studio corner between the radiator and the shelf. When opened: a little drying laundry only, never piled high.",
+      "lives": "Studio, corner by the window.",
+      "do_not": [
+        "a heated or wooden airer",
+        "a pile of laundry"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/airer__crop_studio03.jpg",
+          "kind": "crop",
+          "source": "studio_03_chair-selfie",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "category": "spare-room",
+      "label": "the cardboard boxes",
+      "description": "Two plain brown cardboard boxes stacked (the smaller on top), closed with tape, no print or text, in front of the folded airer.",
+      "lives": "Studio, corner by the window.",
+      "do_not": [
+        "printed or branded boxes, shipping labels",
+        "more than two boxes"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/boxes__crop_studio03.jpg",
+          "kind": "crop",
+          "source": "studio_03_chair-selfie",
+          "pipeline": true
+        }
+      ]
+    },
+    {
+      "id": "postcard",
+      "category": "spare-room",
+      "label": "the postcard",
+      "description": "A small unframed postcard with a white border: a soft blue and pale-orange abstract (layered blue mountains, a pale orange sun, a sandy foreground), no text. It is taped at its top corners with two strips of masking tape to the wall above the laptop.",
+      "lives": "Studio wall above the desk, above the laptop.",
+      "do_not": [
+        "a frame",
+        "any text",
+        "a different picture",
+        "more posters"
+      ],
+      "refs": [
+        {
+          "file": "assets/belongings/refs/postcard__crop_studio04.jpg",
+          "kind": "crop",
+          "source": "studio_04_desk-pov",
+          "pipeline": true
+        }
+      ]
+    }
+  ],
+  "acquisitions": [
+    {
+      "date": "before 2026-12-03",
+      "items": [
+        "laptop",
+        "pad-controller",
+        "speakers",
+        "audio-interface",
+        "headphones",
+        "desk-lamp",
+        "mug",
+        "phone",
+        "hoodie-black",
+        "tee-black",
+        "knit-black",
+        "coat-black",
+        "joggers-black",
+        "socks-grey",
+        "bike",
+        "bag",
+        "airer",
+        "boxes",
+        "postcard"
+      ],
+      "reason": "owned before 2026-12-03 (the starting set)"
+    }
+  ]
+}

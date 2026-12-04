@@ -1,0 +1,28 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:19:02+0000",
+  "job": "laptop-fix",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "16:9"
+  },
+  "inputs": [
+    "assets/belongings/refs/_rejected/laptop__render.png"
+  ],
+  "prompt": "Image 1 is a product photo of the same laptop shown open (left) and closed (right). Edit only these things: (1) make EVERY key on the keyboard plain and blank, smooth black keys with no letters, no symbols, no words and no icons on any key; (2) on the screen, remove the small orange logo tag in the top-left corner and turn every bit of small text into soft unreadable grey blocks, keeping the dark music arrangement view with its coloured clip blocks. Keep everything else exactly as it is: both laptops, their silver-grey colour, the plain lids, the stands, the camera angle, the light and the background. Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.094,
+  "status": "ok",
+  "request_id": "01a23e34-4792-7f53-b285-e99d0a8f27a8",
+  "source_format": "PNG",
+  "size": [
+    2752,
+    1536
+  ],
+  "latency_s": 27.6,
+  "verdict": "PASS: blank keys, unreadable screen text, plain lids"
+}

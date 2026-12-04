@@ -1,0 +1,1032 @@
+{
+  "reference": "assets/photos/demi lena.JPG",
+  "runs": {
+    "S5a/P1_1": {
+      "strategy": "S5a",
+      "prompt_id": "P1",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nFront-camera iPhone selfie held at arm's length, morning, in her living room. She is sitting on her sofa, a simple beige fabric sofa with a crumpled throw, and a large leafy plant in a pot stands beside it on the light oak floor. Behind her a white wall and a tall white-painted wooden sash window; through it, tree branches and the red-brick houses across the street, seen slightly from above. Soft grey morning daylight. She wears an oversized plain grey hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly tired expression; her eyes are on the phone screen just below the lens, not looking up into the camera. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dc9-417d-7be2-ad1c-66991672c847",
+      "latency_s": 36.0,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P1_1.png",
+      "score": {
+        "identity": 5,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 5,
+        "notes": "closest face of the round to the ref; neutral tired gaze at eye level; sash window, oak floor, red-brick terrace seen from above; lips a touch full/pink",
+        "arcface_cos_to_ref": 0.838,
+        "landmarks": {
+          "cheek_w/ipd": 2.03,
+          "jaw_w/ipd": 1.539,
+          "len/cheek_w": 1.228,
+          "eye_open/ipd": 0.144,
+          "lip_h/ipd": 0.294,
+          "yaw_proxy": 0.146
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5a/P2_1": {
+      "strategy": "S5a",
+      "prompt_id": "P2",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, over-ear headphones around her neck, a small square pad controller (a 4x4 grid of rubber pads and a few knobs, no piano keys), a small audio interface box and a pair of small monitor speakers. One hand rests on the pads, she is looking at the laptop screen; the laptop screen faces her. That is all the gear there is. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the pads, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "prompt_rev": 2,
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dcc-3fab-7440-880b-299fce9af17e",
+      "latency_s": 35.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P2_1.png",
+      "score": {
+        "identity": 4,
+        "skin": 3,
+        "phone": 4,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "pads/interface/speakers/headphones only, no logos; face smooth in screen light, no real night noise; reads ~28",
+        "arcface_cos_to_ref": 0.713,
+        "landmarks": {
+          "cheek_w/ipd": 2.254,
+          "jaw_w/ipd": 1.748,
+          "len/cheek_w": 1.408,
+          "eye_open/ipd": 0.176,
+          "lip_h/ipd": 0.391,
+          "yaw_proxy": 0.815
+        }
+      }
+    },
+    "S5a/P3_1": {
+      "strategy": "S5a",
+      "prompt_id": "P3",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nA close-up of her face, shot on the iPhone rear camera that she holds out at arm's length herself (or props on the windowsill): her face fills most of the frame, from just above the hairline to just below the chin, with only the tops of her shoulders and plaits at the bottom edge. This is a tight face close-up, NOT a mid-shot, not waist-up, not chest-up. Beside her, part of a white wooden sash window with raindrops and streaks on the glass; through it, softened by rain, wet tree branches and the red-brick houses across the street, seen slightly from above. Flat, soft grey daylight. She wears a plain chunky knit jumper, no makeup, a few loose strands across her forehead. Neutral, slightly tired expression, eyes looking slightly off-camera to one side, not into the lens and not upward.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dc9-4183-7250-95ad-62504dd52114",
+      "latency_s": 37.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P3_1.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 4,
+        "deglam": 3,
+        "home": 4,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "eyes closest to ref, but wide-eyed side glance + lash emphasis + full pink lips = moody-model; chest-up, face not filling frame; green sofa behind",
+        "arcface_cos_to_ref": 0.783,
+        "landmarks": {
+          "cheek_w/ipd": 2.079,
+          "jaw_w/ipd": 1.572,
+          "len/cheek_w": 1.259,
+          "eye_open/ipd": 0.186,
+          "lip_h/ipd": 0.314,
+          "yaw_proxy": 0.2
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5a/P1_2": {
+      "strategy": "S5a",
+      "prompt_id": "P1",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nFront-camera iPhone selfie held at arm's length, morning, in her living room. She is sitting on her sofa, a simple beige fabric sofa with a crumpled throw, and a large leafy plant in a pot stands beside it on the light oak floor. Behind her a white wall and a tall white-painted wooden sash window; through it, tree branches and the red-brick houses across the street, seen slightly from above. Soft grey morning daylight. She wears an oversized plain grey hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly tired expression; her eyes are on the phone screen just below the lens, not looking up into the camera. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dca-2644-7863-b689-33c82b6735ff",
+      "latency_s": 43.0,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P1_2.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 5,
+        "notes": "same person as P1_1; slightly denser freckles; beige sofa visible; canon room",
+        "arcface_cos_to_ref": 0.809,
+        "landmarks": {
+          "cheek_w/ipd": 2.082,
+          "jaw_w/ipd": 1.564,
+          "len/cheek_w": 1.222,
+          "eye_open/ipd": 0.146,
+          "lip_h/ipd": 0.298,
+          "yaw_proxy": 0.091
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5a/P2_2": {
+      "strategy": "S5a",
+      "prompt_id": "P2",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, over-ear headphones around her neck, a small square pad controller (a 4x4 grid of rubber pads and a few knobs, no piano keys), a small audio interface box and a pair of small monitor speakers. One hand rests on the pads, she is looking at the laptop screen; the laptop screen faces her. That is all the gear there is. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the pads, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "prompt_rev": 2,
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dcc-3fa1-7380-934c-de00c1f23347",
+      "latency_s": 35.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P2_2.png",
+      "score": {
+        "identity": 3,
+        "skin": 3,
+        "phone": 4,
+        "deglam": 4,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "chin-on-hand pensive pose (mildly posed); clean generic gear",
+        "arcface_cos_to_ref": 0.635,
+        "landmarks": {
+          "cheek_w/ipd": 2.263,
+          "jaw_w/ipd": 1.768,
+          "len/cheek_w": 1.488,
+          "eye_open/ipd": 0.165,
+          "lip_h/ipd": 0.405,
+          "yaw_proxy": 0.882
+        }
+      }
+    },
+    "S5a/P3_2": {
+      "strategy": "S5a",
+      "prompt_id": "P3",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nA close-up of her face, shot on the iPhone rear camera that she holds out at arm's length herself (or props on the windowsill): her face fills most of the frame, from just above the hairline to just below the chin, with only the tops of her shoulders and plaits at the bottom edge. This is a tight face close-up, NOT a mid-shot, not waist-up, not chest-up. Beside her, part of a white wooden sash window with raindrops and streaks on the glass; through it, softened by rain, wet tree branches and the red-brick houses across the street, seen slightly from above. Flat, soft grey daylight. She wears a plain chunky knit jumper, no makeup, a few loose strands across her forehead. Neutral, slightly tired expression, eyes looking slightly off-camera to one side, not into the lens and not upward.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait"
+      ],
+      "est_cost": 0.1,
+      "status": "ok",
+      "request_id": "01a23dca-2642-7df3-8e53-2c7b42d2b58b",
+      "latency_s": 43.7,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5a/P3_2.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 4,
+        "deglam": 3,
+        "home": 4,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "near-identical to P3_1 incl. the wide-eyed glance; faint brow furrow",
+        "arcface_cos_to_ref": 0.79,
+        "landmarks": {
+          "cheek_w/ipd": 2.063,
+          "jaw_w/ipd": 1.566,
+          "len/cheek_w": 1.26,
+          "eye_open/ipd": 0.199,
+          "lip_h/ipd": 0.315,
+          "yaw_proxy": 0.229
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5b/P1_1": {
+      "strategy": "S5b",
+      "prompt_id": "P1",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nFront-camera iPhone selfie held at arm's length, morning, in her living room. She is sitting on her sofa, a simple beige fabric sofa with a crumpled throw, and a large leafy plant in a pot stands beside it on the light oak floor. Behind her a white wall and a tall white-painted wooden sash window; through it, tree branches and the red-brick houses across the street, seen slightly from above. Soft grey morning daylight. She wears an oversized plain grey hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly tired expression; her eyes are on the phone screen just below the lens, not looking up into the camera. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-264a-7751-8c4b-3d02f32cc759",
+      "latency_s": 41.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P1_1.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "longer face, higher brows than ref; slightly matte skin; canon room",
+        "arcface_cos_to_ref": 0.794,
+        "landmarks": {
+          "cheek_w/ipd": 2.053,
+          "jaw_w/ipd": 1.519,
+          "len/cheek_w": 1.244,
+          "eye_open/ipd": 0.162,
+          "lip_h/ipd": 0.285,
+          "yaw_proxy": -0.065
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5b/P1_2": {
+      "strategy": "S5b",
+      "prompt_id": "P1",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nFront-camera iPhone selfie held at arm's length, morning, in her living room. She is sitting on her sofa, a simple beige fabric sofa with a crumpled throw, and a large leafy plant in a pot stands beside it on the light oak floor. Behind her a white wall and a tall white-painted wooden sash window; through it, tree branches and the red-brick houses across the street, seen slightly from above. Soft grey morning daylight. She wears an oversized plain grey hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly tired expression; her eyes are on the phone screen just below the lens, not looking up into the camera. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-2654-7aa3-962b-ae417524d7cd",
+      "latency_s": 37.6,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P1_2.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "faint violet under-eye despite prompt; otherwise canon room, good de-glam",
+        "arcface_cos_to_ref": 0.818,
+        "landmarks": {
+          "cheek_w/ipd": 2.019,
+          "jaw_w/ipd": 1.502,
+          "len/cheek_w": 1.242,
+          "eye_open/ipd": 0.16,
+          "lip_h/ipd": 0.301,
+          "yaw_proxy": 0.018
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5b/P2_1": {
+      "strategy": "S5b",
+      "prompt_id": "P2",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, over-ear headphones around her neck, a small square pad controller (a 4x4 grid of rubber pads and a few knobs, no piano keys), a small audio interface box and a pair of small monitor speakers. One hand rests on the pads, she is looking at the laptop screen; the laptop screen faces her. That is all the gear there is. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the pads, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "prompt_rev": 2,
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dcc-3fa2-7e72-bcd9-c23a10ef0891",
+      "latency_s": 37.3,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P2_1.png",
+      "score": {
+        "identity": 4,
+        "skin": 3,
+        "phone": 4,
+        "deglam": 5,
+        "home": 2,
+        "artefacts": 4,
+        "age31": 4,
+        "notes": "FAIL: bed with patterned blanket visible behind the chair; ambiguous vertical sticks behind plant",
+        "arcface_cos_to_ref": 0.671,
+        "landmarks": {
+          "cheek_w/ipd": 2.11,
+          "jaw_w/ipd": 1.67,
+          "len/cheek_w": 1.576,
+          "eye_open/ipd": 0.119,
+          "lip_h/ipd": 0.412,
+          "yaw_proxy": 0.859
+        }
+      }
+    },
+    "S5b/P2_2": {
+      "strategy": "S5b",
+      "prompt_id": "P2",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, over-ear headphones around her neck, a small square pad controller (a 4x4 grid of rubber pads and a few knobs, no piano keys), a small audio interface box and a pair of small monitor speakers. One hand rests on the pads, she is looking at the laptop screen; the laptop screen faces her. That is all the gear there is. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the pads, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "prompt_rev": 2,
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dcc-3fa6-7123-9bc0-01ff484fadd1",
+      "latency_s": 36.9,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P2_2.png",
+      "score": {
+        "identity": 4,
+        "skin": 3,
+        "phone": 4,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 4,
+        "age31": 4,
+        "notes": "no bed, no instruments; tiny logo-like marks on a speaker",
+        "arcface_cos_to_ref": 0.712,
+        "landmarks": {
+          "cheek_w/ipd": 2.237,
+          "jaw_w/ipd": 1.69,
+          "len/cheek_w": 1.372,
+          "eye_open/ipd": 0.178,
+          "lip_h/ipd": 0.359,
+          "yaw_proxy": 0.7
+        }
+      }
+    },
+    "S5b/P3_1": {
+      "strategy": "S5b",
+      "prompt_id": "P3",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nA close-up of her face, shot on the iPhone rear camera that she holds out at arm's length herself (or props on the windowsill): her face fills most of the frame, from just above the hairline to just below the chin, with only the tops of her shoulders and plaits at the bottom edge. This is a tight face close-up, NOT a mid-shot, not waist-up, not chest-up. Beside her, part of a white wooden sash window with raindrops and streaks on the glass; through it, softened by rain, wet tree branches and the red-brick houses across the street, seen slightly from above. Flat, soft grey daylight. She wears a plain chunky knit jumper, no makeup, a few loose strands across her forehead. Neutral, slightly tired expression, eyes looking slightly off-camera to one side, not into the lens and not upward.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-2643-78b2-bd03-77e37561270c",
+      "latency_s": 36.7,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P3_1.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 4,
+        "deglam": 4,
+        "home": 4,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "heavier half-lidded downward gaze; reads tired, ~33; green sofa behind",
+        "arcface_cos_to_ref": 0.798,
+        "landmarks": {
+          "cheek_w/ipd": 2.01,
+          "jaw_w/ipd": 1.507,
+          "len/cheek_w": 1.245,
+          "eye_open/ipd": 0.148,
+          "lip_h/ipd": 0.294,
+          "yaw_proxy": 0.075
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S5b/P3_2": {
+      "strategy": "S5b",
+      "prompt_id": "P3",
+      "sample": 2,
+      "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nA close-up of her face, shot on the iPhone rear camera that she holds out at arm's length herself (or props on the windowsill): her face fills most of the frame, from just above the hairline to just below the chin, with only the tops of her shoulders and plaits at the bottom edge. This is a tight face close-up, NOT a mid-shot, not waist-up, not chest-up. Beside her, part of a white wooden sash window with raindrops and streaks on the glass; through it, softened by rain, wet tree branches and the red-brick houses across the street, seen slightly from above. Flat, soft grey daylight. She wears a plain chunky knit jumper, no makeup, a few loose strands across her forehead. Neutral, slightly tired expression, eyes looking slightly off-camera to one side, not into the lens and not upward.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-ba96-7c60-85b4-41f1f854b7df",
+      "latency_s": 38.5,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S5b/P3_2.png",
+      "score": {
+        "identity": 4,
+        "skin": 4,
+        "phone": 4,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 4,
+        "notes": "looking out of the window, unposed; sash + red brick below",
+        "arcface_cos_to_ref": 0.779,
+        "landmarks": {
+          "cheek_w/ipd": 1.992,
+          "jaw_w/ipd": 1.524,
+          "len/cheek_w": 1.254,
+          "eye_open/ipd": 0.165,
+          "lip_h/ipd": 0.283,
+          "yaw_proxy": 0.102
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S2-fixed/P1_1": {
+      "strategy": "S2-fixed",
+      "prompt_id": "P1",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nFront-camera iPhone selfie held at arm's length, morning, in her living room. She is sitting on her sofa, a simple beige fabric sofa with a crumpled throw, and a large leafy plant in a pot stands beside it on the light oak floor. Behind her a white wall and a tall white-painted wooden sash window; through it, tree branches and the red-brick houses across the street, seen slightly from above. Soft grey morning daylight. She wears an oversized plain grey hoodie, hair in loose, slightly messy plaits with flyaways. The phone is held at her eye level, straight on, not above her. Neutral, slightly tired expression; her eyes are on the phone screen just below the lens, not looking up into the camera. Slight wide-angle front-camera distortion, her arm partly in frame.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-bd9e-7a00-881c-806a3e974a86",
+      "latency_s": 37.7,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S2-fixed/P1_1.png",
+      "score": {
+        "identity": 3,
+        "skin": 5,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 3,
+        "notes": "best skin texture, but heavy lids + violet under-eyes -> reads ~34; face narrower than ref",
+        "arcface_cos_to_ref": 0.712,
+        "landmarks": {
+          "cheek_w/ipd": 1.969,
+          "jaw_w/ipd": 1.458,
+          "len/cheek_w": 1.24,
+          "eye_open/ipd": 0.145,
+          "lip_h/ipd": 0.28,
+          "yaw_proxy": 0.074
+        }
+      },
+      "prompt_rev": 1
+    },
+    "S2-fixed/P2_1": {
+      "strategy": "S2-fixed",
+      "prompt_id": "P2",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, over-ear headphones around her neck, a small square pad controller (a 4x4 grid of rubber pads and a few knobs, no piano keys), a small audio interface box and a pair of small monitor speakers. One hand rests on the pads, she is looking at the laptop screen; the laptop screen faces her. That is all the gear there is. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the pads, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "prompt_rev": 2,
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dcc-3fa2-77c0-b672-1c7d6cb887f5",
+      "latency_s": 41.0,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S2-fixed/P2_1.png",
+      "score": {
+        "identity": 3,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 4,
+        "age31": 3,
+        "notes": "most convincing propped-phone shot; small logo marks on speakers; reads ~34-35",
+        "arcface_cos_to_ref": 0.57,
+        "landmarks": {
+          "cheek_w/ipd": 2.297,
+          "jaw_w/ipd": 1.755,
+          "len/cheek_w": 1.474,
+          "eye_open/ipd": 0.16,
+          "lip_h/ipd": 0.416,
+          "yaw_proxy": 0.775
+        }
+      }
+    },
+    "S2-fixed/P3_1": {
+      "strategy": "S2-fixed",
+      "prompt_id": "P3",
+      "sample": 1,
+      "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+      "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nA close-up of her face, shot on the iPhone rear camera that she holds out at arm's length herself (or props on the windowsill): her face fills most of the frame, from just above the hairline to just below the chin, with only the tops of her shoulders and plaits at the bottom edge. This is a tight face close-up, NOT a mid-shot, not waist-up, not chest-up. Beside her, part of a white wooden sash window with raindrops and streaks on the glass; through it, softened by rain, wet tree branches and the red-brick houses across the street, seen slightly from above. Flat, soft grey daylight. She wears a plain chunky knit jumper, no makeup, a few loose strands across her forehead. Neutral, slightly tired expression, eyes looking slightly off-camera to one side, not into the lens and not upward.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+      "params": {
+        "image_size": {
+          "width": 1536,
+          "height": 2048
+        },
+        "quality": "high",
+        "num_images": 1,
+        "output_format": "png"
+      },
+      "refs": [
+        "portrait",
+        "snap_a",
+        "snap_d"
+      ],
+      "est_cost": 0.13,
+      "status": "ok",
+      "request_id": "01a23dca-c7e4-7cf3-b4a6-8614ef5bcfd1",
+      "latency_s": 43.3,
+      "source_format": "PNG",
+      "size": [
+        1536,
+        2048
+      ],
+      "file": "assets/generated/bakeoff/round3/S2-fixed/P3_1.png",
+      "score": {
+        "identity": 3,
+        "skin": 4,
+        "phone": 5,
+        "deglam": 5,
+        "home": 5,
+        "artefacts": 5,
+        "age31": 3,
+        "notes": "only P3 that truly fills the frame with the face; heavy drooping lids, red rims, reads ~34",
+        "arcface_cos_to_ref": 0.625,
+        "landmarks": {
+          "cheek_w/ipd": 1.96,
+          "jaw_w/ipd": 1.491,
+          "len/cheek_w": 1.275,
+          "eye_open/ipd": 0.147,
+          "lip_h/ipd": 0.281,
+          "yaw_proxy": 0.179
+        }
+      },
+      "prompt_rev": 1
+    }
+  },
+  "refs": {
+    "portrait": "https://v3b.fal.media/files/b/0ab4fb69/8oo0M4pjchaXMh8Q2JxwO_demi%20lena.JPG",
+    "snap_a": "https://v3b.fal.media/files/b/0ab4fbfa/lO6CXT4KfRtaOegAxFa0O_snap_a_crop.png",
+    "snap_d": "https://v3b.fal.media/files/b/0ab4fbfa/Uas3yQzYySRX0RJ8kbx1a_snap_d_crop.png"
+  },
+  "total_est_spend": 2.36,
+  "superseded": [
+    {
+      "S5a/P2_1": {
+        "strategy": "S5a",
+        "prompt_id": "P2",
+        "sample": 1,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, a compact MIDI keyboard controller and a pair of small monitor speakers, hands on the keys, looking at the laptop screen; the laptop screen faces her. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the keys, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "refs": [
+          "portrait"
+        ],
+        "est_cost": 0.1,
+        "status": "ok",
+        "request_id": "01a23dc9-4186-7a33-8911-f1a7372ccbff",
+        "latency_s": 38.5,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/bakeoff/round3/S5a/superseded/P2_1_rev1.png",
+        "score": {
+          "artefacts": 1,
+          "notes": "rev-1 prompt: piano-key MIDI keyboard played + acoustic guitar in background; fails instrument canon (superseded)"
+        },
+        "prompt_rev": 1
+      }
+    },
+    {
+      "S5a/P2_2": {
+        "strategy": "S5a",
+        "prompt_id": "P2",
+        "sample": 2,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "prompt": "Image 1 is an identity reference only. Keep the same woman. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop, black blazer or straight-on stare from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, a compact MIDI keyboard controller and a pair of small monitor speakers, hands on the keys, looking at the laptop screen; the laptop screen faces her. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the keys, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "refs": [
+          "portrait"
+        ],
+        "est_cost": 0.1,
+        "status": "ok",
+        "request_id": "01a23dca-263c-70e3-8e98-690de8347494",
+        "latency_s": 43.2,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/bakeoff/round3/S5a/superseded/P2_2_rev1.png",
+        "score": {
+          "artefacts": 1,
+          "notes": "rev-1 prompt: piano-key MIDI keyboard played + acoustic guitar in background; fails instrument canon (superseded)"
+        },
+        "prompt_rev": 1
+      }
+    },
+    {
+      "S5b/P2_1": {
+        "strategy": "S5b",
+        "prompt_id": "P2",
+        "sample": 1,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, a compact MIDI keyboard controller and a pair of small monitor speakers, hands on the keys, looking at the laptop screen; the laptop screen faces her. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the keys, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "est_cost": 0.13,
+        "status": "ok",
+        "request_id": "01a23dca-2643-7a40-bfa0-2642dc7f5ae3",
+        "latency_s": 37.6,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/bakeoff/round3/S5b/superseded/P2_1_rev1.png",
+        "score": {
+          "artefacts": 1,
+          "notes": "rev-1 prompt: piano-key MIDI keyboard played + acoustic guitar in background; fails instrument canon (superseded)"
+        },
+        "prompt_rev": 1
+      }
+    },
+    {
+      "S5b/P2_2": {
+        "strategy": "S5b",
+        "prompt_id": "P2",
+        "sample": 2,
+        "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, a compact MIDI keyboard controller and a pair of small monitor speakers, hands on the keys, looking at the laptop screen; the laptop screen faces her. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the keys, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "est_cost": 0.13,
+        "status": "ok",
+        "request_id": "01a23dca-264a-7fb1-bb98-95d7fe1e165d",
+        "latency_s": 39.6,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/bakeoff/round3/S5b/superseded/P2_2_rev1.png",
+        "score": {
+          "artefacts": 1,
+          "notes": "rev-1 prompt: piano-key MIDI keyboard played + acoustic guitar in background; fails instrument canon (superseded)"
+        },
+        "prompt_rev": 1
+      }
+    },
+    {
+      "S2-fixed/P2_1": {
+        "strategy": "S2-fixed",
+        "prompt_id": "P2",
+        "sample": 1,
+        "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+        "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Everything else is new: clothing, location, lighting, pose, expression and camera. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair in two loose plaits with flyaway strands. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nNight, in her small music room / home studio: a desk against the wall, NO bed in the room and no bed anywhere in the frame. She sits at the desk with an open laptop, a compact MIDI keyboard controller and a pair of small monitor speakers, hands on the keys, looking at the laptop screen; the laptop screen faces her. All gear is generic and unbranded, plain matte black, not resembling any real product's design, with no logos and no legible text on the keys, labels or the screen. Behind the desk a white wooden sash window, dark outside with a faint streetlight glow on tree branches. Photographed from the side (three-quarter side view) by a phone propped on a shelf at about head height a couple of metres away: static, slightly tilted, wide-ish framing that shows the desk and part of the room. Lit only by the cool glow of the laptop screen on her face and one small desk lamp with a warm bulb; the rest of the room falls into shadow. She wears a loose dark T-shirt. Neutral, focused expression. iPhone night-mode look: visible noise, soft shadows.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+        "params": {
+          "image_size": {
+            "width": 1536,
+            "height": 2048
+          },
+          "quality": "high",
+          "num_images": 1,
+          "output_format": "png"
+        },
+        "refs": [
+          "portrait",
+          "snap_a",
+          "snap_d"
+        ],
+        "est_cost": 0.13,
+        "status": "ok",
+        "request_id": "01a23dca-c5c4-7e40-8e41-d1b3e55df145",
+        "latency_s": 37.9,
+        "source_format": "PNG",
+        "size": [
+          1536,
+          2048
+        ],
+        "file": "assets/generated/bakeoff/round3/S2-fixed/superseded/P2_1_rev1.png",
+        "score": {
+          "artefacts": 1,
+          "notes": "rev-1 prompt: piano-key MIDI keyboard played + acoustic guitar in background; fails instrument canon (superseded)"
+        },
+        "prompt_rev": 1
+      }
+    }
+  ],
+  "scoring": {
+    "keys": [
+      "identity",
+      "skin",
+      "phone",
+      "deglam",
+      "home",
+      "artefacts",
+      "age31"
+    ],
+    "scale": "1-5, 5 best",
+    "arcface": "insightface buffalo_l cosine similarity to the reference portrait (identity aid only; rewards ref-like wide-open eyes, drops for profile views)",
+    "landmarks": "MediaPipe FaceMesh ratios normalised by inter-pupil distance; unreliable when |yaw_proxy| > 0.3 (P2 profiles)"
+  },
+  "prompt_revs": {
+    "1": "first batch: fixes + new home canon (P1, P3 final; P2 superseded)",
+    "2": "+ no-instruments line, pad-only gear in P2 (P2 final)",
+    "3": "+ black clothing (script only, not generated)"
+  },
+  "summary": {
+    "S5a": {
+      "identity": 4.0,
+      "skin": 3.67,
+      "phone": 4.33,
+      "deglam": 4.17,
+      "home": 4.67,
+      "artefacts": 5.0,
+      "age31": 4.33,
+      "arcface_mean": 0.761,
+      "n": 6
+    },
+    "S5b": {
+      "identity": 4.0,
+      "skin": 3.67,
+      "phone": 4.33,
+      "deglam": 4.83,
+      "home": 4.33,
+      "artefacts": 4.67,
+      "age31": 4.0,
+      "arcface_mean": 0.762,
+      "n": 6
+    },
+    "S2-fixed": {
+      "identity": 3.0,
+      "skin": 4.33,
+      "phone": 5.0,
+      "deglam": 5.0,
+      "home": 5.0,
+      "artefacts": 4.67,
+      "age31": 3.0,
+      "arcface_mean": 0.636,
+      "n": 3
+    },
+    "within_pair_arcface": {
+      "S5a": {
+        "P1": 0.866,
+        "P2": 0.719,
+        "P3": 0.796
+      },
+      "S5b": {
+        "P1": 0.817,
+        "P2": 0.765,
+        "P3": 0.804
+      },
+      "all_pairs_mean": {
+        "S5a": 0.715,
+        "S5b": 0.744,
+        "S2-fixed": 0.579
+      }
+    },
+    "winner": "GPT-2.5 Sunburst beats GPT-2.6 on identity (ArcFace 0.76 vs 0.64) and age. 1-ref (S5a) vs 3-ref (S5b) is a tie on identity; S5b recommended by a narrow margin, resting on P3 de-glam (both S5a P3 samples wide-eyed/glam) and cross-scene consistency (0.744 vs 0.715), n=2. S5a gives the single best selfie (P1_1)."
+  },
+  "reference_landmarks": {
+    "cheek_w/ipd": 2.127,
+    "jaw_w/ipd": 1.611,
+    "len/cheek_w": 1.211,
+    "eye_open/ipd": 0.187,
+    "lip_h/ipd": 0.287,
+    "yaw_proxy": 0.018
+  }
+}

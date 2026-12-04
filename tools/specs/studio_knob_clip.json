@@ -1,0 +1,9 @@
+{
+  "start": "assets/generated/in_flat_test/s2_studio_night.png",
+  "action": "she taps two pads on the small pad controller with her right hand, then reaches up and turns one knob, glancing down at her hand; her left hand stays on the desk",
+  "objects": ["the light-oak desk", "the laptop on its stand", "the 4x4 pad-and-knob controller", "the black audio interface", "two small black speakers on grey foam pads", "the black anglepoise lamp", "the black mesh chair", "her headphones around her neck", "the sash window"],
+  "setting": "her small home studio at night, lit by the desk lamp and the laptop screen",
+  "camera": "propped",
+  "duration": "random",
+  "out": "assets/generated/gen_video/studio_knob.mp4"
+}

@@ -1,0 +1,83 @@
+{
+  "tool": "gen_image",
+  "created": "2026-12-03T22:43:57+0000",
+  "spec_path": "posts/drafts/2026-12-03-day-one/specs/02_mirror.json",
+  "spec": {
+    "room": "bedroom",
+    "plates": [
+      {
+        "file": "bedroom_03_mirror-front",
+        "role": "the mirrored wardrobe she photographs herself in and what the mirror reflects behind her: match it exactly."
+      },
+      {
+        "file": "bedroom_01_wardrobe-mirror",
+        "role": "the bedroom master plate, for the bed, the pendant lamp, the window and the colours."
+      }
+    ],
+    "camera": "mirror-selfie",
+    "scene": "Evening, rain on the bedroom window visible in the reflection, only the bedside lamp and the wire pendant on, warm and dim. She stands in front of the mirrored wardrobe taking a mirror selfie, the phone held in her RIGHT hand in front of her face so the phone covers most of her face (only her chin, a bit of jaw and her hair visible). Relaxed, slightly slouched, unposed, not looking cool, just documenting. The bed behind her is unmade. Phone in a plain thick black matte case, no visible camera island, no logos.",
+    "clothing": "an oversized black hoodie and loose black joggers, grey socks",
+    "hair": "auburn/copper hair, relaxed and loose, slightly messy, falling over her shoulders",
+    "expression": "hidden behind the phone",
+    "light": "evening, warm lamp light, dim",
+    "anchors": [
+      "the mirrored wardrobe doors",
+      "the unmade white bed",
+      "the black geometric wire pendant lamp",
+      "the sash window with rain"
+    ],
+    "face_visible": "partial",
+    "out": "posts/drafts/2026-12-03-day-one/02_mirror.png"
+  },
+  "camera": "mirror-selfie",
+  "face_visible": "partial",
+  "endpoint": "openai/gpt-image-2.5/sunburst/edit",
+  "params": {
+    "image_size": {
+      "width": 1536,
+      "height": 2048
+    },
+    "quality": "high",
+    "num_images": 1,
+    "output_format": "png"
+  },
+  "refs": [
+    {
+      "label": "portrait",
+      "file": "assets/photos/demi lena.JPG",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/8o8dQLpdFvkys2YZXsLvc_demi%20lena.JPG"
+    },
+    {
+      "label": "snap_a",
+      "file": "assets/generated/bakeoff/round2/refs/snap_a_crop.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/wRXOmkQoY9ocbZ9IKVo7s_snap_a_crop.png"
+    },
+    {
+      "label": "snap_d",
+      "file": "assets/generated/bakeoff/round2/refs/snap_d_crop.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe16/06PoY5kNydid-aSPi7fyQ_snap_d_crop.png"
+    },
+    {
+      "label": "plate:bedroom/bedroom_03_mirror-front.png",
+      "file": "assets/locations/flat/plates/bedroom/bedroom_03_mirror-front.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe77/oDil01b6cMsMcmn2ecQLo_bedroom_03_mirror-front.jpg"
+    },
+    {
+      "label": "plate:bedroom/bedroom_01_wardrobe-mirror.png",
+      "file": "assets/locations/flat/plates/bedroom/bedroom_01_wardrobe-mirror.png",
+      "url": "https://v3b.fal.media/files/b/0ab4fe77/0NjkrMXXYPvH7foPdm1o-_bedroom_01_wardrobe-mirror.jpg"
+    }
+  ],
+  "seed": null,
+  "cost_est": 0.17,
+  "prompt": "Images 1, 2 and 3 all show the same woman and are identity references for her face only. Image 1 is the master reference for her features. Images 2 and 3 are casual phone photos of her: use them to confirm how her face looks in everyday light and from other angles, and ignore their backgrounds, clothing, colour and photo quality. Clothing, lighting, pose, expression and camera are new. The location is NOT new: it is her real room, shown in images 4, 5. Do NOT reuse the studio lighting, dark backdrop or black blazer from image 1.\n\nHer face, exactly: a narrow, long oval face with a slim jaw and flat, slim cheeks (not wide, not round, do not widen her face); light, sparse, small pale-tan freckles mostly across the nose and upper cheeks, fading out towards the forehead and jaw (not dense, not dark); thin, natural, light ginger brows; pale blue-grey eyes of normal size with open (not heavy, not hooded) eyelids and no lash emphasis; thin-to-medium natural lips with nothing added. Fair skin, auburn/copper hair, relaxed and loose, slightly messy, falling over her shoulders. She looks like a fresh 31-year-old: rested skin, no under-eye bags, no dark circles, no deep lines, not older and not a teenager.\n\nROOM REFERENCES: images 4, 5 are photos of her actual bedroom, empty, taken in daylight. They are location references only (no person in them, take nothing about her from them). Put her into exactly this room and reproduce it faithfully: the same furniture and the same furniture positions, the same layout, the same window, the same wall, floor and fabric colours, the same objects. Do not add, remove, move, restyle or recolour furniture, and do not invent extra furniture. The plates show the room's contents, not the framing: use the camera position described below.\n- Image 4 (bedroom/bedroom_03_mirror-front.png): the mirrored wardrobe she photographs herself in and what the mirror reflects behind her: match it exactly.\n- Image 5 (bedroom/bedroom_01_wardrobe-mirror.png): the bedroom master plate, for the bed, the pendant lamp, the window and the colours.\nFixed room description (canon): A three-door mirrored wardrobe along the west wall, used for mirror selfies. A narrow white open shelving tower to the right of the wardrobe. A black geometric wire pendant with an exposed bulb. A double bed with no headboard: pillows (beige and cream) rest against the plain north wall. A light-wood bedside table between the bed and the shelving corner, with a cage-bulb lamp (gold cap), a black alarm clock and a cutting in a glass. A white sash window on the east wall with a roller blind. Light oak floor.\nThese must be visible and match the references: the mirrored wardrobe doors, the unmade white bed, the black geometric wire pendant lamp, the sash window with rain.\n\nMirror selfie: we see her reflection. The phone is in her RIGHT hand and appears on the RIGHT side of the image. The phone is in a thick, plain matte black silicone case whose raised back hides the camera module: only ONE small round lens opening is visible in a corner, no multi-lens camera island, no logo, nothing that resembles a real phone model. The mirror shows a consistent reverse view of the room. Slightly awkward, unposed stance, weight on one leg. Faint smudges on the mirror. Evening, rain on the bedroom window visible in the reflection, only the bedside lamp and the wire pendant on, warm and dim. She stands in front of the mirrored wardrobe taking a mirror selfie, the phone held in her RIGHT hand in front of her face so the phone covers most of her face (only her chin, a bit of jaw and her hair visible). Relaxed, slightly slouched, unposed, not looking cool, just documenting. The bed behind her is unmade. Phone in a plain thick black matte case, no visible camera island, no logos. She wears an oversized black hoodie and loose black joggers, grey socks. Expression: hidden behind the phone. Her face is only partly visible (turned away, in profile, or partly hidden by the phone or her hand); what is visible matches images 1-3. She lives alone: she is the only person in the image. Nobody else is in the flat: no second person, no other hands, no one else's reflection, no one in a doorway. Light: evening, warm lamp light, dim.\n\nReal-world scale and physics: every object has its true real-world size relative to her body. A 13-14 inch laptop's open lid is about 21 cm tall, about the length of her hand plus wrist; when she sits close to it the top of the lid is at most at her chin level, never at or above her eyes, and about as tall as one of the small monitor speakers. A phone is the size of her hand. Hands have five fingers and rest naturally on the objects they touch.\n\nHer body: she is 171 cm tall and right-handed. Scale: a UK interior door is about 198 cm, so its top is about 27 cm above her head; a kitchen worktop is about 90 cm, around her hip height; a desk is about 73 cm, below her elbows when she sits. Her right hand does the dominant tasks (trackpad, knobs, mug, pen). A front-camera selfie is saved unmirrored, so her phone arm (right arm) appears on the LEFT side of the image. In a mirror selfie the phone is in her right hand and appears on the RIGHT side of the image.\n\nLocation canon: her own two-bedroom flat on the 2nd floor of an older red-brick block near Peckham Rye, London, renovated inside: light oak floorboards, white walls, traditional white-painted timber sash windows (vertical sliding sashes with a horizontal meeting rail), simple stylish but affordable furniture, plants. It is a 2nd-floor flat: any window looks slightly down onto the street and the trees, so there are no cars, pavement or street level at window height. Tidy-ish and lived-in, with only small everyday details such as a mug left out, a throw, a few tangled cables or a plant. Not run-down: no mould, no peeling paint, no grime, no piles of mess. Any view outside is an ordinary residential street with no landmarks. No legible text, brand names, logos or recognisable real products anywhere in the image.\n\nNo musical instruments of any kind anywhere in the image: no guitar, no piano or keyboard keys, no synth. (The laptop's own typing keyboard is fine.)\n\nTone: completely ordinary, never glamorous, sexualised or cute. She is not posing: candid and unposed, a neutral or slightly tired expression, eyes on the phone screen or slightly off-camera, never wide-eyed, never looking upward at the camera, chin level, mouth relaxed and closed, no seductive or sultry gaze, no pout, no parted lips, no cute-selfie face. Loose, modest, baggy crew-neck or hooded clothing that covers her fully. No makeup, no lip gloss, no mascara, no contour, no glow. She photographs herself the way a private, slightly awkward person would, for her own camera roll.\n\nReal unedited iPhone photo: natural skin texture, iPhone Smart HDR processing, mild sensor noise, slightly imperfect focus and white balance. Not a studio portrait, not cinematic, no colour grading, no shallow-depth-of-field bokeh.",
+  "out": "posts/drafts/2026-12-03-day-one/02_mirror.png",
+  "status": "ok",
+  "request_id": "01a23e14-2647-7c81-bfc4-bf8defe2e212",
+  "source_format": "PNG",
+  "size": [
+    1536,
+    2048
+  ],
+  "latency_s": 51.2
+}

@@ -1,0 +1,29 @@
+{
+  "tool": "belongings_refs",
+  "created": "2026-12-03T23:13:36+0000",
+  "job": "laptop",
+  "endpoint": "google/nano-banana-2.1/edit",
+  "params": {
+    "resolution": "2K",
+    "num_images": 1,
+    "output_format": "png",
+    "thinking_level": "high",
+    "seed": 31,
+    "aspect_ratio": "16:9"
+  },
+  "inputs": [
+    "assets/belongings/refs/laptop__crop_studio04-open.jpg",
+    "assets/belongings/refs/laptop__crop_day1-closed.jpg"
+  ],
+  "prompt": "Image 1 shows her laptop open on a stand; image 2 shows the same laptop closed. Make ONE clean reference photo showing TWO copies of this same laptop side by side, each on its own identical low silver aluminium laptop stand: on the LEFT the laptop OPEN at about 110 degrees, three-quarter front view, screen showing a dark music-production arrangement view with coloured clip blocks and no readable text; on the RIGHT the laptop CLOSED, three-quarter view showing the plain lid. The design (canon): a slim generic 14-inch laptop in plain silver-grey brushed aluminium with rounded corners, black keys, a large trackpad, a thin black screen bezel. The lid is completely plain metal: NO logo, no emblem, no cut-out, no sticker. The stand is a simple angled silver aluminium stand with no text. Plain product-reference photo: the object alone on a plain matte light-grey surface against a plain light-grey background, soft even daylight from a window, soft natural shadow, sharp focus, realistic materials, true colours. Keep the design EXACTLY as in the reference: same shape, same proportions, same colours and materials, same number and placement of every pad, knob, button, port and detail; do not add, remove or restyle anything. Absolutely no logos, no brand names, no text, no labels, no numbers, no icons, no stickers anywhere on the object or the background. It must not resemble any real branded product. Nothing else in the frame: no hands, no cables unless stated, no props.",
+  "cost_est": 0.098,
+  "status": "ok",
+  "request_id": "01a23e2f-4c35-7780-a720-cc4e7ee20a40",
+  "source_format": "PNG",
+  "size": [
+    2752,
+    1536
+  ],
+  "latency_s": 48.3,
+  "verdict": "FIX: legible key legends and logo-like screen tag; superseded by laptop__render_v2.png"
+}
