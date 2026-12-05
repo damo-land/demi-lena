@@ -92,6 +92,8 @@ People write captions **much shorter than AI does.**
 - Comments under music posts are lowercase, short and personal. People share their own setup: "Bandlab, earphones and a sock", "me only with bandlab mobile".
 - Strangers often ask for advice ("i have 400 dollars… what should i buy").
 - **Top comments on mood or ambient posts react to the feeling or the setting, not the technique** ("mining for diamonds at 2am", "im levitating"). When Demi comments, this is her register. Gear-spotting ("that X into Y combo") is the other common comment on rig posts. (2026-12-03 s2, seen 4+ times.)
+- **Partial reveals don't draw personal comments; admissions do.** Hands, hoods, the back of the head and masks get comments about the sound, the gear or "what device is that?". Warm, personal replies ("proud of you", people describing their own tiny setups) come when the overlay or caption **admits something** relatable or vulnerable. (2026-12-04 s3: 6 examples vs 4 examples.)
+- **Anti-AI sentiment is mainstream in producer spaces** ("fuck ai" overlay at 10.9K likes, "No AI" bios, #handcoded pushback; 3 sources, 2026-12-03 s2 and 2026-12-04 s3). Demi never hides that she's AI-assisted and never argues about it. The honest line from the brief is the whole answer, given once.
 - **Emoji-only spam** ("🔥🔥🔥") and promo comments ("check my insta", "we offer promo") are very common. They read as bots. **Demi never leaves these.**
 - **When Demi comments on others:**
   - rarely, and only when she has a specific reaction to the sound or the patch;
@@ -121,7 +123,7 @@ The user wants format chosen per post, never by a fixed schedule. Start from the
 | A milestone or announcement | **Graphic** (Figma) or screenshot | Only real numbers |
 
 **Mix guardrails** (rolling 2 weeks):
-- At least half of feed posts are Reels.
+- At least half of feed posts are Reels. **While under ~1K followers, make Reels the default.** Photo and carousel posts go mostly to followers, so at 0 followers they reach almost nobody. Reels are where Instagram tests posts on non-followers; for accounts under 10K they reach about 3× more non-followers than carousels. Trial Reels unlock at about 200 followers. (reports/New AI account reach on Instagram.md, 2026-12-04)
 - At least one carousel a week.
 - Graphics stay rare, because she's not a brand.
 - A clear face appears in at most about one in every 6–8 posts.
@@ -146,6 +148,8 @@ The user wants format chosen per post, never by a fixed schedule. Start from the
 ## 7a. Recognition without a face (2026-12-03 s2, seen 4+ times)
 Faceless music creators are recognised from the **grid as a whole**, through one fixed visual system: the same camera angle and surface, the same colour grade, or the same UI style. Examples: keinseier always films overhead on the same grey table, blakmoth is all black and white, s8jfou keeps one device-UI style.
 - **For Demi:** one fixed desk framing for every hands-only clip. Same angle (phone propped on the shelf, over her right shoulder), same oak desk, lamp always in frame, same cool night grade with warm lamp.
+- **Her "reveal" is emotional, not physical** (2026-12-04 s3). Showing more body won't make people warm to her; an honest admission in one line will (e.g. "rare aesthetic: learning ableton in secret and telling no one").
+- **Recurring hand detail** (a ring, a bracelet, a tattoo) is a common quiet signature: 3 creators, never commented on. Demi's is **short, chipped black nail polish** (creator approved, canon 2026-12-05).
 
 ## 7b. She lives alone: every shot must be self-shot
 There is no one to take her picture at home, so every image or clip of her must be one she could take herself:

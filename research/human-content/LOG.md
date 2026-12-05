@@ -107,3 +107,40 @@ When a faceless creator *does* show a little of themselves (a hand, a reflection
 
 ### Open question for next session
 (carried over, unchanged) When a faceless creator *does* show a little of themselves (a hand, a reflection, the back of the head, their voice), which reveal gets the warmest comments, and how often do they do it?
+
+## 2026-12-04 (session 3, interactive): which small "reveal" gets the warmest comments
+**Time spent:** ~5 min wall-clock (pages loaded fast; below the 10-min target, but 12 posts read in full with captions and top comments) · **Posts opened:** 12
+**Followed up from:** the faceless "reveal" question (carried over from s2 / failed headless run)
+
+### Observations
+- keinseier · overhead Reel, hand with ring at the edge · ≈1K · comments are all gear/sound ("Outbox… a real slam dunk", setup questions). Nobody mentions the hand. Hand visible in ~4 of ~28 grid tiles I scrolled (~1 in 7), face never. (https://www.instagram.com/p/DdwP_s-tAux/)
+- e.noxz · back-of-head at a desk, purple room · ≈1.3K · emoji fire plus "studio inspiration… tracking this layout". Reacts to the room, not the person. (https://www.instagram.com/p/DUQ2hsPiLYh/)
+- dyseprod · hand on keys with a bracelet, window view, overlay "no hashtags if u found this it was meant for u" · ≈4.7K · comments react to the overlay and the hour ("2am on Instagram", "it was really meant for us, thank u"). (https://www.instagram.com/p/Df-uda0B3tY/)
+- eddymugre · full mask/costume beatmaker · ≈21.8K · comments only about the beat. (https://www.instagram.com/p/DGoEApAp6sy/)
+- prodbymlene · first face reveal, caption about being scared to be seen · ≈218 likes but the **warmest comments of the session**: "proud of you", "we all had that phase", "yes! we wanna see". She replied to nearly every one. (https://www.instagram.com/p/DgUakWCs7TO/)
+- minolee.mp4 · marketing creator, mirror selfie with phone over face, "faceless pages are cooked" · ≈1.6K · debate in comments; one comment just says "ai". Not a musician; low weight. (https://www.instagram.com/p/DZ8VZAvCM_A/)
+- sdotlyre · DAW screen only, overlay "fuck ai", caption "ai could never make the music i do" · ≈10.9K. (https://www.instagram.com/p/DU_V9cQDLJ7/)
+- beautifulbeats99 · hood hides the face, "i'm begging anyone to pls sample this" · ≈92K · top comment is the creator's own reply with key and BPM (1.4K likes); the rest are about sound and collab. (https://www.instagram.com/p/CsgheY6Jibt/)
+- ederyii · face half-hidden by a mic, overlay "rare aesthetic: producing an EP in your bedroom without anyone realizing it" · ≈16.9K · comments are confessions: people describe their own tiny setups ("Bandlab, earphones and a sock", "I only have my phone", "self learning with garageband"). (https://www.instagram.com/p/Dee_IO1I6AT/)
+- nullpegel · beginner a few months in, face visible, long reflective caption ending "what does making music give you?" · ≈368 · mostly "what device is that?" questions; 2–3 people actually answered the question. (https://www.instagram.com/p/DgfteykvB0R/)
+- lynnicmusic + itsarius · two people in a lamp-lit dark room, overlay "wait for it" · ≈26.6K · sound-design praise and one piece of arrangement feedback. (https://www.instagram.com/p/DSFyukRiNxe/)
+- calebfigueroaofficial · face turned away, overlay "pov: you're listening to the 'masterpiece' you created last night" · ≈44K · comments are jokes and confessions with hundreds of likes each ("every sunday morning… delete project file"). (https://www.instagram.com/p/Der58VphjwU/)
+- Slip: a mis-click opened one story (_dlowbeats) for about a second. Closed straight away; no other interaction.
+
+### Patterns (only if seen ≥3 times)
+- **Physical partial reveals don't draw personal comments.** Hands, hood, back of head and masks all got comments about the sound, the gear or the room, or "what device is that?" (keinseier, e.noxz, dyseprod, beautifulbeats99, eddymugre, nullpegel; 6 examples).
+- **Warm, personal comments follow an admission, not a body part.** When the overlay or caption confesses something relatable or vulnerable, strangers answer with their own version (prodbymlene, ederyii, calebfigueroa, dyseprod; 4 examples). The "reveal" that works is emotional.
+- **Anti-AI sentiment is mainstream in producer spaces.** offworldiris ("No AI" bio, s2), dnksaus (#handcoded, s2), sdotlyre ("fuck ai", 10.9K); 3 independent sources.
+- **A recurring hand detail is common**: keinseier's ring, stegonaute's tattoo sleeve (s2), dyseprod's bracelet. It's never commented on; it works as a quiet signature.
+
+### Applied to Demi
+- Her reveals should be **admissions, not more body**: one honest line in the overlay or caption ("rare aesthetic: learning ableton in secret and telling no one"). It fits the listening-night post idea from the 2026-12-04 journal.
+- Keep hands-only and mirror shots as they are; don't expect them to drive warmth.
+- Expect some hostility for being AI-assisted. Never hide it and never argue. The honest line from the brief is the whole answer.
+- Hand detail (ring, bracelet, chipped nail polish) is now a 3-example pattern: **a canon decision for the creator**, not added here.
+
+### Skill changes
+- `playbook/behaving-like-a-human.md`: §5 gains "reveals vs admissions" and "anti-AI sentiment" bullets; §7a gains the emotional-reveal and hand-detail notes (citing this entry).
+
+### Open question for next session
+How do small (<5K) learning-in-public producers word their "confessions"? Does a beginner admission ("month 2, still lost") draw the same warm replies as the polished relatable memes big accounts post?

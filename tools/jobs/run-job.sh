@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Runs one Demi Lena background job headlessly via Claude Code.
-# Usage: run-job.sh <journal-check|journal-reminder|study>
+# Usage: run-job.sh <journal-check|journal-reminder|study|draft|engage>
 set -u
 JOB="${1:?job name required}"
 REPO="/Users/damo/code/demi-lena"
@@ -10,7 +10,9 @@ cd "$REPO" || exit 1
 
 # Long-lived auth for unattended runs: user runs `claude setup-token` and puts
 # CLAUDE_CODE_OAUTH_TOKEN=... in .env (gitignored). Only that one variable is exported.
-if [[ -f "$REPO/.env" ]]; then
+# EXCEPT for Chrome jobs (study, draft): under the token, Claude in Chrome tools don't load
+# (verified 2026-12-04), so those use the normal `claude auth login` sign-in from the keychain.
+if [[ -f "$REPO/.env" && "$JOB" != "study" && "$JOB" != "draft" && "$JOB" != "engage" ]]; then
   _tok=$(grep -E '^CLAUDE_CODE_OAUTH_TOKEN=' "$REPO/.env" | tail -1 | cut -d= -f2-)
   [[ -n "$_tok" ]] && export CLAUDE_CODE_OAUTH_TOKEN="$_tok"
   unset _tok
@@ -53,6 +55,16 @@ case "$JOB" in
     TOOLS="$FILES mcp__figma mcp__claude-in-chrome Bash(uv run:*)"
     EXTRA=(--chrome)
     PROMPT="Background job (no human present). Run .claude/skills/drafting-post/SKILL.md. Respect its guards (budget, cadence, max 2 waiting drafts); skipping is fine. NEVER publish, like, comment, follow or DM; Chrome is for the look-only topic scan only. If a draft is created, write its slug and caption to inbox/outbox/draft-ready.json (notification sending is handled outside this job)." ;;
+  engage)
+    # Executes ONLY items the creator approved in chat (marked "- [a]" by an interactive session).
+    Q="$REPO/posts/engagement-queue.md"
+    if [[ -f "$REPO/posts/engagement.paused-until" ]] && [[ "$(date +%Y-%m-%d)" < "$(cat "$REPO/posts/engagement.paused-until")" ]]; then
+      echo "$(ts) engagement paused until $(cat "$REPO/posts/engagement.paused-until")" >> "$LOG"; exit 0; fi
+    if ! grep -qE '^- \[a\]' "$Q" 2>/dev/null; then echo "$(ts) no approved items" >> "$LOG"; exit 0; fi
+    D=$(( RANDOM % 5400 )); echo "$(ts) human-pace start delay ${D}s" >> "$LOG"; sleep "$D"
+    TOOLS="$FILES mcp__claude-in-chrome"
+    EXTRA=(--chrome)
+    PROMPT="Background job (no human present). Follow .claude/skills/engaging-as-demi/SKILL.md section C2 (scheduled execution). Act ONLY on queue lines starting '- [a]' in posts/engagement-queue.md (approved by the creator in chat). Never act on '- [ ]' items, never approve anything yourself, never follow/DM/reply, never add new actions. Respect the daily limits and pacing, mark each line done or skipped, stop on any checkpoint." ;;
   *) echo "unknown job $JOB" >&2; exit 2 ;;
 esac
 

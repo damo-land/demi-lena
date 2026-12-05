@@ -149,6 +149,10 @@ CAMERA_TEXT = {
     ),
 }
 
+# Canon 2026-12-05: her one recurring hand detail (quiet signature, never the subject).
+NAILS_TEXT = ("Her fingernails are short with black nail polish that is a few days old and "
+              "slightly chipped at the tips; it is a small natural detail, not a manicure.")
+
 ALONE_TEXT = (
     "She lives alone: she is the only person in the image. Nobody else is in the flat: no second "
     "person, no other hands, no one else's reflection, no one in a doorway."
@@ -291,6 +295,7 @@ def _scene_block(s: dict) -> str:
     parts = [CAMERA_TEXT[cam], s["scene"].strip()]
     if cam not in NO_PERSON_CAMERAS:
         parts.append(f"She wears {s['clothing']}.")
+        parts.append(NAILS_TEXT)
         if cam != "pov":
             parts += [f"Expression: {s['expression']}.", FACE_TEXT[s["face_visible"]]]
     if s.get("location") != "outside":

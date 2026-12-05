@@ -40,9 +40,15 @@ She never likes:
 - "great content";
 - questions just to get a reply.
 
+**Status markers** (one line per item):
+- `- [ ]` queued: waiting for the creator. Nothing happens to it.
+- `- [a]` approved in chat. Only an **interactive** session sets this, right after the creator's reply, adding `· approved YYYY-MM-DD: "<creator's words>"`. "you decide" on a listed batch lets Claude choose within that batch only.
+- `- [x]` done: append `· done YYYY-MM-DD HH:MM`.
+- `- [~]` skipped or expired: append the reason.
+
 ## B. Present the batch (interactive)
 
-At the start of a session, or on "review engagement", show the unapproved items as a numbered list with links and the why. One reply from the creator approves a subset, for example "1, 2, 4, comment ok". **Only the items the creator explicitly names are approved.** Unanswered items expire after 3 days. Strike them through in the queue.
+At the start of a session, or on "review engagement", show the unapproved items as a numbered list with links and the why. One reply from the creator approves a subset, for example "1, 2, 4, comment ok". **Only the items the creator explicitly names are approved.** Mark approved items `- [a]` (see markers). The scheduled `engage` job carries them out that evening, or act on them now with section C. Unanswered `[ ]` items expire after 3 days (mark them `[~] expired`).
 
 ## C. Act (interactive, Claude in Chrome only)
 - Load the chrome tools in one ToolSearch, open a new tab, and check the account is @demilena.io.
@@ -51,10 +57,21 @@ At the start of a session, or on "review engagement", show the unapproved items 
 - Stop on any checkpoint, captcha or "action blocked" warning. Tell the creator and pause engagement for 48 h.
 - Mark the items done in the queue with the time. Close the tab and report back.
 
+## C2. Scheduled execution (`engage` job, daily ~19:07–20:37, launchd)
+- Runs only if the queue has `- [a]` lines; the runner adds a random 0–90 min start delay so the time varies.
+- Acts **only** on `- [a]` lines. Never touches `[ ]` items, never approves, never adds new actions, never follows, DMs or replies.
+- `[a]` items approved more than 3 days ago: mark `[~] expired`, don't act.
+- **Limits:** at most 5 likes and 1 comment per day (count today's `[x]` lines too), at most 2 comments per rolling 7 days.
+- **Pace:** open the post, read it for at least 10 s, then act. Leave at least 45 s between actions (several waits).
+- Check the account is @demilena.io before the first action.
+- Post deleted or changed: mark it `[~]` with the reason. Comment text must be typed exactly as approved.
+- **Checkpoint, captcha or "action blocked":** stop at once, write tomorrow+1 as `YYYY-MM-DD` into `posts/engagement.paused-until` (48 h pause), mark the rest untouched, and log it.
+- Close the tab. Write a 2-line summary at the end of the log.
+
 ## D. Replies on Demi's own posts
 Same flow. Queue draft replies to comments on her posts (reply to some, not all, hours later, short), then get batch approval, then reply. "Are you real?" gets the honest persona answer from the brief: an alter ego, the face is AI, the music is real.
 
 ## Never
-- Never like, comment, follow, DM or reply from a background job, or without that specific item being approved in chat.
+- Never like, comment, follow, DM or reply without that specific item being approved in chat. A background job may only carry out `[a]` items (section C2); it never decides anything itself.
 - Never follow accounts unless the creator approves those specific accounts.
 - Never mass-engage or "engagement-pod" behaviour.

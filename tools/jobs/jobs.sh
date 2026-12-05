@@ -5,7 +5,7 @@ set -u
 REPO="/Users/damo/code/demi-lena"
 AGENTS="$HOME/Library/LaunchAgents"
 PREFIX="com.demilena"
-JOBS=(journal-check journal-reminder study draft)
+JOBS=(journal-check journal-reminder study draft engage)
 RUNNER="$REPO/tools/jobs/run-job.sh"
 UID_=$(id -u)
 SEL=("${@:2}"); (( ${#SEL} == 0 )) && SEL=($JOBS)
@@ -18,6 +18,7 @@ calendar() { # job -> StartCalendarInterval XML
     journal-reminder) echo "<dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>3</integer></dict>" ;;
     draft)            # Tue, Thu, Sat 12:41 -> drafts ready for evening approval
       echo "<array>"; for d in 2 4 6; do echo "<dict><key>Weekday</key><integer>$d</integer><key>Hour</key><integer>12</integer><key>Minute</key><integer>41</integer></dict>"; done; echo "</array>" ;;
+    engage)           echo "<dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>7</integer></dict>" ;;  # + random 0-90 min delay in run-job.sh
     study)            echo "<dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>17</integer></dict>" ;;
   esac
 }

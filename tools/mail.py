@@ -168,9 +168,17 @@ def cmd_fetch(cfg):
 
 
 def sent_today(m, subject):
+    # IMAP SEARCH is ASCII-only here ("·" crashed it), so list today's sent mail
+    # and compare decoded subjects in Python.
     m.select('"[Gmail]/Sent Mail"', readonly=True)
-    typ, data = m.uid("search", None, f'(SINCE "{dt.date.today():%d-%b-%Y}" SUBJECT "{subject}")')
-    return bool(data and data[0].split())
+    typ, data = m.uid("search", None, f'(SINCE "{dt.date.today():%d-%b-%Y}")')
+    for uid in (data[0].split() if data and data[0] else []):
+        typ, d = m.uid("fetch", uid, "(BODY.PEEK[HEADER.FIELDS (SUBJECT)])")
+        raw = d[0][1] if d and d[0] and isinstance(d[0], tuple) else b""
+        subj = dec(email.message_from_bytes(raw).get("Subject", ""))
+        if subj.lower().startswith(subject.lower()):
+            return True
+    return False
 
 
 def cmd_send(cfg, file):
